@@ -1,0 +1,173 @@
+// KOŞULLU METİNLER. Onay: taslak.
+// id | metin | kaynak | E (= evrensel modda da uygun)
+
+# kosul: niyet
+n01 | Bugün dilimi korumak için, Allah rızası için. |  |
+n02 | Bugün gözümü korumak için, Allah rızası için. |  |
+n03 | Bugün birini sevindirmek için, Allah rızası için. |  |
+n04 | Bugün öfkeme hâkim olmak için, Allah rızası için. |  |
+n05 | Bugün kimseyi küçük görmemek için, Allah rızası için. |  |
+n06 | Bugün namazlarımı huzurla kılmak için, Allah rızası için. |  |
+n07 | Bugün nefsime bir kez “hayır” demek için, Allah rızası için. |  |
+n08 | Bugün şükrederek yaşamak için, Allah rızası için. |  |
+n09 | Bugün bir kul hakkını gözetmek için, Allah rızası için. |  |
+n10 | Bugün yaptığım işi ehliyetle, özenle yapmak için. |  |
+n11 | Bugün anne babamın gönlünü almak için, Allah rızası için. |  |
+n12 | Bugün gizli bir iyilik yapmak için, Allah rızası için. |  |
+n13 | Bugün az yemek, az konuşmak, az uyumak için. |  |
+n14 | Bugün her nimette Veren'i hatırlamak için. |  |
+n15 | Bugün kimsenin arkasından konuşmamak için. |  |
+n16 | Bugün sabırla, şikâyet etmeden yaşamak için. |  |
+n17 | Bugün doğruyu söylemek için, işime gelmese de. |  | E
+n18 | Bugün kimseyi kırmadan yaşamak için. |  | E
+n19 | Bugün birine gerçekten kulak vermek için. |  | E
+n20 | Bugün ekranın değil, kendimin efendisi olmak için. |  | E
+n21 | Bugün bir kez öfke yerine sükûtu seçmek için. |  | E
+n22 | Bugün elimdekine razı olmak için. |  | E
+n23 | Bugün birinin yükünü hafifletmek için. |  | E
+n24 | Bugün kendime ve başkalarına karşı dürüst olmak için. |  | E
+n25 | Bugün küçük bir alışkanlığa “bugün değil” demek için. |  | E
+n26 | Bugün yaptığım her işi özenle yapmak için. |  | E
+n27 | Bugün kimseyi yargılamadan önce bir mazeret aramak için. |  | E
+
+# kosul: sukur
+k01 | Sağlığım |  | E
+k02 | Ailem |  | E
+k03 | Bir lokma ekmek |  | E
+k04 | Bir dost |  | E
+k05 | Huzurlu bir an |  | E
+k06 | İmanım |  |
+k07 | Nefes alabilmek |  | E
+k08 | Gözlerim |  | E
+k09 | Başımı sokacak bir ev |  | E
+k10 | Bugün döndüğüm için |  |
+k11 | Kıldığım namaz |  |
+k12 | Temiz bir su |  | E
+k13 | Öğrendiğim bir şey |  | E
+k14 | Biri bana gülümsedi |  | E
+k15 | Bir zorluğun geçmesi |  | E
+k16 | Hâlâ değişmek istemem |  | E
+k17 | Annem, babam |  | E
+k18 | Okuduğum bir ayet |  |
+k19 | İşim, rızkım |  | E
+k20 | Sessiz bir gece |  | E
+
+# kosul: kapanis
+c01 | Bugünlük bu kadar. Kanaat, azar azar yürümektir. |  |
+c02 | Hesabını gördün; gerisini O'nun rahmetine bırak. |  |
+c03 | Az ama devamlı olan amel, Allah'a en sevimli olandır. | Buhârî, Rikâk 18 |
+c04 | İnsaf eleğinden geçti. Şimdi dinlen; yarın yeni bir sayfa. |  |
+c05 | Ayna bugün seni gösterdi. Yarın da gösterecek. |  | E
+c06 | Mükemmel değil, samimi. Bu yeter. |  | E
+c07 | Dürüstçe baktın. Bu, değişimin yarısıdır. |  | E
+c08 | Kendini hesaba çeken, yarın daha hafif yürür. |  |
+c09 | Bir gün daha bitti; sen hâlâ yoldasın. |  | E
+c10 | Bugünü mühürledin. Gece hayırlı olsun. |  |
+c11 | Kusurunu gören, kusuru az olandır. |  |
+c12 | Uyumadan önce bir kez “Estağfirullah”, bir kez “Elhamdülillah”. |  |
+c13 | Küçük adımlar, büyük yollar yürür. |  | E
+c14 | Bugün kendine adil baktın. Yarın da bak. |  | E
+
+# kosul: puansiz
+p01 | Bugün çubuklar gizli. Bugün amel, sadece aşk için. |  |
+p02 | Bugün puan yok. O gördü; bu yeter. |  |
+p03 | Bugün hiçbir şey ölçülmedi. Ölçülmeyen ameller en saf olanlardır. |  |
+p04 | Bugün çubuklar dinleniyor. İyiliğin, karşılığı için değil, iyi olduğu için. |  | E
+p05 | Bugün sayılar yok. Sadece sen ve yaptıkların. |  | E
+
+# kosul: azim
+z01 | Bir daha yapmamaya niyet ettim; yardım Allah'tan. |  |
+z02 | Düştüğüm yerden kalkıyorum. Bismillah. |  |
+z03 | Yarın o kapıya yaklaşmayacağım. |  | E
+z04 | O anı yaşadığım yeri ve saati değiştireceğim. |  | E
+z05 | Kendimi bağışlıyorum ama kendime göz yummuyorum. |  | E
+z06 | İlk kıvılcımda uzaklaşacağım: kalkıp abdest alacağım. |  |
+z07 | Ümidimi kesmiyorum; O'nun kapısı kapanmaz. |  |
+z08 | Bir dahaki sefere duracağım, nefes alacağım, sonra karar vereceğim. |  | E
+z09 | Hakkını yediğim birinden helallik isteyeceğim. |  |
+z10 | Yalnız kalınca telefonu başka odaya bırakacağım. |  | E
+
+# kosul: donus
+r01 | “De ki: Ey kendi aleyhine haddi aşan kullarım! Allah'ın rahmetinden ümit kesmeyin. Allah bütün günahları bağışlar.” | Zümer 53 |
+r02 | “Allah tövbe edenleri sever, temizlenenleri sever.” | Bakara 222 |
+r03 | “Âdemoğlu çok hata eder; hata edenlerin en hayırlısı tövbe edenlerdir.” | Tirmizî, Kıyâme 49 |
+r04 | “Eğer siz hiç günah işlemeseydiniz, Allah sizi giderir, günah işleyip tövbe eden bir topluluk getirirdi.” | Müslim, Tevbe 9 |
+r05 | “Gel, gel, ne olursan ol yine gel… Bizim dergâhımız ümitsizlik dergâhı değildir.” | Mevlânâ'ya nispet edilir (Ebû Saîd-i Ebu'l-Hayr'a ait olduğu da söylenir) |
+r06 | “Tövbe edip iman eden ve salih amel işleyenlerin kötülüklerini Allah iyiliklere çevirir.” | Furkân 70 |
+r07 | “Günahından tövbe eden, hiç günah işlememiş gibidir.” | İbn Mâce, Zühd 30 |
+r08 | Düşmek insana, kalkmak mümine yakışır. Sen kalktın. |  |
+r09 | Kapı açık. Ne kadar uzaklaştığın değil, dönmeye karar vermen önemli. |  |
+r10 | Durdun ve fark ettin. Bu, değişimin ta kendisi. |  | E
+r11 | Düşmeyen değil, her seferinde yeniden kalkan güçlüdür. |  | E
+r12 | Bu an yeni bir başlangıç. Dün seni tanımlamaz. |  | E
+
+# kosul: hosgeldin
+w01 | Hoş geldin. Ayna buğulanmış ama kırılmamış. Bir nefeste siliniverir. |  |
+w02 | Ayrılık ne kadar uzun olursa olsun, dönüş bir adımdır. Hoş geldin. |  | E
+w03 | “Kulum bana bir karış yaklaşırsa, ben ona bir arşın yaklaşırım.” Hoş geldin. | Buhârî, Tevhîd 15 |
+w04 | Kaldığın yerden değil, olduğun yerden başla. |  | E
+
+# kosul: tevazu
+t01 | Çubuklar yükseliyor. Bil ki her iyilik O'nun lütfu; kendine pay çıkarma. |  |
+t02 | “Zillet ve kırıklık getiren bir günah, izzet ve büyüklenme getiren bir ibadetten hayırlıdır.” | İbn Atâullah, el-Hikem |
+t03 | İyi gidiyorsun. Şimdi senden “aşağıda” gördüğün birinin bir güzelliğini düşün. |  | E
+t04 | Bu hafta birinden, hatan olmasa da gönlünü almak için özür dile. |  | E
+t05 | Yükseldikçe eğil. Başak dolunca başını eğer. |  | E
+t06 | Bugün iyiliklerini değil, aldığın nimetleri say. |  |
+t07 | Kendini birinden iyi görmeye başladığın an, aynaya tekrar bak. |  | E
+
+# kosul: ihlas
+x01 | Bu iyiliği çubuk dolsun diye mi yaptın, O görsün diye mi? |  |
+x02 | Bazı ameller burada görünmez. Görünmeyen, en kıymetli olabilir. |  |
+x03 | Aynaya bu kadar sık bakmak… Çubuk mu arıyorsun, rıza mı? |  |
+x04 | İyiliğin karşılığı her zaman burada görünmez. Görülmese de yapar mısın? |  | E
+x05 | Ölçülemeyen bir şey var: samimiyet. Onu sadece sen bilirsin. |  | E
+
+# kosul: az_veri
+a01 | Bu dönemde aynaya az bakıldı. Sorun değil; ayna seni bekler. |  | E
+a02 | Az da olsa baktın. Kanaat, azdan başlamaktır. |  |
+a03 | Birkaç gün daha muhasebe yapınca ayna seni daha net gösterecek. |  | E
+
+# kosul: zor
+o01 | Bu dönem yük ağırdı. Ağır yük altında tutunmak, hafif günlerde koşmaktan kıymetlidir. |  |
+o02 | Nefis bu hafta seni çok zorladı. Yine de aynaya baktın; bu, levvâmenin ta kendisi. |  |
+o03 | “Allah bir kimseye gücünün yetmeyeceği bir yük yüklemez.” | Bakara 286 |
+o04 | Zor bir dönemdi. Sayılar az olabilir ama emeğin büyük. |  | E
+o05 | “Allah bir topluluğu sevdiğinde onları imtihan eder.” İmtihan, terk edilmek değildir. | Tirmizî, Zühd 57 |
+o06 | Fırtınada ayakta kalmak da bir yolculuktur. |  | E
+
+# kosul: iyi
+i01 | Ayna daha net. Bu, senin değil O'nun lütfu; şükret ve eğil. |  |
+i02 | İlerleme var. Şimdi en tehlikeli yerdesin: kibir burada pusuda bekler. |  |
+i03 | Güzel bir dönem. Bunu kendine değil, yardım edene nispet et. |  |
+i04 | Daha iyi bir hafta. Kendini başkalarıyla değil, dününle kıyasla. |  | E
+i05 | İlerleme güzel. Şimdi bu iyiliği kimseye anlatmadan sürdür. |  | E
+
+# kosul: denge
+e01 | Ayna dengeli. Az ama devamlı olan, Allah'a en sevimli olandır. | Buhârî, Rikâk 18 |
+e02 | Ne çok inişi ne çok çıkışı olan bir dönem. Devamlılık da bir zaferdir. |  | E
+e03 | Yerinde saymak sanılan şey, bazen kök salmaktır. |  | E
+
+# kosul: dusus
+u01 | Bu dönem biraz geri gidildi. Bu yolun bir parçası; kalp dönen demektir. |  |
+u02 | Düşüş var, ama sen hâlâ aynaya bakıyorsun. Bakmayı bırakmayan kaybetmez. |  | E
+u03 | “Yâ Mukallibe'l-kulûb, sebbit kalbî alâ dînik.” Ey kalpleri çeviren, kalbimi dinin üzere sabit kıl. | Tirmizî, Kader 7 |
+u04 | Geri düşmek yolu bitirmez. Yeniden başlamak, en eski başlangıçtır. |  | E
+
+# kosul: kanaat
+q01 | Kanaat, ilerlemeyi sayıyla tartmamaktır. Bu ay dünden daha zorsa, aynı yerde durmak da ilerlemektir. |  |
+q02 | Azar azar. Bir anda değişmek isteyen nefis çabuk yorulur. |  | E
+q03 | Sabah akşam kanaat kaşığıyla: küçük adımlara razı ol. |  |
+q04 | Bu hafta neyi az yaptıysan, onu yarın biraz daha yap. Bu kadar. |  | E
+
+# kosul: umit
+m01 | “Rahmetim her şeyi kuşatmıştır.” | A'râf 156 |
+m02 | “Allah diyen mahrum olmaz.” |  |
+m03 | Umut, en karanlık saatte de pencereyi açık tutmaktır. |  | E
+m04 | “Şüphesiz güçlükle beraber bir kolaylık vardır.” | İnşirâh 5 |
+m05 | Bir kapı kapandıysa, aynı kapıdan tekrar girmek mümkün. |  | E
+
+# kosul: donus_rapor
+d01 | Bu dönem dönüşlerin oldu. Her biri, kapıyı tekrar çalmaktı. |  |
+d02 | Dönüşlerini saydık; düşüşlerini değil. |  | E
+d03 | Tövbe eden, Allah'ın sevdiği kuldur. Dönüşlerin buna şahit. | Bakara 222 |

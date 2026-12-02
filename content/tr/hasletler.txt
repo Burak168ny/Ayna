@@ -1,0 +1,21 @@
+// id | ad | evrensel ad | grup (beden/dil/kalp/kul/hak) | renk | tanım | karşı rezîlet | evrensel tanım
+kanaat | Kanaat | Yetinmek | beden | #e0a458 | Elindekine razı olmak; midenin ve gözün doymazlığına "yeter" diyebilmek. | Hırs, oburluk | Elindekine razı olmak; "yeter" diyebilmek.
+iffet | İffet ve Hayâ | Utanma ve Temizlik | beden | #e07a5f | Gözü, eli ve bedeni harama karşı korumak; Allah'tan utanmak. "Hayâ imandandır." | Şehvete uymak, hayâsızlık | Bedenini ve bakışını korumak; kendine saygı.
+hakimiyet | Nefse Hâkimiyet | Öz Denetim | beden | #c9705a | Alışkanlıkların kölesi değil efendisi olmak; istediğinde bırakabilmek. | Alışkanlık köleliği | Alışkanlıklarının efendisi olmak.
+sidk | Sıdk | Doğruluk | dil | #4fb3a9 | Sözün, özün ve işin bir olması. | Yalan, ikiyüzlülük | Söz, iç ve iş birliği.
+dilemniyet | Dil Emniyeti | Dil Hijyeni | dil | #3d9aa6 | Dilin gıybetten, kötü sözden ve boş lafdan emin olması. "Müslüman, elinden ve dilinden insanların emin olduğu kimsedir." | Gıybet, küfür, boş söz | İnsanların dilinden emin olması.
+tevazu | Tevazu | Alçakgönüllülük | kalp | #9d8df1 | Kendini kimseden üstün görmemek; her başarının O'ndan olduğunu bilmek. | Kibir, ucb | Kendini kimseden üstün görmemek.
+selim | Selîm Kalp | Temiz Kalp | kalp | #b58cd9 | Kalbin haset, kin ve buğzdan arınması; kardeşinin iyiliğine sevinebilmek. | Haset, kin, buğz | Başkasının iyiliğine sevinebilmek.
+husnuzan | Hüsnüzan | İyi Niyetle Bakmak | kalp | #c99be0 | İnsanlar hakkında iyi düşünmek, yargılamadan önce yetmiş mazeret aramak. | Sû-i zan, yargılamak | Yargılamadan önce mazeret aramak.
+hilm | Hilm | Yumuşaklık | kalp | #8fa7e8 | Öfke anında kendine hâkim olmak, yumuşak davranmak. | Gazap | Öfke anında sakin kalabilmek.
+sabir | Sabır | Sabır | kalp | #7a9ee0 | Belaya, ibadete ve günahtan uzak durmaya katlanmak; şikâyet etmemek. | Şikâyet, acelecilik | Zorluğa ve beklemeye katlanmak.
+sukur | Şükür | Minnet | kalp | #e8c46b | Nimeti görmek, Veren'i anmak ve nimeti yerinde kullanmak. | Nankörlük | Elindekini görüp minnet duymak.
+tevekkul | Tevekkül | İç Huzur | kalp | #6fb6d9 | Elinden geleni yapıp sonucu Allah'a bırakmak. | Dünya kaygısı, endişe | Elinden geleni yapıp sonucu bırakabilmek.
+comertlik | Cömertlik | Cömertlik | kul | #7cc47f | Malını, vaktini, gülümsemesini esirgememek. | Cimrilik | Malını ve vaktini esirgememek.
+merhamet | Merhamet | Şefkat | kul | #5fb88a | Küçüğe, zayıfa, hayvana, her canlıya şefkat. "Merhamet etmeyene merhamet olunmaz." | Katılık, zulüm | Her canlıya şefkat.
+emanet | Emanet ve Adalet | Dürüstlük ve Adalet | kul | #4aa37a | Kul hakkını gözetmek; işi ehline vermek, tartıda ve işte hile yapmamak, kayırmamak. | Kul hakkı yemek, hile, kayırmak | Başkasının hakkını gözetmek.
+hizmet | Hizmet ve Îsâr | Yardımseverlik | kul | #93c46b | Başkasını kendine tercih etmek; karşılık beklemeden hizmet. | Bencillik | Başkasını kendine tercih edebilmek.
+zikir | Huzur ve Zikir | Farkındalık | hak | #d8b26a | Kalbin Allah'ı anması; gafletten uyanıklık. "Kalpler ancak Allah'ı anmakla huzur bulur." | Gaflet | Anı fark etmek, uyanık yaşamak.
+edep | Edep | Edep | hak | #c9a25a | İbadette ve hayatta edep: ta'dil-i erkân, vakte riayet, huzurda olmak. | Aceleye getirmek, edepsizlik | Yaptığı işe saygı ve özen.
+tevbe | Tevbe | Yeniden Başlamak | hak | #f0d08a | Her düşüşten sonra dönmek. Allah tövbe edenleri sever. | Ümitsizlik, ısrar | Her düşüşten sonra yeniden başlamak.
+ihlas | İhlas | Samimiyet | hak | #ffffff | Ameli yalnız Allah için yapmak. Bu çubuğu yalnız O bilir. | Riyâ, gösteriş | Bir iyiliği görülmek için değil, iyi olduğu için yapmak.

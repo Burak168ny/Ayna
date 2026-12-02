@@ -1,0 +1,210 @@
+// GÖREVLER. Basamak = makam değil, zorluk sırası. Onay: taslak.
+// id | süre (gün) | başlık | açıklama | etki | hitap (yük/haslet id) | H = sadece inanç modunda
+
+# basamak: 1
+b1_01 | 7 | En sevdiğin yemeği bir hafta bırak | Bir hafta boyunca en sevdiğin yemeği yeme. Canın çektiğinde “şimdi değil” de; nefis “olmazsa olmaz” sandığı şeyin olmadan da yaşanabildiğini görsün. | kanaat:2,hakimiyet:2 | m_atistirma,m_oburluk |
+b1_02 | 1 | Çikolatanı hediye et | Bugün kendine aldığın bir tatlıyı yemek yerine birine, mesela sokaktaki bir çocuğa hediye et. Onun sevincinin, senin lezzetinden büyük olduğunu hisset. | comertlik:2,kanaat:1,hizmet:1 | l_seker,e_cimri |
+b1_03 | 3 | Doymadan kalk | Üç gün boyunca her öğünde tam doymadan sofradan kalk. | kanaat:2,hakimiyet:1 | m_oburluk |
+b1_04 | 3 | Ara öğün yok | Üç gün boyunca öğün aralarında atıştırma. | hakimiyet:2,kanaat:1 | m_atistirma |
+b1_05 | 7 | Şekeri azalt | Bir hafta boyunca çayına, kahvene şeker atma ya da yarıya indir. | hakimiyet:1,kanaat:1 | l_seker |
+b1_06 | 1 | Bir öğünü paylaş | Bugün bir öğününü ihtiyacı olan biriyle paylaş. | comertlik:2,merhamet:1 | e_cimri |
+b1_07 | 3 | Az konuş | Üç gün boyunca gereksiz söze girmemeye çalış; konuşmadan önce bir nefes al. | dilemniyet:2,hakimiyet:1 | d_bosLaf |
+b1_08 | 7 | Erken yat | Bir hafta boyunca gece yarısından önce yat. | hakimiyet:2,edep:1 | l_gece |
+b1_09 | 3 | Sabah erken kalk | Üç gün boyunca güneş doğmadan kalk ve günün ilk saatini boşa harcama. | hakimiyet:2,edep:1 | l_uyku |
+b1_10 | 1 | Telefonsuz sabah | Bugün uyandıktan sonraki ilk saat telefona bakma. | hakimiyet:2,zikir:1 | l_telefon |
+b1_11 | 7 | Suyu oturarak iç | Bir hafta boyunca suyu oturarak, besmeleyle, üç yudumda iç. Her yudumda Resûlullah'ı (s.a.v.) hatırla. | edep:2,zikir:1 |  | H
+b1_12 | 1 | Nafile oruç | Bugün ya da en yakın pazartesi/perşembe nafile oruç tut. Nefse “hayır” demenin en eski okulu. | hakimiyet:3,sabir:2 |  | H
+b1_13 | 7 | Hazır içeceği bırak | Bir hafta boyunca gazlı ve hazır içecek içme. | hakimiyet:1,kanaat:1 |  |
+b1_14 | 3 | Yemeği ayıplama | Üç gün boyunca hiçbir yemeğe kusur bulma; önüne geleni şükürle ye. | sukur:2 | m_begenmemek |
+b1_15 | 7 | Şükür yürüyüşü | Bir hafta boyunca her gün yirmi dakika yürü; yürürken gördüğün nimetleri say. | hakimiyet:1,sukur:1 |  |
+b1_16 | 1 | Sevdiğin bir eşyayı ver | Bugün sevdiğin ama ihtiyacın olmayan bir eşyanı birine ver. | comertlik:3,kanaat:1 | g_gozdikmek,e_cimri |
+b1_17 | 3 | Soğuk suyla uyan | Üç gün sabahları soğuk suyla yüzünü yıka; nefsine küçük bir zorluk tattır. | hakimiyet:1,sabir:1 |  |
+b1_18 | 7 | Ekmeği israf etme | Bir hafta boyunca evde tek bir lokma ekmek bile çöpe gitmesin. | sukur:2,kanaat:1 | m_israf |
+b1_19 | 3 | Ekransız sofra | Üç gün yemeklerini ekran olmadan, sakince ye. | hakimiyet:1,sukur:1 | l_ekran |
+b1_20 | 7 | Yatağa telefonsuz gir | Bir hafta boyunca yatağa telefonsuz gir. | hakimiyet:2,iffet:1 | i_yalniz,l_telefon |
+b1_21 | 1 | Bir isteğe “bugün değil” | Bugün canının çok çektiği bir şeyi bilerek yarına bırak. | hakimiyet:2,kanaat:1 | l_alisveris,l_seker |
+b1_22 | 3 | Sade kahvaltı | Üç gün kahvaltıyı sade tut: az çeşit, bol şükür. | kanaat:2,sukur:1 |  |
+b1_23 | 7 | Gece yeme | Bir hafta boyunca akşam yemeğinden sonra bir şey yeme. | hakimiyet:2 | m_gece |
+b1_24 | 1 | İkramını ikram et | Bugün sana ikram edilen tatlıyı yanındakine ikram et. | comertlik:1,kanaat:1,hizmet:1 |  |
+b1_25 | 3 | Sağ elle | Üç gün boyunca yiyip içerken sağ elini kullanmaya dikkat et. | edep:2 |  | H
+b1_26 | 7 | Bir saat erken | Bir hafta boyunca bir saat erken kalk ve o saati kendine ve Rabbine ayır. | hakimiyet:2,zikir:1 | l_uyku |
+b1_27 | 3 | Kısa kaylûle | Üç gün boyunca öğle dinlenmesini yirmi dakikayla sınırla. | hakimiyet:1 | l_uyku |
+b1_28 | 1 | Sade giyin | Bugün gösterişten uzak, sade giyin. | tevazu:2 | i_teshir |
+b1_29 | 7 | Odanı toparla | Bir hafta boyunca her akşam odanı toparla. | edep:1,hakimiyet:1 | n_duzen |
+b1_30 | 3 | Merdiven ve zikir | Üç gün asansör yerine merdiven kullan; her basamakta bir zikir ya da bir şükür. | hakimiyet:1,zikir:1 |  |
+
+# basamak: 2
+b2_01 | 7 | Sigarayı beşte bir azalt | Bir hafta boyunca günlük sigaranı beşte bir azalt. Hangisini bırakacağını sabahtan seç. | hakimiyet:3,sabir:1 | l_sigara |
+b2_02 | 3 | İlk sigarayı geciktir | Üç gün sabahın ilk sigarasını bir saat geciktir. | hakimiyet:2 | l_sigara |
+b2_03 | 7 | Sosyal medya 30 dakika | Bir hafta boyunca sosyal medyayı günde 30 dakikayla sınırla. | hakimiyet:2,zikir:1 | l_sosyal |
+b2_04 | 3 | Bildirimleri kapat | Üç gün boyunca gereksiz bütün bildirimleri kapat. | hakimiyet:1,zikir:1 | l_telefon |
+b2_05 | 7 | Ana ekranı sadeleştir | Seni en çok çalan uygulamayı ana ekrandan kaldır ve bir hafta öyle kal. | hakimiyet:2 | l_sosyal,l_ekran |
+b2_06 | 1 | Sosyal medya orucu | Bugün hiç sosyal medyaya girme. | hakimiyet:3,zikir:1 | l_sosyal |
+b2_07 | 7 | Oyunu yarıya indir | Bir hafta boyunca oyun süreni yarıya indir. | hakimiyet:2,edep:1 | l_oyun |
+b2_08 | 3 | Önce görev, sonra oyun | Üç gün boyunca günün sorumluluklarını bitirmeden oyuna başlama. | hakimiyet:2,emanet:1 | l_oyun,q_tembellik |
+b2_09 | 7 | Şans kutusu yok | Bir hafta boyunca hiçbir şans kutusuna para verme. | kanaat:2,hakimiyet:1 | l_sanskutusu |
+b2_10 | 3 | Telefon başka odada | Üç gün akşamları telefonu bir saat başka odada bırak. | hakimiyet:2 | l_telefon |
+b2_11 | 7 | Ekran süreni gör | Bir hafta boyunca her akşam ekran süreni gör ve alışkanlık sayacına yaz. | hakimiyet:1,sidk:1 | l_ekran |
+b2_12 | 3 | Bir bardak eksik | Üç gün boyunca çay ya da kahve sayını bir eksilt. | hakimiyet:1 | l_enerji |
+b2_13 | 7 | Enerji içeceği yok | Bir hafta enerji içeceği içme. | hakimiyet:2 | l_enerji |
+b2_14 | 1 | Haber orucu | Bugün haberlere bakma; elinde olmayana değil elindekine odaklan. | tevekkul:2 | l_haber,q_kaygi |
+b2_15 | 7 | Sepette yedi gün | Bir hafta ihtiyacın olmayan hiçbir şey alma; istediğini sepete ekle ve yedi gün bekle. | kanaat:2 | l_alisveris |
+b2_16 | 3 | Tetikleyiciyi bul | Üç gün boyunca seni alışkanlığına iten anı (saat, yer, duygu) fark et ve tefekkür satırına yaz. | hakimiyet:1,zikir:1 | l_sigara,l_sosyal,i_yalniz |
+b2_17 | 7 | Yerine bir şey koy | Alışkanlığın geldiği an yapacağın bir şey seç (yürümek, su içmek, abdest) ve bir hafta uygula. | hakimiyet:2,sabir:1 | l_sigara,l_sosyal,g_mustehcen |
+b2_18 | 3 | Zamanlayıcı kur | Üç gün boyunca sosyal medyaya girerken 10 dakikalık zamanlayıcı kur. | hakimiyet:2 | l_sosyal |
+b2_19 | 7 | Uykudan önce ekran yok | Bir hafta boyunca yatmadan bir saat önce ekranı kapat. | hakimiyet:2,iffet:1 | l_gece,l_ekran |
+b2_20 | 1 | Bir saat dijital sessizlik | Bugün bir saat boyunca hiçbir ekrana bakma. | hakimiyet:1,zikir:1 | l_ekran |
+b2_21 | 7 | Nargile ve vape yarıya | Bir hafta boyunca elektronik sigara ya da nargileyi yarıya indir. | hakimiyet:2 | l_vape |
+b2_22 | 3 | Hesap temizliği | Üç gün içinde seni kötü etkileyen hesapları sessize al ya da takibi bırak. | iffet:1,kanaat:1 | g_sosyal,g_gosteris |
+b2_23 | 7 | Sigara kumbarası | Bir hafta boyunca içmediğin her sigaranın parasını kumbaraya at; hafta sonunda sadaka ver. | hakimiyet:2,comertlik:2 | l_sigara |
+b2_24 | 3 | Ertelemeyi kır | Üç gün boyunca en çok ertelediğin işi sabah ilk iş yap. | hakimiyet:2,edep:1 | q_tembellik |
+b2_25 | 7 | Filtre kur | Bir hafta boyunca cihazlarına içerik filtresi kur ve kaldırma. | iffet:3,hakimiyet:1 | g_mustehcen,g_sosyal |
+b2_26 | 1 | Yalnız anı fark et | Bugün yalnız kalıp zorlandığın an geldiğinde odadan çık, insanların arasına karış. | iffet:2,hakimiyet:1 | i_yalniz |
+b2_27 | 7 | Uyku düzeni | Bir hafta boyunca aynı saatte yat, aynı saatte kalk. | hakimiyet:2,edep:1 | l_gece,l_uyku |
+b2_28 | 3 | Kötüyü güzelle değiştir | Üç gün boyunca bıraktığın her kötü alışkanlık anında bir güzellik yap (su iç, selam ver, tebessüm et). | hakimiyet:1,edep:1 |  |
+b2_29 | 7 | Bahis uygulamalarını sil | Telefonundaki bahis ve şans uygulamalarını sil, bir hafta geri yükleme. | hakimiyet:3,kanaat:2 | e_kumar |
+b2_30 | 7 | Tatlı haftada bir | Bir hafta boyunca tatlıyı sadece bir güne bırak. | hakimiyet:1,kanaat:1 | l_seker |
+
+# basamak: 3
+b3_01 | 7 | Gıybet orucu | Bir hafta boyunca kimsenin arkasından konuşma. Konu açılırsa ya sus ya da iyiliğini söyle. | dilemniyet:3,selim:1 | d_giybet,k_giybet |
+b3_02 | 3 | Üç süzgeç | Üç gün boyunca konuşmadan önce sor: Doğru mu? Gerekli mi? Kırıcı mı? | dilemniyet:2,sidk:1 | d_bosLaf,d_kirici |
+b3_03 | 7 | Kaba sözsüz hafta | Bir hafta boyunca ağzından kaba söz çıkmasın. Çıkarsa hemen istiğfar et. | dilemniyet:2,edep:1 | d_kufur,d_lanet |
+b3_04 | 3 | Şakada bile yalan yok | Üç gün boyunca şaka için bile yalan söyleme. | sidk:3 | d_yalan,d_sakaYalan |
+b3_05 | 1 | Arkasından iyilik söyle | Bugün orada olmayan birinin iyiliğini başkasına anlat. | selim:2,dilemniyet:1,husnuzan:1 | d_giybet |
+b3_06 | 7 | Şikâyetsiz hafta | Bir hafta boyunca hiçbir şeyden şikâyet etme; şikâyet geldiğinde bir nimet say. | sukur:2,sabir:1 | d_sikayet |
+b3_07 | 3 | Sesini alçalt | Üç gün boyunca kimseye sesini yükseltme. | hilm:2,edep:1 | d_bagirmak |
+b3_08 | 1 | Haklıyken bırak | Bugün haklı olduğun bir tartışmayı, gönül kırılmasın diye bırak. | tevazu:2,hilm:1 | d_tartisma |
+b3_09 | 7 | Söz namustur | Bir hafta boyunca verdiğin her sözü tut; tutamayacaksan söz verme. | sidk:2,emanet:2 | d_soz |
+b3_10 | 3 | Övünme | Üç gün boyunca kendi iyiliklerinden ve başarılarından bahsetme. | tevazu:2,ihlas:1 | d_ovunme |
+b3_11 | 1 | Bir gönül al | Bugün kırdığını bildiğin birine güzel bir söz söyle. | merhamet:2,tevazu:1 | d_kirici,h_helallik |
+b3_12 | 7 | Yorum orucu | Bir hafta boyunca internette kimseye olumsuz yorum yazma. | dilemniyet:2,merhamet:1 | e_yorum |
+b3_13 | 3 | Doğrula, sonra paylaş | Üç gün boyunca doğruluğundan emin olmadığın hiçbir şeyi paylaşma. | sidk:2 | e_haber |
+b3_14 | 1 | Sus ve dinle | Bugün bir sohbette en az konuşan sen ol. | tevazu:1,dilemniyet:1,edep:1 | d_sozKesmek |
+b3_15 | 7 | Yeminsiz konuş | Bir hafta boyunca yemin etmeden konuş; sözün yeter. | sidk:2 | d_cokYemin,d_yalanYemin |
+b3_16 | 3 | Lakap yok | Üç gün boyunca kimseye alaycı bir lakapla seslenme. | tevazu:1,merhamet:1 | d_alay |
+b3_17 | 1 | Anne babana güzel söz | Bugün anne babana içten bir teşekkür et ya da güzel bir söz söyle. | merhamet:2,edep:1 | d_ebeveyn,h_ebeveyn |
+b3_18 | 7 | Dedikodu sohbetinden kalk | Bir hafta boyunca dedikodu başlayan bir sohbetten nazikçe ayrıl ya da konuyu değiştir. | dilemniyet:2,selim:1 | d_dedikodu,k_giybet |
+b3_19 | 3 | Sır sakla | Üç gün boyunca sana söylenen hiçbir şeyi başkasına aktarma. | emanet:2 | d_sir,d_nemime |
+b3_20 | 1 | Bir özür | Bugün özür borcun olan birinden özür dile. | tevazu:3,sidk:1 | h_helallik |
+b3_21 | 7 | Güler yüzle selam | Bir hafta boyunca karşılaştığın herkesi güler yüzle selamla. | merhamet:1,dilemniyet:1 | d_soguk |
+b3_22 | 3 | “Bilmiyorum” de | Üç gün boyunca bilmediğin bir şey sorulduğunda “bilmiyorum” demekten utanma. | sidk:1,tevazu:2 | d_abarti |
+b3_23 | 1 | Teşekkür turu | Bugün sana hizmet eden üç kişiye (görevli, şoför, garson) teşekkür et. | sukur:2,tevazu:1 | g_hor |
+b3_24 | 7 | İsyan yerine hayır | Bir hafta boyunca “neden hep ben” demek yerine “bunda bir hayır vardır” de. | sabir:2,tevekkul:1 | d_isyan,q_acimak |
+b3_25 | 3 | Ayıp ört | Üç gün boyunca duyduğun hiçbir ayıbı yayma; ört. | emanet:1,merhamet:1 | d_ifsa |
+b3_26 | 7 | İnşallah | Bir hafta boyunca gelecekle ilgili her sözüne “inşallah” ekle. | tevekkul:2,tevazu:1 |  | H
+b3_27 | 3 | Süslemeden anlat | Üç gün boyunca anlattığın her şeyi olduğu gibi, abartmadan anlat. | sidk:2 | d_abarti |
+b3_28 | 1 | Gıyabında dua | Bugün kırgın olduğun biri için, o bilmeden dua et. | selim:3,ihlas:1 | q_bugz,q_haset | H
+b3_29 | 7 | Bölücü söz yok | Bir hafta boyunca hiçbir grubu, memleketi, kesimi aşağılayan söz etme. | husnuzan:2,selim:1 | d_bolucu,d_fitne |
+b3_30 | 3 | Arayı düzelt | Üç gün boyunca iki kişinin arasını açabilecek sözü taşıma; aksine arayı düzeltmeye çalış. | selim:2,hizmet:1 | d_fitne,d_nemime |
+
+# basamak: 4
+b4_01 | 7 | İkinci bakış yok | Bir hafta boyunca harama kayan ilk bakıştan sonra ikinciye izin verme. İlk bakış senin değil, ikincisi senin. | iffet:3,hakimiyet:1 | g_namahrem |
+b4_02 | 3 | Keşfet sayfası yok | Üç gün boyunca sosyal medyanın keşfet ve öneri sayfalarına girme. | iffet:2,hakimiyet:1 | g_sosyal |
+b4_03 | 7 | Şifreyi emanet et | Cihazına içerik filtresi kur ve şifresini güvendiğin birine ver; bir hafta öyle kal. | iffet:3 | g_mustehcen |
+b4_04 | 1 | Bakışını indir | Bugün kalabalık yerlerde bakışını önüne indir. | iffet:2,edep:1 | g_namahrem |
+b4_05 | 7 | Yalnız ekran yok | Bir hafta boyunca gece yalnızken telefonla odaya girme. | iffet:3,hakimiyet:2 | g_mustehcen,i_yalniz |
+b4_06 | 3 | Kaydığında istiğfar | Üç gün boyunca gözün kaydığında “Estağfirullah” de ve bakışını çevir. | iffet:2,tevbe:1 | g_namahrem | H
+b4_07 | 7 | Hayali kes | Bir hafta boyunca haram bir hayal belirdiğinde hemen kalk, yer değiştir. | iffet:2,zikir:1 | g_hayal |
+b4_08 | 3 | Takipten çık | Üç gün içinde seni harama çağıran bütün hesapları takipten çıkar. | iffet:2 | g_sosyal,i_gizliHesap |
+b4_09 | 7 | Sınır koy | Bir hafta boyunca karşı cinsle yazışmalarını gereklilikle sınırla. | iffet:2,emanet:1 | i_yazisma,i_yaklasma |
+b4_10 | 1 | Gizli hesabı kapat | Bugün kimsenin bilmediği bir hesabın ya da sohbetin varsa kapat. | iffet:3,sidk:2 | i_gizliHesap |
+b4_11 | 7 | Oruç kalkanı | Bir hafta içinde iki gün oruç tut; oruç bir kalkandır. | iffet:2,hakimiyet:2 | i_yalniz | H
+b4_12 | 3 | Göz dikince “mâşallah” | Üç gün boyunca başkasının nimetine bakıp iç geçirdiğinde “mâşallah” de. | selim:2,kanaat:1 | g_gozdikmek | H
+b4_13 | 7 | Gösterişe bakma | Bir hafta boyunca lüks ve gösteriş hesaplarına bakma. | kanaat:2 | g_gosteris |
+b4_14 | 3 | Mahreme saygı | Üç gün boyunca kimsenin telefonuna, mesajına izinsiz göz atma. | emanet:2 | g_mahrem |
+b4_15 | 1 | Hayâsız şakaya gülme | Bugün hayâsız bir şaka yapıldığında gülme; nazikçe konuyu değiştir. | iffet:1,edep:1 | i_saka |
+b4_16 | 7 | Göz niyeti | Bir hafta boyunca sabah “gözümü koruyacağım” niyetiyle çık, akşam muhasebesinde bak. | iffet:2,zikir:1 | g_namahrem |
+b4_17 | 3 | Zor anı planla | Üç gün boyunca en çok zorlandığın saat için önceden plan yap: yürüyüş, bir dost, mescid. | iffet:2,hakimiyet:1 | i_yalniz,g_mustehcen |
+b4_18 | 7 | Paylaşım edebi | Bir hafta boyunca beğeni toplamak için bedeni öne çıkaran paylaşım yapma. | iffet:2,ihlas:1 | i_teshir |
+b4_19 | 1 | Gözünü yıka | Bugün gördüğün kötü bir görüntünün yerine güzel bir manzaraya bak, bir ayet oku. | zikir:1,iffet:1 | g_siddet,g_bos |
+b4_20 | 7 | Güveni büyüt | Bir hafta boyunca eşinle güveni artıracak bir şey yap: telefonunu saklamamak gibi. | emanet:2,iffet:1 | i_aldatma |
+
+# basamak: 5
+b5_01 | 7 | Ceviz torbası | Bir hafta boyunca nefsinin “bana yakışmaz” dediği bir hizmeti iste ve yap: çöpü sen at, ayakkabıları sen diz. | tevazu:3 | q_kibir,q_ibadetKibri |
+b5_02 | 1 | Kıskandığına hayır dile | Bugün kıskandığın kişi için içtenlikle hayır dua et ya da ona iyilik dile. | selim:3 | q_haset,q_dost |
+b5_03 | 3 | Yetmiş mazeret | Üç gün boyunca kızdığın her davranış için bir mazeret bul. | husnuzan:3 | q_suizan,q_yargi |
+b5_04 | 7 | Gizli iyilik haftası | Bir hafta boyunca her gün kimsenin bilmediği bir iyilik yap ve kimseye söyleme. | ihlas:3,hizmet:1 | q_riya |
+b5_05 | 3 | Kin defterini kapat | Üç gün içinde kin tuttuğun birini aklından affet; gerekirse bir selam gönder. | selim:3,hilm:1 | q_bugz,q_intikam |
+b5_06 | 7 | Kıyaslamayı bırak | Bir hafta boyunca kendini kimseyle kıyaslama; aklına gelince “herkesin yolu ayrı” de. | tevazu:1,selim:1,sukur:1 | q_kiyas |
+b5_07 | 3 | Öfke anında otur | Üç gün boyunca öfkelendiğinde ayaktaysan otur, oturuyorsan uzan; geçmezse abdest al. | hilm:3 | q_ofke,d_bagirmak |
+b5_08 | 7 | Şükür defteri | Bir hafta boyunca her akşam üç nimet yaz. | sukur:3 | q_nankorluk,d_sikayet |
+b5_09 | 1 | Onun yerinde olsan | Bugün kınadığın birinin yerinde olsan ne yapardın, dürüstçe düşün. | husnuzan:2,tevazu:2 | q_yargi |
+b5_10 | 3 | İbadetini sakla | Üç gün boyunca nafile ibadetlerini kimseye söyleme, belli etme. | ihlas:3,tevazu:1 | q_riya,q_ibadetKibri | H
+b5_11 | 7 | Hırsa dur | Bir hafta boyunca “daha fazlası” isteğin geldiğinde elindekinden birini ver. | kanaat:3,comertlik:1 | q_hirs |
+b5_12 | 3 | Tevekkül nefesi | Üç gün boyunca kaygılandığında elinden geleni yaz; gerisini bırak. | tevekkul:3 | q_kaygi |
+b5_13 | 1 | Ümitsizliğe ayet | Bugün “benden olmaz” düşüncesi geldiğinde Zümer 53'ü oku. | tevbe:2,tevekkul:1 | q_umitsizlik | H
+b5_14 | 7 | Övgüyü havale et | Bir hafta boyunca övüldüğünde içinden “Elhamdülillah, O'ndandır” de. | tevazu:2,ihlas:1 | k_ovgu,q_ucb | H
+b5_15 | 3 | Dostunu kutla | Üç gün içinde bir dostunun başarısını gönülden kutla. | selim:3 | q_dost |
+b5_16 | 7 | Beğeniye bakma | Bir hafta boyunca paylaşımlarının beğeni sayısına bakma. | ihlas:2,tevazu:1 | q_sohret |
+b5_17 | 3 | Bir derdi dinle | Üç gün boyunca her gün bir kişinin derdini gerçekten dinle. | merhamet:2,hilm:1 | q_katilik |
+b5_18 | 1 | Ölümü hatırla | Bugün beş dakika ölümünü ve geride ne bırakacağını düşün. | zikir:2,kanaat:1,tevazu:1 | q_dunya,q_gaflet |
+b5_19 | 7 | Tek yüz | Bir hafta boyunca birinin arkasından, yüzüne söyleyemeyeceğin hiçbir şey söyleme. | sidk:2,selim:1 | q_nifak,d_giybet |
+b5_20 | 3 | Zayıfı gözet | Üç gün boyunca senden zayıf olan birine (çalışan, öğrenci, çocuk) özellikle iyi davran. | merhamet:3,emanet:1 | q_zulum |
+b5_21 | 7 | Yaltaklanma | Bir hafta boyunca kimseye çıkarın için yaltaklanma; herkese aynı saygıyla davran. | sidk:2,tevazu:1 | d_dalkavuk |
+b5_22 | 1 | Kalbimdeki put | Bugün seni Allah'tan en çok alıkoyan şeyi düşün ve ona bir gün boyunca “hayır” de. | zikir:2,ihlas:1,hakimiyet:1 | q_dunya,q_gaflet | H
+b5_23 | 3 | Bilerek bekle | Üç gün boyunca seni sabırsızlandıran bir şeyde bilerek bekle. | sabir:3 | q_sabirsizlik |
+b5_24 | 7 | Acıma yerine şükür | Bir hafta boyunca kendine acıdığın her an bir nimet say. | sukur:2,sabir:1 | q_acimak |
+b5_25 | 3 | Tembellikten sığın | Üç gün boyunca sabah “Allah'ım acizlikten ve tembellikten Sana sığınırım” de ve ilk işini hemen yap. | hakimiyet:2,zikir:1 | q_tembellik | H
+b5_26 | 7 | Ucb'a ilaç | Bir hafta boyunca her güzel amelinden sonra bir kusurunu hatırla. | tevazu:2,ihlas:1 | q_ucb |
+b5_27 | 1 | “Haklısın” de | Bugün biri sana doğru bir eleştiri yaptığında, savunmadan “haklısın” de. | tevazu:3 | k_nasihat,q_kibir |
+b5_28 | 3 | İntikamı affa çevir | Üç gün boyunca intikam düşüncesi geldiğinde affetmeyi seç. | hilm:2,selim:2 | q_intikam |
+
+# basamak: 6
+b6_01 | 7 | Helallik listesi | Bir hafta içinde hakkını yemiş olabileceğin üç kişiyi yaz ve birinden helallik iste. | emanet:3,tevazu:2 | h_hak,h_helallik |
+b6_02 | 3 | Bir borcu kapat | Üç gün içinde ödeyebileceğin bir borcunu öde, küçük de olsa. | emanet:3 | e_borc |
+b6_03 | 1 | Emaneti iade et | Bugün ödünç aldığın bir şeyi sahibine geri ver. | emanet:2 | h_odunc |
+b6_04 | 7 | Mesaiye sadakat | Bir hafta boyunca iş ya da okul saatini tam ve özenle kullan. | emanet:2,edep:1 | h_mesai |
+b6_05 | 3 | Emeği gör | Üç gün boyunca birinin emeğini fark et ve ona söyle. | sukur:2,emanet:1 | h_emek |
+b6_06 | 7 | Bu işin ehli kim? | Bir hafta boyunca karar verdiğin her işte “bu işin ehli kim?” diye sor. | emanet:3 | h_ehliyet,h_kayirma |
+b6_07 | 3 | Hilesiz üç gün | Üç gün boyunca alışverişte, işte, sınavda hiç hile yapma; fark ettiğin hatayı düzelt. | emanet:2,sidk:2 | h_hile,e_kopya |
+b6_08 | 1 | Fazlayı geri ver | Bugün fazla verilen bir para üstünü ya da yanlış hesabı geri ver. | emanet:3,sidk:1 | h_hile |
+b6_09 | 7 | Komşu hakkı | Bir hafta boyunca komşunu rahatsız edecek hiçbir şey yapma; bir de ikramda bulun. | merhamet:1,emanet:1,edep:1 | h_komsu |
+b6_10 | 3 | Kamu malı | Üç gün boyunca işin ya da okulun malını kendi işin için kullanma. | emanet:2 | h_kamu |
+b6_11 | 7 | Dakiklik | Bir hafta boyunca hiçbir randevuya geç kalma. | emanet:1,edep:2 | h_vakit |
+b6_12 | 1 | Söylemeden yap | Bugün anne babanın bir işini, istemelerine fırsat vermeden yap. | merhamet:2,hizmet:2 | h_ebeveyn |
+b6_13 | 7 | Aile vakti | Bir hafta boyunca her gün ailene telefonsuz yarım saat ayır. | merhamet:2,emanet:1 | h_aile |
+b6_14 | 3 | Emeğe saygı | Üç gün içinde izinsiz kullandığın bir içeriği bırak ya da hakkını öde. | emanet:2,sidk:1 | h_korsan |
+b6_15 | 1 | Hakkı söyle | Bugün bildiğin bir hakkı, sahibinin lehine söyle. | sidk:2,emanet:2 | h_sahitlik |
+b6_16 | 7 | Payından azı | Bir hafta boyunca her paylaşımda (yemek, sıra, söz hakkı) hakkından azını al. | kanaat:2,emanet:1 | h_sira |
+b6_17 | 3 | Trafik edebi | Üç gün boyunca trafikte yol ver, gereksiz korna çalma, kurala uy. | emanet:1,hilm:2 | a_trafik |
+b6_18 | 1 | Gönül al | Bugün kırdığın birini ara ve gönlünü al. | tevazu:2,merhamet:1 | h_helallik,d_kirici |
+b6_19 | 7 | Ücreti vaktinde | Bir hafta boyunca kendisine iş yaptırdığın herkese hakkını vaktinde ve güler yüzle ver. | emanet:2,merhamet:1 | h_emek |
+b6_20 | 3 | Kayırma yok | Üç gün boyunca bir seçimde, değerlendirmede, sırada yakınına ayrıcalık tanıma. | emanet:2,sidk:1 | h_kayirma |
+b6_21 | 7 | Can hakkı | Bir hafta boyunca her gün sokaktaki bir hayvana su ya da yem bırak. | merhamet:2,hizmet:1 | e_hayvan |
+b6_22 | 3 | Çevre hakkı | Üç gün boyunca yere tek bir çöp atma; gördüğün bir çöpü kaldır. | emanet:1,edep:1,hizmet:1 | e_cop |
+b6_23 | 1 | Emanete özen | Bugün sana emanet edilen bir eşyayı kendi eşyandan daha özenli kullan. | emanet:2 | e_emanetEsya |
+b6_24 | 7 | Torpilsiz hafta | Bir hafta boyunca hiçbir işini torpil, hatır ya da hediye yoluyla halletme. | emanet:2,sidk:1 | e_rusvet,h_kayirma |
+
+# basamak: 7
+b7_01 | 1 | Bir yaşlının işini gör | Bugün bir yaşlının bir işine yardım et: poşet, yol, alışveriş. | hizmet:2,merhamet:2 |  |
+b7_02 | 1 | Gizli sadaka | Bugün kimsenin bilmeyeceği şekilde bir sadaka ver. | comertlik:2,ihlas:3 | q_riya |
+b7_03 | 1 | Bir öğrenciye yardım | Bugün bir öğrenciye ders ya da yol konusunda yardım et. | hizmet:2,comertlik:1 |  |
+b7_04 | 1 | Görünmeyen ev işi | Bugün evde kimsenin fark etmeyeceği bir işi yap: bulaşık, çöp, toparlama. | hizmet:2,ihlas:1,tevazu:1 |  |
+b7_05 | 1 | Hasta ziyareti | Bugün bir hastayı ziyaret et ya da ara. | merhamet:2,hizmet:1 | a_hasta |
+b7_06 | 1 | Yalnız birini ara | Bugün yalnız olduğunu bildiğin birini ara. | merhamet:2,hizmet:1 | a_sila |
+b7_07 | 1 | Askıda ekmek | Bugün askıda ekmek bırak ya da birine bir yemek ısmarla. | comertlik:2,ihlas:1 |  |
+b7_08 | 1 | Hayvanlara su | Bugün sokak hayvanları için bir kap su bırak. | merhamet:2 | e_hayvan |
+b7_09 | 1 | Ortak alanı temizle | Bugün bir mescidi ya da ortak bir alanı biraz temizle. | hizmet:2,tevazu:2 |  |
+b7_10 | 1 | Kitap hediye et | Bugün birine faydalı bir kitap hediye et. | comertlik:2 |  |
+b7_11 | 1 | Görevliye ikram | Bugün bir temizlik görevlisine, kuryeye ya da bekçiye ikramda bulun. | comertlik:1,tevazu:2,merhamet:1 | g_hor |
+b7_12 | 1 | Bir yetime destek | Bugün bir yetim ya da ihtiyaç sahibi çocuk için küçük bir destek ol. | merhamet:3,comertlik:1 |  |
+b7_13 | 1 | Komşuya bir tabak | Bugün komşuna bir tabak yemek götür. | comertlik:1,merhamet:1 | h_komsu |
+b7_14 | 1 | Kan bağışı | Bu hafta kan bağışı yap. | hizmet:3,comertlik:1 |  |
+b7_15 | 1 | Öğütsüz dinle | Bugün dertli birini yarım saat, öğüt vermeden dinle. | merhamet:2,hilm:1 | q_katilik |
+b7_16 | 1 | Yol göster | Bugün yolunu kaybetmiş ya da zorlanan birine yardım et. | hizmet:1,merhamet:1 |  |
+b7_17 | 1 | Karşılıksız öğret | Bugün bildiğin bir şeyi karşılıksız öğret. | comertlik:1,hizmet:1 |  |
+b7_18 | 1 | Bir çocuğu sevindir | Bugün bir çocuğu küçük bir hediye ya da ilgiyle sevindir. | merhamet:2,comertlik:1 |  |
+b7_19 | 1 | Bir saat gönüllülük | Bugün bir hayır kurumunda bir saat gönüllü ol. | hizmet:3 |  |
+b7_20 | 1 | Elini öp | Bugün anne babanın elini öp, onlara hizmet et. | edep:2,tevazu:2,merhamet:1 | d_ebeveyn,h_ebeveyn |
+b7_21 | 1 | Taziye | Bugün yakınını kaybetmiş birine taziyede bulun. | merhamet:2 |  |
+b7_22 | 1 | Borçluya kolaylık | Bugün sana borcu olan birine kolaylık göster ya da bir kısmını bağışla. | comertlik:3,merhamet:1 | q_hirs |
+b7_23 | 1 | Fidan dik | Bugün bir fidan dik ya da bir bitkiye bak. | hizmet:1,sukur:1 |  |
+b7_24 | 1 | İsimsiz teşekkür | Bugün birine isimsiz bir teşekkür notu bırak. | ihlas:2,sukur:1 |  |
+b7_25 | 1 | Yükü taşı | Bugün birinin yükünü taşı. | hizmet:2,tevazu:1 |  |
+b7_26 | 1 | Hatayı üstlen | Bugün ortak bir hatayı başkasına yüklemeden üstlen. | tevazu:3,sidk:1 | q_kibir |
+b7_27 | 1 | Beş isim, beş dua | Bugün beş kişi için isim isim dua et. | selim:2,ihlas:1 |  | H
+b7_28 | 1 | Bozuğu onar | Bugün bozuk bir şeyi onar: komşunun, ailenin, okulun. | hizmet:2 |  |
+b7_29 | 1 | Eşlik et | Bugün engelli ya da yaşlı birine yardım et ya da eşlik et. | merhamet:2,hizmet:2 |  |
+b7_30 | 1 | İmkânını paylaş | Bugün bir imkânını (şemsiye, araç, şarj) biriyle paylaş. | comertlik:2 |  |
+b7_31 | 1 | Yalnız akrabaya ziyaret | Bugün yalnız yaşayan bir akrabanı ziyaret et. | merhamet:2,hizmet:1 | a_sila |
+b7_32 | 1 | Çikolatayı bir çocuğa ver | Bugün kendine aldığın bir tatlıyı sokaktaki bir çocuğa ver ve sevincini izle. | comertlik:2,merhamet:1,kanaat:1 |  |

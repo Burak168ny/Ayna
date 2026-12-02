@@ -1,0 +1,175 @@
+// YÜKLER (günahlar ve kötü alışkanlıklar). Onay: taslak — hoca kontrolü bekliyor.
+// id | ağırlık (B=büyük, I=ısrarla büyüyen, K=küçük) | etiket | akşam sorusu | etki (haslet:ağırlık) | neden | kaynak | evrensel soru | bayrak (inanc=evrensel modda gizle, yesilay=destek hattı göster)
+// Not: "Israrla büyüyen" ayrımı İbn Abbas'a nispet edilen "Israrla küçük günah kalmaz" sözüne dayanır; fıkhî bir hüküm değil, kullanıcı için bir yol işaretidir.
+
+# uzuv: goz
+g_namahrem | I | Namahreme bakmak | Bugün gözün harama kaydı mı? | iffet:2,hakimiyet:1 | Bakış kalbe açılan ilk kapıdır; gözün zinası bakmaktır. | Nûr 30; Buhârî, İsti'zân 12 | Bugün gözün, sonradan pişman olacağın yerlere kaydı mı? |
+g_mustehcen | I | Müstehcen içeriğe bakmak | Bugün müstehcen bir içeriğe baktın mı? | iffet:3,hakimiyet:2,zikir:1 | Kalbi karartır, bakışı ve ilişkileri bozar; her bakış bir sonrakini çağırır. | Nûr 30 | Bugün müstehcen içeriğe baktın mı? |
+g_sosyal | I | Sosyal medyada uygunsuz hesaplarda gezinmek | Bugün sosyal medyada uygunsuz hesaplarda gezindin mi? | iffet:2,hakimiyet:1 | Kaydırdıkça kalp kirlenir; algoritma nefsin zaafını öğrenir. |  |  |
+g_hayal | I | Harama bakıp zihinde büyütmek | Bugün gördüğün haram bir şeyi zihninde büyüttün mü? | iffet:2,zikir:1 | Bakışın devamı hayaldir; hayal de kalbi esir alır. |  | Bugün zihnini kirleten bir görüntüyü kafanda büyüttün mü? |
+g_gozdikmek | I | Başkasının nimetine göz dikmek | Bugün birinin sahip olduğuna gözün dikildi mi? | selim:2,sukur:1,kanaat:1 | Göz dikmek hasetin kapısıdır; insanı elindekine kör eder. | Tâhâ 131 |  |
+g_kusur | I | İnsanların kusurlarını kollamak | Bugün başkalarının kusurlarını kollayıp araştırdın mı? | husnuzan:2,selim:1 | Kusur arayan, kendi kusurunu göremez. | Hucurât 12 |  |
+g_mahrem | B | Başkasının özeline izinsiz bakmak | Bugün izinsiz birinin mesajına, telefonuna ya da özeline baktın mı? | emanet:2,husnuzan:1 | Mahremiyet emanettir; izinsiz bakmak güveni yıkar. | Nûr 27 |  |
+g_hor | I | İnsanlara küçümseyerek bakmak | Bugün birine tepeden baktın mı? | tevazu:2,merhamet:1 | Kibir, hakkı kabul etmemek ve insanları küçümsemektir. | Müslim, Îmân 147 |  |
+g_bos | K | Boş görüntülerle vakit öldürmek | Bugün sonradan pişman olacağın kadar boş şey izledin mi? | zikir:1,hakimiyet:1 | Göz neyle dolarsa kalp onunla meşgul olur. |  |  |
+g_siddet | K | Kalbi katılaştıran görüntüler izlemek | Bugün kalbini katılaştıran şiddet ya da dehşet görüntüleri izledin mi? | merhamet:1,zikir:1 | Alıştıkça kalp katılaşır, merhamet körelir. |  |  |
+g_gosteris | K | Gösterişli hayatlara bakıp içini kemirmek | Bugün başkalarının gösterişli hayatına bakıp içini kemirdin mi? | kanaat:2,sukur:1 | Dünya hususunda kendinden aşağıdakine bak ki nimeti küçümseme. | Müslim, Zühd 9 |  |
+g_merak | K | Seni ilgilendirmeyeni kurcalamak | Bugün seni ilgilendirmeyen şeyleri merakla kurcaladın mı? | zikir:1,edep:1 | Kişinin güzelliği, kendisini ilgilendirmeyeni bırakmasıdır. | Tirmizî, Zühd 11 |  |
+
+# uzuv: dil
+d_giybet | B | Gıybet etmek | Bugün birinin arkasından, duysa üzüleceği şekilde konuştun mu? | dilemniyet:3,selim:1,emanet:1 | Gıybet, kardeşinin ölü etini yemeye benzetilmiştir. | Hucurât 12 |  |
+d_yalan | B | Yalan söylemek | Bugün yalan söyledin mi? | sidk:3,dilemniyet:1 | Doğruluk iyiliğe, yalan kötülüğe götürür. | Buhârî, Edeb 69 |  |
+d_sakaYalan | I | "Masum" ya da şaka yalanı | Bugün “küçük” ya da şaka diye yalan söyledin mi? | sidk:2 | Yalanın küçüğü büyüğünün alıştırmasıdır; güldürmek için yalan söyleyene yazıklar olsun denmiştir. | Ebû Dâvûd, Edeb 80 |  |
+d_kufur | I | Kaba ve küfürlü konuşmak | Bugün ağzından kaba ya da küfürlü bir söz çıktı mı? | dilemniyet:2,hilm:1,edep:1 | Mümin; kötü söz söyleyen, lanet eden, çirkin konuşan değildir. | Tirmizî, Birr 48 |  |
+d_lanet | I | Lanet ve beddua etmek | Bugün birine lanet ya da beddua ettin mi? | dilemniyet:2,merhamet:1 | Dil, kalbin tercümanıdır; beddua önce söyleyenin kalbini karartır. | Tirmizî, Birr 48 | Bugün birine kötülük diledin mi? |
+d_nemime | B | Laf taşımak (koğuculuk) | Bugün birinin sözünü, arayı bozacak şekilde başkasına taşıdın mı? | dilemniyet:2,selim:1,emanet:1 | Söz taşıyan cennete giremez buyrulmuştur. | Müslim, Îmân 168 |  |
+d_dedikodu | I | Dedikoduya katılmak | Bugün bir dedikodu sohbetine katıldın mı? | dilemniyet:2,selim:1 | Konuşulan kişi orada olsaydı aynı şeyleri söyler miydin? |  |  |
+d_iftira | B | İftira atmak | Bugün birine yapmadığı bir şeyi yakıştırdın mı? | sidk:2,emanet:2,husnuzan:1 | İftira gıybetin en ağırıdır; masuma eziyettir. | Ahzâb 58 |  |
+d_alay | I | Alay etmek, lakap takmak | Bugün biriyle alay ettin mi ya da onu kıracak bir lakap kullandın mı? | tevazu:2,merhamet:1 | Belki alay edilen, alay edenden hayırlıdır. | Hucurât 11 |  |
+d_bosLaf | K | Boş ve faydasız konuşmak | Bugün gereğinden fazla boş konuştun mu? | dilemniyet:1,zikir:1 | Kişinin güzelliği, kendisini ilgilendirmeyeni bırakmasıdır. | Tirmizî, Zühd 11 |  |
+d_bagirmak | I | Öfkeyle bağırmak | Bugün öfkeyle sesini yükselttin mi? | hilm:2,dilemniyet:1 | Güçlü, öfke anında kendine hâkim olandır. | Buhârî, Edeb 76 |  |
+d_sikayet | K | Sürekli şikâyet etmek | Bugün halinden çokça şikâyet ettin mi? | sukur:2,sabir:1 | Şikâyet, nimetin üstünü örter. |  |  |
+d_ovunme | I | Övünmek, iyiliklerini anlatmak | Bugün kendini övdün mü ya da yaptığın iyilikleri anlattın mı? | tevazu:2,ihlas:1 | “Kendinizi temize çıkarmayın; O, sakınanı daha iyi bilir.” | Necm 32 |  |
+d_yalanYemin | B | Yalan yere yemin | Bugün yalan yere yemin ettin mi? | sidk:3,edep:1 | Yalan yere yemin büyük günahlardan sayılmıştır. | Buhârî, Eymân 16 |  |
+d_cokYemin | K | Her söze yemin katmak | Bugün sözünü inandırmak için sık sık yemin ettin mi? | sidk:1,edep:1 | Sözü doğru olanın yemine ihtiyacı olmaz. |  | Bugün sözünü inandırmak için abartılı teminatlar verdin mi? |
+d_soz | I | Sözünde durmamak | Bugün verdiğin bir sözü tutmadın mı? | sidk:2,emanet:2 | Sözünde durmamak münafığın alametlerinden sayılmıştır. | Buhârî, Îmân 24 |  |
+d_tartisma | K | Haklı çıkmak için tartışmak | Bugün sırf haklı çıkmak için tartıştın mı? | tevazu:1,hilm:1 | Haklıyken bile tartışmayı bırakana cennetin kenarında bir ev vaat edilmiştir. | Ebû Dâvûd, Edeb 7 |  |
+d_sir | I | Sır ifşa etmek | Bugün sana emanet edilen bir sırrı açtın mı? | emanet:2,sidk:1 | Meclisler emanettir. | Ebû Dâvûd, Edeb 32 |  |
+d_dalkavuk | I | Büyük görünene dalkavukluk | Bugün çıkarın için birine yaltaklandın mı? | sidk:2,tevazu:1,ihlas:1 | Büyük görünene dalkavukluk, imanı zedeleyen hasletlerdendir. |  |  |
+d_kirici | I | Kırıcı, incitici söz | Bugün birini sözünle kırdın mı? | merhamet:2,dilemniyet:1 | Kırılan gönül, Allah'ın nazar ettiği yerdir. |  | Bugün birini sözünle kırdın mı? |
+d_ebeveyn | B | Anne babaya sert konuşmak | Bugün anne babana sert çıkıştın ya da “öf” dedin mi? | merhamet:2,edep:2,sabir:1 | Onlara “öf” bile deme, onlara güzel söz söyle. | İsrâ 23 | Bugün anne babana kırıcı davrandın mı? |
+d_fitne | B | Fitne çıkarmak | Bugün insanların arasını açacak bir şey yaptın ya da söyledin mi? | selim:2,emanet:1,dilemniyet:1 | Fitne öldürmekten daha ağırdır. | Bakara 191 |  |
+d_bolucu | I | Bölücülük, “biz ve onlar” kini | Bugün insanları gruplara ayırıp bir kesimi aşağıladın mı? | husnuzan:2,selim:1,merhamet:1 | Bölüştürmek değil, bölücülük yapmak imanı zedeleyen hasletlerdendir. | Âl-i İmrân 103 |  |
+d_sozKesmek | K | Söz kesmek, dinlememek | Bugün birinin sözünü kesip onu dinlemedin mi? | edep:1,tevazu:1 | Dinlemek, karşındakine verdiğin bir hediyedir. |  |  |
+d_isyan | K | Kadere isyan dili | Bugün “neden hep ben” diye isyan ettin mi? | sabir:2,tevekkul:1,sukur:1 | Sabır, ilk sarsıntı anında olandır. | Buhârî, Cenâiz 32 | Bugün “neden hep ben” diye kendine acıdın mı? |
+d_ifsa | I | Ayıp ve günah ifşa etmek | Bugün birinin ayıbını ya da kendi gizli günahını ortaya döktün mü? | emanet:1,iffet:1,merhamet:1 | Kim bir kardeşinin ayıbını örterse Allah da onun ayıbını örter. | Müslim, Birr 58 |  |
+d_abarti | K | Abartmak, süslemek | Bugün anlatırken gerçeği abartıp süsledin mi? | sidk:1 | Abartı, doğruluğun içini boşaltır. |  |  |
+d_soguk | K | Soğuk ve umursamaz cevap | Bugün birine soğuk, umursamaz bir cevap verdin mi? | merhamet:1,tevazu:1 | Güzel söz sadakadır. | Buhârî, Cihâd 128 |  |
+
+# uzuv: kulak
+k_giybet | I | Gıybet dinlemek | Bugün gıybet edilirken dinleyip sustun mu? | dilemniyet:1,selim:1 | Dinleyen de bir bakıma söyleyenin ortağıdır. |  |  |
+k_gizli | I | Gizlice konuşma dinlemek | Bugün başkalarının konuşmasını gizlice dinledin mi? | emanet:2 | İstemedikleri halde bir topluluğun sözünü gizlice dinlemek ağır bir kusurdur. | Buhârî, Ta'bîr 45 |  |
+k_mustehcen | I | Müstehcen söz ve içerik dinlemek | Bugün müstehcen sözlü şeyler dinledin mi? | iffet:2,zikir:1 | Kulaktan giren, kalpte yer edinir. |  |  |
+k_dedikodu | K | Dedikodu programlarına kulak vermek | Bugün dedikodu programlarına ya da sohbetlerine kulak verdin mi? | zikir:1,selim:1 | Kalbin gıdası kulaktan girer. |  |  |
+k_nasihat | K | Doğru sözü kibirle reddetmek | Bugün sana söylenen doğru bir sözü kibirle reddettin mi? | tevazu:2 | Kibir, hakkı kabul etmemektir. | Müslim, Îmân 147 |  |
+k_ovgu | K | Övülmekten haz almak | Bugün övülünce içinde bir kabarma oldu mu? | tevazu:1,ihlas:2 | Övgü, nefsin en sevdiği yemektir. |  |  |
+
+# uzuv: el
+e_hirsizlik | B | Hırsızlık, izinsiz almak | Bugün izinsiz bir şey aldın ya da kullandın mı? | emanet:3,sidk:1 | Kul hakkı tövbeyle değil, ancak sahibine ödenerek düşer. | Mâide 38 |  |
+e_siddet | B | El kaldırmak, şiddet | Bugün birine el kaldırdın mı? | hilm:3,merhamet:2 | Müslüman, elinden ve dilinden insanların emin olduğu kimsedir. | Buhârî, Îmân 4 |  |
+e_hayvan | I | Hayvana eziyet ya da ihmal | Bugün bir hayvana eziyet ettin ya da ihmal ettin mi? | merhamet:2 | Bir kediye eziyet eden kadının azabı anlatılmıştır. | Buhârî, Bed'ü'l-halk 17 |  |
+e_israf | K | İsraf etmek | Bugün bir şeyi (su, elektrik, eşya) israf ettin mi? | kanaat:1,sukur:1 | “Yiyin, için; israf etmeyin.” | A'râf 31 |  |
+e_kopya | I | Kopya, hile, başkasının emeğini sahiplenmek | Bugün sınavda, işte ya da okulda hile yaptın mı? | sidk:2,emanet:2 | Bizi aldatan bizden değildir. | Müslim, Îmân 164 |  |
+e_kumar | B | Kumar ve bahis | Bugün bahis ya da kumar oynadın mı? | kanaat:2,hakimiyet:2,emanet:1 | İçki ve kumar aranıza düşmanlık sokar, sizi Allah'ı anmaktan alıkoyar. | Mâide 90-91 | Bugün bahis ya da kumar oynadın mı? | yesilay
+e_rusvet | B | Rüşvet vermek ya da almak | Bugün rüşvet verdin ya da aldın mı? | emanet:3,sidk:1 | Rüşvet veren de alan da lanetlenmiştir. | Tirmizî, Ahkâm 9 |  |
+e_yorum | I | İnternette kırıcı yorum yazmak | Bugün internette kırıcı bir yorum yazdın ya da paylaştın mı? | dilemniyet:2,merhamet:1 | Klavye de bir dildir; yazılan da sorulur. |  |  |
+e_haber | I | Doğrulamadan haber yaymak | Bugün doğruluğunu bilmediğin bir haberi paylaştın mı? | sidk:2,emanet:1 | Kişiye yalan olarak her duyduğunu söylemesi yeter. | Müslim, Mukaddime 5 |  |
+e_cimri | I | Yardım edebilecekken elini çekmek | Bugün yardım edebilecekken elini çektin mi? | comertlik:2,merhamet:1 | Cimrilik, insanın kendi kalbine kurduğu bir hapistir. |  |  |
+e_borc | I | Ödeyebileceğin borcu geciktirmek | Bugün ödeyebileceğin bir borcu erteledin mi? | emanet:2,sidk:1 | Gücü yetenin borcunu geciktirmesi zulümdür. | Buhârî, Havâlât 1 |  |
+e_cop | K | Çevreyi kirletmek | Bugün yere çöp attın ya da çevreyi kirlettin mi? | edep:1,emanet:1 | Yoldan eziyet veren şeyi kaldırmak imanın şubelerindendir. | Müslim, Îmân 58 |  |
+e_haksizKazanc | B | Haksız kazanç (faiz, dolandırıcılık) | Bugün haksız bir kazanç elde ettin mi? | emanet:3,kanaat:1 | Haksız kazanç bereketi de huzuru da götürür. | Bakara 275 |  |
+e_ofkeKirmak | K | Öfkeyle eşyaya vurmak | Bugün öfkeyle bir şeye vurdun ya da kırdın mı? | hilm:2 | Öfke, sahibine vurduğu ilk darbedir. |  |  |
+e_emanetEsya | K | Emanet eşyayı özensiz kullanmak | Bugün sana emanet bir şeyi özensiz kullandın mı? | emanet:1,edep:1 | Emanet, sahibinin gözüyle korunur. |  |  |
+
+# uzuv: ayak
+a_haramYer | I | Harama götüren yerlere gitmek | Bugün seni harama çağıran bir yere adım attın mı? | iffet:2,hakimiyet:1 | Ayak nereye giderse kalp oraya bağlanır. |  | Bugün sana zarar verdiğini bildiğin bir ortama gittin mi? |
+a_sila | K | Yakınları ihmal etmek | Bugün aramadığın, sormadığın bir yakının seni bekliyor muydu? | merhamet:1,hizmet:1 | Akrabayı gözetmek ömrü ve rızkı bereketlendirir. | Buhârî, Edeb 12 |  |
+a_kibir | K | Böbürlenerek yürümek | Bugün kendini büyük görerek dolaştın mı? | tevazu:2 | “Yeryüzünde böbürlenerek yürüme.” | İsrâ 37 |  |
+a_hayir | K | Hayra gitmekten üşenmek | Bugün bir hayra gitmekten üşendin mi? | sabir:1,hizmet:1 | Hayra giden her adım yazılır. |  | Bugün iyi bir işe gitmekten üşendin mi? |
+a_trafik | I | Trafikte hak ihlali ve öfke | Bugün trafikte başkasının hakkına girdin ya da öfkelendin mi? | emanet:1,hilm:2 | Yolun hakkını verin. | Buhârî, Mezâlim 22 |  |
+a_gece | K | Geceleri amaçsız dolaşmak | Bugün amaçsızca dışarıda vakit kaybettin mi? | hakimiyet:1,zikir:1 | Vakit, sermayedir. |  |  |
+a_hasta | K | Hasta ziyaretini ertelemek | Bugün ziyaret etmen gereken bir hastayı erteledin mi? | merhamet:1,hizmet:1 | Hasta ziyareti Müslümanın Müslüman üzerindeki haklarındandır. | Buhârî, Cenâiz 2 |  |
+
+# uzuv: mide
+m_icki | B | Alkol | Bugün alkol aldın mı? | hakimiyet:3,iffet:1,zikir:1 | İçki her kötülüğün anahtarıdır. | Mâide 90; İbn Mâce, Eşribe 1 | Bugün alkol aldın mı? | yesilay
+m_madde | B | Uyuşturucu ve bağımlılık yapan maddeler | Bugün uyuşturucu ya da bağımlılık yapan bir madde kullandın mı? | hakimiyet:3,iffet:1,emanet:1 | Beden emanettir; aklı örten her şey haramdır. | Müslim, Eşribe 73 | Bugün bağımlılık yapan bir madde kullandın mı? | yesilay
+m_oburluk | K | Tıka basa yemek | Bugün tıka basa yedin mi? | kanaat:2,hakimiyet:1 | Midenin üçte biri yemeğe, üçte biri suya, üçte biri nefese. | Tirmizî, Zühd 47 |  |
+m_haramLokma | B | Haram ya da şüpheli lokma | Bugün kaynağından şüphe ettiğin bir lokmayı yedin mi? | emanet:1,iffet:1,zikir:1 | Haram lokma duanın kabulüne engel olur. | Müslim, Zekât 65 |  | inanc
+m_israf | K | Yemeği çöpe atmak | Bugün yemek israf ettin mi? | sukur:2,kanaat:1 | Nimeti çöpe atmak, şükrü çöpe atmaktır. | A'râf 31 |  |
+m_atistirma | K | Canı çektikçe atıştırmak | Bugün canın çektiği için durmadan atıştırdın mı? | hakimiyet:1,kanaat:1 | Nefsin her isteğine “evet” diyen ona köle olur. |  |  |
+m_begenmemek | K | Sofradaki nimeti beğenmemek | Bugün sofradaki nimeti beğenmeyip kusur buldun mu? | sukur:2 | Resûlullah (s.a.v.) hiçbir yemeği ayıplamazdı. | Buhârî, Et'ime 21 | Bugün önüne konan yemeği küçümsedin mi? |
+m_gece | K | Gece geç saatte tıkınmak | Dün gece geç saatte gereksiz yere yedin mi? | hakimiyet:1,kanaat:1 | Gece yemeği, sabahın ağırlığıdır. |  |  |
+
+# uzuv: iffet
+i_zina | B | Zina | Bugün zina ettin mi? | iffet:4,hakimiyet:2,emanet:1 | “Zinaya yaklaşmayın; o bir hayâsızlıktır.” | İsrâ 32 | Bugün sadakat ve iffet sınırını aştın mı? |
+i_yaklasma | I | Zinaya yaklaştıran adımlar | Bugün seni zinaya yaklaştıran bir adım attın mı (yazışma, buluşma, temas)? | iffet:3,hakimiyet:1 | Ayet “yaklaşmayın” der: yasak, yolun başından başlar. | İsrâ 32 | Bugün seni sınırı aşmaya yaklaştıran bir adım attın mı? |
+i_yalniz | I | Yalnızken kendine hâkim olamamak | Bugün yalnızken kendine hâkim olamadın mı? | iffet:2,hakimiyet:2 | Nefsin en gizli imtihanı yalnızlıktadır; gücü yetmeyene oruç tavsiye edilmiştir. | Buhârî, Savm 10 |  |
+i_yazisma | I | Sınırı aşan yazışmalar | Bugün mahremiyet sınırını aşan bir yazışma yaptın mı? | iffet:2,emanet:1 | Ekran perdesi, hayânın perdesini kaldırmaz. |  |  |
+i_teshir | I | Beğenilmek için bedeni öne çıkarmak | Bugün beğenilmek için bedenini öne çıkaran bir paylaşım yaptın mı? | iffet:2,ihlas:1,tevazu:1 | Beğeni arayan, kendi değerini başkasının gözüne bağlar. |  |  |
+i_aldatma | B | Eşinin güvenini zedelemek | Bugün eşinin güvenini zedeleyen bir şey yaptın mı? | emanet:3,iffet:2,sidk:1 | Sadakat, evliliğin direğidir. |  |  |
+i_saka | K | Hayâsız şakalar | Bugün hayâsız şakalara güldün ya da yaptın mı? | iffet:1,edep:1 | Hayâ imandandır. | Buhârî, Îmân 3 |  |
+i_gizliHesap | I | Gizli hesaplar, ikinci hayat | Bugün kimsenin bilmediği gizli bir hesapta ya da sohbette vakit geçirdin mi? | iffet:2,sidk:1 | Gizlide yaşanan hayat, açıktaki hayatı da çürütür. |  |  |
+i_mahremSoz | K | Mahrem konuları ortada konuşmak | Bugün mahrem konuları hayâsızca konuştun mu? | iffet:1,edep:1 | Hayâ, dilin de örtüsüdür. |  |  |
+
+# uzuv: kalp
+q_kibir | B | Kibir | Bugün kendini birinden üstün gördün mü? | tevazu:3,selim:1 | Kalbinde zerre kadar kibir olan cennete giremez buyrulmuştur. | Müslim, Îmân 147 |  |
+q_ucb | I | Kendini beğenmek (ucb) | Bugün yaptığın bir iyiliği beğenip kendine pay çıkardın mı? | tevazu:2,ihlas:2 | Ucb, ameli içten çürüten kurttur. |  |  |
+q_ibadetKibri | I | İbadetiyle büyüklenmek | Bugün ibadetine ya da düzgünlüğüne bakıp başkalarını küçük gördün mü? | tevazu:3,ihlas:1 | Zillet ve kırıklık getiren günah, izzet ve büyüklenme getiren ibadetten hayırlıdır. | İbn Atâullah, el-Hikem | Bugün kendi “düzgünlüğüne” bakıp başkalarını küçük gördün mü? |
+q_haset | B | Haset | Bugün birinin iyiliğine üzüldün ya da kötülüğüne sevindin mi? | selim:3,sukur:1 | Haset, ateşin odunu yediği gibi iyilikleri yer. | Ebû Dâvûd, Edeb 44 |  |
+q_dost | I | Dostunu dahi kıskanmak | Bugün bir dostunun başarısını içinden kıskandın mı? | selim:2,husnuzan:1 | Dostunu kıskanmak, imanı zedeleyen hasletlerdendir. |  |  |
+q_kiyas | I | Sürekli kendini başkasıyla kıyaslamak | Bugün kendini başkalarıyla kıyaslayıp ya kibirlendin ya da üzüldün mü? | tevazu:1,selim:1,sukur:1 | Kıyas nefsin çarkıdır: bir yerde kibir, bir yerde haset döndürür. |  |  |
+q_bugz | B | Buğz ve kin beslemek | Bugün içinde birine karşı kin büyüttün mü? | selim:3,hilm:1 | Birbirinize buğzetmeyin, haset etmeyin, sırt çevirmeyin. | Müslim, Birr 23 |  |
+q_riya | B | Riyâ (gösteriş) | Bugün bir iyiliği görülmek için yaptın mı? | ihlas:3,tevazu:1 | Riyâ, gizli şirktir. | İbn Mâce, Zühd 21 | Bugün bir iyiliği sırf görülmek için yaptın mı? |
+q_suizan | I | Kötü zan | Bugün biri hakkında delilsiz kötü düşündün mü? | husnuzan:3 | Zandan sakının; zan sözün en yalanıdır. | Buhârî, Edeb 57 |  |
+q_yargi | I | İnsanları yargılamak | Bugün birini yargılayıp kendini ondan iyi saydın mı? | husnuzan:2,tevazu:2 | Kınadığın şeyle imtihan olmaktan kork. |  |  |
+q_hirs | I | Dünya hırsı | Bugün daha fazlası için gözün döndü mü? | kanaat:3,tevekkul:1 | Âdemoğlunun iki vadi altını olsa üçüncüsünü ister. | Buhârî, Rikâk 10 |  |
+q_kaygi | K | Rızık ve gelecek kaygısı | Bugün gelecek kaygısı seni esir aldı mı? | tevekkul:2,sukur:1 | Kuşlar sabah aç çıkar, akşam tok döner; tevekkül böyledir. | Tirmizî, Zühd 33 |  |
+q_umitsizlik | I | Ümitsizlik | Bugün “benden adam olmaz” diye düşündün mü? | tevbe:2,tevekkul:1 | “Allah'ın rahmetinden ümit kesmeyin.” | Zümer 53 | Bugün “ben değişemem” diye düşündün mü? |
+q_nankorluk | K | Nankörlük | Bugün sana verilenleri görmeyip eksiklere takıldın mı? | sukur:2 | “Şükrederseniz artırırım.” | İbrâhîm 7 |  |
+q_gaflet | K | Gaflet | Bugün Allah'ı hiç anmadan geçti mi? | zikir:2 | Kalpler ancak Allah'ı anmakla huzur bulur. | Ra'd 28 | Bugün hiç durup kendine bakmadan geçti mi? |
+q_ofke | I | Öfkeye kapılmak | Bugün öfkene yenildin mi? | hilm:3,sabir:1 | Öfke gelince ayaktaysan otur, geçmezse uzan. | Ebû Dâvûd, Edeb 4 |  |
+q_dunya | K | Dünyaya dalıp gitmek | Bugün dünya işleri kalbini tamamen kapladı mı? | zikir:1,tevekkul:1,kanaat:1 | Dünya elde olsun, kalpte olmasın. |  |  |
+q_zulum | B | Zayıfa zulmetmek | Bugün senden zayıf birine haksızlık ettin mi? | merhamet:3,emanet:2 | Mazlumun bedduasından sakının; onunla Allah arasında perde yoktur. | Buhârî, Zekât 63 |  |
+q_intikam | I | İntikam kurmak | Bugün birinden intikam almayı kurdun mu? | hilm:2,selim:1 | Affetmek, intikamdan daha büyük bir zaferdir. | Şûrâ 40 |  |
+q_tembellik | K | Tembellik ve erteleme | Bugün yapman gerekeni tembellikle erteledin mi? | sabir:1,hakimiyet:1 | Resûlullah (s.a.v.) acizlikten ve tembellikten Allah'a sığınırdı. | Buhârî, Daavât 36 |  |
+q_sabirsizlik | K | Sabırsızlık, acelecilik | Bugün sabırsızlanıp acele ettin mi? | sabir:2 | Acele, olgunlaşmamış meyveyi koparmaktır. |  |  |
+q_katilik | I | Katı kalplilik | Bugün birinin derdine kayıtsız kaldın mı? | merhamet:2 | Merhamet etmeyene merhamet olunmaz. | Buhârî, Edeb 18 |  |
+q_nifak | I | İkiyüzlülük | Bugün birinin yüzüne başka, arkasından başka davrandın mı? | sidk:2,selim:1 | İki yüzlü olan, insanların en kötülerinden sayılmıştır. | Buhârî, Edeb 52 |  |
+q_sohret | K | Şöhret ve beğeni sevdası | Bugün beğeni ve takipçi sayısı kalbini meşgul etti mi? | ihlas:2,tevazu:1 | Şöhret, nefsin tahtıdır. |  |  |
+q_acimak | K | Kendine acıyıp durmak | Bugün kendine acıyarak vakit geçirdin mi? | sabir:1,sukur:1 | Kendine acımak, şükrün gözünü kapatır. |  |  |
+
+# uzuv: kulhakki
+h_hak | B | Kul hakkı yemek | Bugün birinin hakkını (malını, emeğini, sırasını) aldın mı? | emanet:3,sidk:1 | Kul hakkı, sahibi helal etmedikçe düşmez. |  | Bugün birinin hakkını aldın mı? |
+h_emek | I | Emeği hiçe saymak | Bugün birinin emeğini görmezden geldin ya da küçümsedin mi? | emanet:2,sukur:1,tevazu:1 | İşçiye ücretini teri kurumadan verin. | İbn Mâce, Ruhûn 4 |  |
+h_ehliyet | I | İşi ehline vermemek | Bugün bir işi ya da görevi hak etmeyene verdin ya da önerdin mi? | emanet:3 | İş ehline verilmediğinde kıyameti bekleyin. | Buhârî, İlim 2 |  |
+h_kayirma | I | Adam kayırmak | Bugün yakının diye birini haksız yere kayırdın mı? | emanet:2,sidk:1 | Adaleti ayakta tutun; kendiniz ve yakınlarınız aleyhine de olsa. | Nisâ 135 |  |
+h_hile | B | İşe ve tartıya hile katmak | Bugün işinde, alışverişinde ya da tartıda hile yaptın mı? | emanet:3,sidk:2 | “Eksik ölçüp tartanların vay haline!” | Mutaffifîn 1-3 |  |
+h_mesai | I | İşi ve mesaiyi savsaklamak | Bugün ücretini aldığın işi savsakladın mı? | emanet:2,edep:1 | Savsaklanan mesai de kul hakkıdır. |  |  |
+h_odunc | K | Ödüncü geri vermemek | Bugün geri vermen gereken bir şeyi tuttun mu? | emanet:2 | Emanet sahibine döndüğünde içi rahatlar. |  |  |
+h_sira | K | Sırayı, payı çiğnemek | Bugün bir sırada ya da paylaşımda hakkından fazlasını aldın mı? | emanet:1,kanaat:1 | Küçük haklar, büyük hesapların kapısıdır. |  |  |
+h_komsu | I | Komşuyu rahatsız etmek | Bugün komşunu rahatsız ettin mi? | merhamet:1,emanet:1,edep:1 | Komşusu şerrinden emin olmayan iman etmiş olmaz. | Buhârî, Edeb 29 |  |
+h_kamu | I | Kamu malını kendi işine kullanmak | Bugün okulun, işin ya da devletin malını kendi işin için kullandın mı? | emanet:2 | Kamu malı herkesin hakkıdır; helalleşmesi en zor haktır. |  |  |
+h_helallik | I | Kırdığın kişiyle helalleşmeyi ertelemek | Bugün kırdığın biriyle helalleşmeyi erteledin mi? | tevazu:1,emanet:1,selim:1 | Helalleşmek, hesabı dünyada kapatmaktır. |  | Bugün kırdığın birinden özür dilemeyi erteledin mi? |
+h_korsan | K | Başkasının emeğini izinsiz kullanmak | Bugün başkasının emeği olan bir şeyi (yazılım, film, kitap) izinsiz kullandın mı? | emanet:1,sidk:1 | Emek, sahibinindir. |  |  |
+h_ebeveyn | I | Anne babanın hakkını gözetmemek | Bugün anne babanın sana ihtiyacını görmezden geldin mi? | merhamet:2,hizmet:1 | Onlara merhamet kanadını indir. | İsrâ 24 |  |
+h_aile | I | Ailenin hakkını ihmal etmek | Bugün ailenin hakkını (vakit, ilgi, sorumluluk) ihmal ettin mi? | merhamet:1,emanet:2 | En hayırlınız ailesine en hayırlı olanınızdır. | Tirmizî, Menâkıb 63 |  |
+h_sahitlik | B | Hakkı gizlemek, yalan şahitlik | Bugün bildiğin bir hakkı sakladın ya da çarpıttın mı? | sidk:2,emanet:2 | “Şahitliği gizlemeyin.” | Bakara 283 |  |
+h_vakit | K | Başkasının vaktini çalmak | Bugün birini bekletip vaktine girdin mi? | emanet:1,edep:1 | Vakit de bir haktır. |  |  |
+
+# uzuv: ibadet
+n_namaz | B | Namaz kaçırmak | Bugün vaktinde kılamadığın namaz oldu mu? | edep:2,zikir:2 | “Namaz, müminlere vakitleri belirli bir farzdır.” | Nisâ 103 |  | inanc
+n_tadil | I | Namazı aceleyle kılmak | Bugün namazını aceleyle, rükû ve secdeyi tam yapmadan kıldın mı? | edep:3,zikir:1 | Hırsızın en kötüsü namazından çalandır. | Ahmed b. Hanbel, Müsned |  | inanc
+n_husu | K | Namazda aklın dünyada olması | Bugün namazda aklın tamamen dünyadaydı mı? | zikir:2,edep:1 | “Onlar namazlarında huşû içindedirler.” | Mü'minûn 2 |  | inanc
+n_vakit | K | Namazı son ana ertelemek | Bugün namazı son ana kadar erteledin mi? | edep:2 | En sevimli amel vaktinde kılınan namazdır. | Buhârî, Mevâkît 5 |  | inanc
+n_sabah | K | Sabah namazını uykuya feda etmek | Bugün sabah namazını kaçırdın mı? | edep:1,hakimiyet:1,zikir:1 | Sabah namazı, nefse karşı günün ilk zaferidir. |  |  | inanc
+n_kuran | K | Kur'an'dan uzak kalmak | Bugün Kur'an'dan hiç okumadın ya da dinlemedin mi? | zikir:2 | Kur'an kalbin cilasıdır. |  |  | inanc
+n_abdest | K | Abdesti özensiz almak | Bugün abdestini aceleyle, özensiz aldın mı? | edep:1 | Abdest, huzura hazırlıktır. |  |  | inanc
+n_dua | K | Dua etmeyi unutmak | Bugün hiç dua etmedin mi? | zikir:1,tevekkul:1 | Dua ibadetin özüdür. | Tirmizî, Daavât 1 |  | inanc
+n_kaza | K | Kaza namazlarını ertelemek | Bugün kaza borcunu yine erteledin mi? | edep:1,emanet:1 | Borç, ödendikçe hafifler. |  |  | inanc
+n_duzen | K | Günü dağınık geçirmek | Bugün planladığın işleri dağınıklıkla kaçırdın mı? | edep:1,hakimiyet:1 | Düzen, iç huzurun dışarıdaki aynasıdır. |  |  |
+n_sorumluluk | I | Sorumluluktan kaçmak | Bugün üstüne düşen bir sorumluluktan kaçtın mı? | emanet:2,sabir:1 | Her biriniz çobansınız ve sürüsünden sorumludur. | Buhârî, Cum'a 11 |  |
+
+# uzuv: aliskanlik
+l_sigara | I | Sigara ve tütün | Bugün sigara içtin mi? | hakimiyet:2,kanaat:1 | Beden emanettir; kendini tehlikeye atmak emanete ihanettir. | Bakara 195 |  | yesilay
+l_vape | I | Elektronik sigara ve nargile | Bugün elektronik sigara ya da nargile kullandın mı? | hakimiyet:2 | Bağımlılık, nefsin kurduğu tatlı bir hapistir. |  |  | yesilay
+l_ekran | K | Amaçsızca ekranda kaybolmak | Bugün ekranda amaçsızca kaybolduğun oldu mu? | hakimiyet:2,zikir:1 | Vakit, ömrün ta kendisidir. |  |  |
+l_sosyal | K | Sosyal medyada sonsuz kaydırmak | Bugün sosyal medyada amaçsızca kaydırdın mı? | hakimiyet:2,zikir:1,kanaat:1 | Sonsuz kaydırma, sonu gelmeyen bir açlıktır. |  |  |
+l_oyun | K | Oyunda saatlerce kaybolmak | Bugün oyuna ayırdığın vakit seni sorumluluklarından alıkoydu mu? | hakimiyet:2,edep:1 | Oyun dinlendirir; ölçüsüz oyun tüketir. |  |  |
+l_sanskutusu | I | Şans kutusu ve oyun içi bahis | Bugün oyun içi şans kutusuna ya da bahse para verdin mi? | hakimiyet:2,kanaat:2 | Şans kutusu, kumarın çocuklara giydirilmiş kılığıdır. |  |  | yesilay
+l_gece | K | Gereksiz yere geç yatmak | Dün gece gereksiz yere geç yattın mı? | hakimiyet:1,edep:1 | Gece dinlenmek içindir; sabahı geceden kazanırsın. | Nebe' 9-10 |  |
+l_uyku | K | Fazla uyumak | Bugün gereğinden fazla uyudun mu? | hakimiyet:1,sabir:1 | Fazla uyku kalbi ağırlaştırır. |  |  |
+l_seker | K | Tatlıya karşı koyamamak | Bugün tatlıya karşı koyamadın mı? | kanaat:1,hakimiyet:1 | Küçük bir “hayır”, büyük bir özgürlüğün antrenmanıdır. |  |  |
+l_alisveris | K | Gereksiz alışveriş | Bugün ihtiyacın olmayan bir şey aldın mı? | kanaat:2,comertlik:1 | İhtiyaç bitince başlayan alışveriş, nefsin alışverişidir. |  |  |
+l_telefon | K | Telefonu elinden bırakamamak | Bugün telefonu elinden bırakamadın mı? | hakimiyet:1,zikir:1 | Kalbin dikkatini çalan her şey küçük bir puttur. |  | Bugün telefonu elinden bırakamadın mı? |
+l_haber | K | Haberleri durmadan takip etmek | Bugün haberleri durmadan takip edip huzurunu kaçırdın mı? | tevekkul:1,zikir:1 | Elinde olmayanı bırak, elindekini yap. |  |  |
+l_enerji | K | Enerji içeceği ve aşırı kafein | Bugün enerji içeceği ya da aşırı kafein aldın mı? | hakimiyet:1 | Bedenin de senin üzerinde hakkı vardır. | Buhârî, Savm 55 |  |

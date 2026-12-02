@@ -1,0 +1,151 @@
+// TEFEKKÜR SORULARI (gönül havanı). id | soru | etiketler | H = sadece inanç modunda
+t001 | Bugün seni en çok ne çekti? Neden? | nefs |
+t002 | Bugün hangi an “ben” dedin? | tevazu |
+t003 | Bugün kimi kıskandın ve aslında neyi istiyordun? | selim |
+t004 | Bugün sana kim iyilik etti? | sukur |
+t005 | Bugün kimin kalbini kırmış olabilirsin? | merhamet |
+t006 | Bugün neyi “olmazsa olmaz” sandın? Gerçekten öyle mi? | kanaat |
+t007 | Bugün hangi kararını nefsin verdi, hangisini sen? | hakimiyet |
+t008 | Bugün kalbindeki putlardan biri neydi? | zikir | H
+t009 | Bugün en çok ne zaman huzurluydun? | zikir |
+t010 | Bugün yaptığın iyiliği kim gördü? Görmeseydi yine yapar mıydın? | ihlas |
+t011 | Bugün kimi yargıladın? Onun yerinde olsan? | husnuzan |
+t012 | Bugün öfkelendiğin an, öfkenin altında hangi korku vardı? | hilm |
+t013 | Bugün neyi erteledin ve neden? | hakimiyet |
+t014 | Bugün bir nimeti fark ettin mi? Hangisi? | sukur |
+t015 | Bugün sustuğun için sevindiğin bir an oldu mu? | dilemniyet |
+t016 | Bugün dilin kalbinden hızlı mıydı? | dilemniyet |
+t017 | Bugün kimin hakkı sende kaldı? | emanet |
+t018 | Bugün hangi düşünce zihninde en uzun kaldı? | zikir |
+t019 | Bugün Allah'ı en çok ne zaman hatırladın? | zikir | H
+t020 | Bugün en çok neye üzüldün? Bu üzüntü sana ne söylüyor? | sabir |
+t021 | Bugün neyi kontrol etmeye çalıştın, neyi bırakabilirdin? | tevekkul |
+t022 | Bugün birinin sana söylediği hangi söz hâlâ aklında? | selim |
+t023 | Bugün hangi an kendini başkasıyla kıyasladın? | tevazu,selim |
+t024 | Bugün bir hata yaptın mı? Ondan ne öğrendin? | tevbe |
+t025 | Bugün seni en çok kim sabrettirdi? | sabir |
+t026 | Bugün hangi küçük “hayır” seni büyüttü? | hakimiyet |
+t027 | Bugün ne kadar “şimdi”deydin? | zikir |
+t028 | Bugün kimin için dua ettin? Kimin için etmen gerekirdi? | selim | H
+t029 | Bugün yalnız kaldığında ne yaptın? | iffet |
+t030 | Bugün gözün en çok nereye kaydı? | iffet |
+t031 | Bugün bir kez olsun “haklısın” diyebildin mi? | tevazu |
+t032 | Bugün neyi fazla yaptın? | kanaat |
+t033 | Bugün neyi az yaptın? | sabir |
+t034 | Bugün en çok neyi istedin? Onu sana kim verecek? | tevekkul |
+t035 | Bugün sana en çok kim güldü, sen kime güldün? | merhamet |
+t036 | Bugün hangi an dürüst olmak zor geldi? | sidk |
+t037 | Bugün hangi sözünü tuttun, hangisini tutamadın? | sidk |
+t038 | Bugün bir canlıya iyilik ettin mi? | merhamet |
+t039 | Bugün anne babanı ne kadar düşündün? | merhamet |
+t040 | Bugün kimin emeğini görmedin? | emanet |
+t041 | Bugün sahip olduğun bir şeyi vermek zor geldi mi? Neden? | comertlik |
+t042 | Bugün kibrin hangi kılıkta geldi? | tevazu |
+t043 | Bugün hangi an “bunu bana yapamazsın” dedin? | tevazu,hilm |
+t044 | Bugün kime “teşekkür ederim” demeyi unuttun? | sukur |
+t045 | Bugün bir şeyin tadını gerçekten aldın mı? | sukur |
+t046 | Bugün nefsin sana hangi bahaneyi sundu? | nefs |
+t047 | Bugün neyi “sadece bu sefer” diye yaptın? | nefs,hakimiyet |
+t048 | Bugün hangi alışkanlığın seni yönetti? | hakimiyet |
+t049 | Bugün telefonu kaç kez gereksiz yere açtın? Ne arıyordun? | hakimiyet,zikir |
+t050 | Bugün ruhun mu bedenin mi daha çok doydu? | kanaat |
+t051 | Bugün kimseye söylemediğin bir iyilik yaptın mı? | ihlas |
+t052 | Bugün hangi an beğenilmek istedin? | ihlas |
+t053 | Bugün başkasının kusurunu görmek mi kolaydı, kendininkini mi? | husnuzan,tevazu |
+t054 | Bugün sana kötü davranan kişinin derdi ne olabilir? | husnuzan |
+t055 | Bugün birini affettin mi? Affetmek neyi hafifletti? | selim |
+t056 | Bugün kin tuttuğun biri aklına geldi mi? | selim |
+t057 | Bugün seni en çok ne korkuttu? | tevekkul |
+t058 | Bugün bir şeyin sonucunu bırakabildin mi? | tevekkul |
+t059 | Bugün namazda nerelerdeydin? | zikir | H
+t060 | Bugün okuduğun ya da duyduğun bir ayet sana ne dedi? | zikir | H
+t061 | Bugün ölüm aklına geldi mi? Gelseydi neyi değiştirirdin? | zikir |
+t062 | Bugün yarın için ne hazırladın? | muhasebe |
+t063 | Bugün en çok zaman harcadığın şey, en değerli şey miydi? | hakimiyet |
+t064 | Bugün “yeter” dediğin bir an oldu mu? | kanaat |
+t065 | Bugün hangi an sabır, hangi an aceleydin? | sabir |
+t066 | Bugün bir yükü başkasına mı yükledin, kendin mi taşıdın? | emanet |
+t067 | Bugün kime güvendin, kimin güvenini boşa çıkardın? | emanet |
+t068 | Bugün dünkü sana göre neyi daha iyi yaptın? | muhasebe |
+t069 | Bugün içinden geçen ama söylemediğin güzel söz neydi? | dilemniyet |
+t070 | Bugün hangi an gerçekten dinledin? | merhamet |
+t071 | Bugün seni rahatsız eden bir duyguya isim verebilir misin? | zikir |
+t072 | Bugün kendine şefkat gösterdin mi? | merhamet |
+t073 | Bugün düştüğün an ne düşündün: “bitti” mi, “yeniden” mi? | tevbe |
+t074 | Bugün hangi küçük şeyi düzelttin? | edep |
+t075 | Bugün kime hizmet ettin? | hizmet |
+t076 | Bugün senin için kim fedakârlık yaptı? | sukur |
+t077 | Bugün sahip olmadığın bir şey için mi üzüldün, sahip olduğun bir şey için mi sevindin? | sukur,kanaat |
+t078 | Bugün hangi kişi sana ayna oldu? Ondaki hangi huy sende de var? | ayna |
+t079 | Bugün eleştirdiğin şey, senin neyini gösteriyor? | ayna,tevazu |
+t080 | Bugün övündüğün bir şey, kimin lütfuydu? | tevazu | H
+t081 | Bugün bir şeyi “benim” diye sahiplendin mi? Gerçekten senin mi? | kanaat,tevazu |
+t082 | Bugün bir başkasının sevinciyle sevinebildin mi? | selim |
+t083 | Bugün bir zorluğun içinde gizli bir iyilik gördün mü? | sabir,sukur |
+t084 | Bugün neye “evet” dedin ki aslında “hayır” demeliydin? | hakimiyet |
+t085 | Bugün neye “hayır” dedin ki aslında “evet” demeliydin? | comertlik |
+t086 | Bugün en çok kimi düşündün? | zikir |
+t087 | Bugün hangi kapıyı kapattın ki nefsin içeri girmesin? | iffet,hakimiyet |
+t088 | Bugün seni harama yaklaştıran ilk adım neydi? | iffet |
+t089 | Bugün bir şeyi abarttın mı? Neden gerek duydun? | sidk |
+t090 | Bugün hangi an kendin değildin? | sidk |
+t091 | Bugün hayatın sana ne öğretmeye çalıştı? | zikir |
+t092 | Bugün en çok neye vaktin yetmedi, neye fazlasıyla yetti? | hakimiyet |
+t093 | Bugün sana küçük görünen ama büyük olabilecek bir günah var mı? | tevbe |
+t094 | Bugün sana büyük görünen ama küçük olan bir derdin var mı? | tevekkul |
+t095 | Bugün içindeki çocuk ne istedi? | merhamet |
+t096 | Bugün bedenin sana ne söyledi? | edep |
+t097 | Bugün “neden ben?” yerine “bu bana ne öğretiyor?” diyebildin mi? | sabir |
+t098 | Bugün kimin sana ihtiyacı vardı? | hizmet |
+t099 | Bugün hangi an gerçekten mutluydun? Kimin sayesinde? | sukur |
+t100 | Bugün aynaya baksan, en çok neyi görmek istemezdin? | ayna |
+t101 | Bugün kalbinde en çok ne yer kapladı: dünya mı, ahiret mi, insanlar mı? | zikir | H
+t102 | Bugün bir iyiliği karşılık bekleyerek mi yaptın? | ihlas |
+t103 | Bugün hangi an tembellik ettin ve bu sana neye mal oldu? | hakimiyet |
+t104 | Bugün hangi tartışmada haklı çıkmak, doğru olmaktan önemliydi? | tevazu |
+t105 | Bugün birinin sırrını ya da ayıbını korudun mu? | emanet |
+t106 | Bugün yalnız olmadığını hissettin mi? | tevekkul |
+t107 | Bugün küçük bir sünneti yaşatırken ne hissettin? | edep | H
+t108 | Bugün kimin hakkında konuşmak isteyip sustun? | dilemniyet |
+t109 | Bugün sana hediye gibi gelen bir an var mı? | sukur |
+t110 | Bugün bir şey bıraktın mı? Bırakmak nasıl hissettirdi? | kanaat |
+t111 | Bugün nefsinin sesi ile vicdanının sesi arasında kim kazandı? | nefs |
+t112 | Bugün hangi düşünce seni Allah'tan uzaklaştırdı, hangisi yaklaştırdı? | zikir | H
+t113 | Bugün bir başkasının yükünü fark ettin mi? | merhamet |
+t114 | Bugün kendinde değişmesini istediğin bir şey için ne yaptın? | hakimiyet |
+t115 | Bugün sana nasihat edilse, ne söylenmesini isterdin? | ayna |
+t116 | Bugün ihtiyacın olmayan bir şeyin peşinden koştun mu? | kanaat |
+t117 | Bugün bir yanlışı düzeltme fırsatın oldu mu? Kullandın mı? | tevbe |
+t118 | Bugün “inşallah” dediğin işlerde gerçekten bırakabildin mi? | tevekkul | H
+t119 | Bugün bir kişiye hakkını verdin mi? | emanet |
+t120 | Bugün hangi an bir hayvana, bir bitkiye, gökyüzüne baktın? | zikir |
+t121 | Bugün ağır gelen yükün asıl ağırlığı neydi? | sabir |
+t122 | Bugün sana “dur” diyen içindeki sesi duydun mu? | hakimiyet |
+t123 | Bugün kime “öf” dedin, içinden de olsa? | hilm |
+t124 | Bugün gülümsemeni esirgedin mi? | comertlik |
+t125 | Bugün bir hata yaptığında kendine nasıl davrandın? | merhamet,tevbe |
+t126 | Bugün kendini affedebildin mi, yoksa kendine göz mü yumdun? | tevbe |
+t127 | Bugün ne kadar “az” ile mutlu olabildin? | kanaat |
+t128 | Bugün içinde bir “keşke” var mı? Onu yarın nasıl “iyi ki”ye çevirirsin? | tevbe |
+t129 | Bugün senden razı olacak birini düşün. Ne yapardın? | ihlas |
+t130 | Bugün hangi an aklın değil, nefsin konuştu? | nefs |
+t131 | Bugün en çok neye şükretmeyi unuttun? | sukur |
+t132 | Bugün seni rahatsız eden biri, sana hangi sabrı öğretti? | sabir |
+t133 | Bugün kimseye söyleyemediğin bir derdin var mı? Münâcât defterine yazar mısın? | zikir |
+t134 | Bugün seni en çok kim taşıdı? | sukur |
+t135 | Bugün bir başkasının iyiliğini başkasına anlattın mı? | selim |
+t136 | Bugün kaç kez özür diledin, kaç kez dilemen gerekirdi? | tevazu |
+t137 | Bugün en çok hangi kelimeyi kullandın? | dilemniyet |
+t138 | Bugün kalbin daha mı yumuşak, daha mı katı? | merhamet |
+t139 | Bugün sana verilen bir sorumluluğu hakkıyla taşıdın mı? | emanet |
+t140 | Bugün ne kadar sade yaşadın? | kanaat |
+t141 | Bugün hangi an kalbinde bir ferahlık hissettin? Ondan önce ne yapmıştın? | zikir |
+t142 | Bugün başkasına yaptığın bir şeyin sana yapılmasını ister miydin? | selim,emanet |
+t143 | Bugün seni bir adım daha iyi yapan şey neydi? | muhasebe |
+t144 | Bugün seni bir adım geri götüren şey neydi? | muhasebe |
+t145 | Bugün ruhunun da bedenin gibi acıktığını hissettin mi? | zikir |
+t146 | Bugün kime hak verdin ama ona söylemedin? | sidk |
+t147 | Bugün “herkes yapıyor” diye yaptığın bir şey oldu mu? | hakimiyet |
+t148 | Bugün yaptığın her şeyi biri izliyor olsaydı neyi değiştirirdin? | ihlas,iffet |
+t149 | Bugün seni seven birinin gözünden kendine baksan ne görürdün? | merhamet |
+t150 | Bugün yarın sabah ilk ne yapacağına karar verdin mi? | hakimiyet |

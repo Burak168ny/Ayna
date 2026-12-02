@@ -1,0 +1,260 @@
+// AYET, HADİS VE SÖZLER. Onay: taslak. Mealler özetlenmiş/serbest olabilir; hoca kontrolü bekliyor.
+// id | tür (A=ayet, H=hadis, S=söz) | metin | kaynak | etiketler | E (evrensel modda da gösterilebilir)
+// Emin olunmayan nispetler "nispet edilir" diye yazılmıştır.
+
+// ——— Nefis ve mertebeleri
+a01 | A | “Nefse ve onu düzenleyene, sonra ona kötülüğünü de takvasını da ilham edene andolsun ki; onu arındıran kurtulmuş, onu örtüp kirleten ise ziyana uğramıştır.” | Şems 7-10 | nefs,hakimiyet,zikir |
+a02 | A | “Ben nefsimi temize çıkarmam. Çünkü nefis, Rabbimin merhamet ettiği hariç, daima kötülüğü emreder.” | Yûsuf 53 | nefs,tevazu |
+a03 | A | “Kendini kınayan nefse yemin ederim.” | Kıyâme 2 | nefs,tevbe |
+a04 | A | “Ey huzura kavuşmuş nefis! Sen O'ndan razı, O da senden razı olarak Rabbine dön.” | Fecr 27-28 | nefs,zikir |
+a05 | A | “Kim Rabbinin makamından korkar ve nefsini hevâsından alıkoyarsa, şüphesiz cennet onun barınağıdır.” | Nâziât 40-41 | hakimiyet,iffet |
+a06 | A | “Hevâsını kendine ilah edineni gördün mü?” | Câsiye 23 | zikir,ihlas,hakimiyet |
+a07 | A | “Bilesiniz ki kalpler ancak Allah'ı anmakla huzur bulur.” | Ra'd 28 | zikir |
+a08 | A | “Bir toplum kendini değiştirmedikçe Allah onların durumunu değiştirmez.” | Ra'd 11 | tevbe,hakimiyet |
+a09 | A | “Bizim yolumuzda mücadele edenleri elbette yollarımıza ulaştırırız.” | Ankebût 69 | sabir,hakimiyet |
+h01 | H | “Gerçek mücahit, nefsine karşı mücadele edendir.” | Tirmizî, Fedâilü'l-cihâd 2 | nefs,hakimiyet |
+h02 | H | “Akıllı kişi nefsini hesaba çeken ve ölümden sonrası için çalışandır; aciz kişi ise nefsini hevâsına uyduran, sonra da Allah'tan kuru temennilerde bulunandır.” | Tirmizî, Kıyâme 25 | muhasebe,hakimiyet |
+h03 | H | “Allah'ım! Nefsime takvasını ver ve onu arındır; Sen onu arındıranların en hayırlısısın.” | Müslim, Zikir 73 | nefs,iffet |
+h04 | H | “Cehennem nefsin hoşlandığı şeylerle, cennet ise nefsin hoşlanmadığı şeylerle kuşatılmıştır.” | Müslim, Cennet 1 | hakimiyet,sabir |
+h05 | H | “Bedende bir et parçası vardır; o düzelirse bütün beden düzelir, o bozulursa bütün beden bozulur. Dikkat edin, o kalptir.” | Buhârî, Îmân 39 | zikir,selim |
+s01 | S | “Nefsinden razı olmak her isyanın, gafletin ve şehvetin aslıdır; nefsinden razı olmamak ise her itaatin, uyanıklığın ve iffetin aslıdır.” | İbn Atâullah, el-Hikem | nefs,tevazu |
+s02 | S | “Nefis bir ejderhadır; o ölmedi, sadece gücü yetmediğinden donmuş duruyor.” | Mevlânâ, Mesnevî III | nefs,hakimiyet |
+s03 | S | “Bilir misin aynan neden bir şey göstermiyor? Çünkü yüzündeki pas silinmemiş.” | Mevlânâ, Mesnevî I | ayna,tevbe,zikir |
+s04 | S | “Kalp bir aynadır; günahlar onu karartır, tövbe ve zikir cilalar.” | Gazâlî, İhyâ (Acâibü'l-kalb) | ayna,tevbe,zikir |
+s05 | S | “İlim ilim bilmektir, ilim kendin bilmektir; sen kendini bilmezsen, ya nice okumaktır.” | Yunus Emre | ayna,tevazu | E
+s06 | S | “Kendini bilen Rabbini bilir.” | Sûfîlerin meşhur sözü | ayna,zikir |
+s07 | S | “Ölmeden önce ölünüz.” | Sûfîlerin meşhur sözü | nefs,kanaat |
+s08 | S | “Ayinesi iştir kişinin, lafa bakılmaz.” | Ziya Paşa | ayna,sidk | E
+s09 | S | “Bana ayıplarımı hediye edene Allah rahmet etsin.” | Hz. Ömer'e nispet edilir | ayna,tevazu |
+s10 | S | “Hesaba çekilmeden önce kendinizi hesaba çekin; tartılmadan önce kendinizi tartın.” | Hz. Ömer (Tirmizî, Kıyâme 25'te nakledilir) | muhasebe |
+s11 | S | Nefis bir at gibidir: terbiye edilirse seni menzile taşır, başıboş bırakılırsa uçuruma. | Gazâlî'nin benzetmesinden | nefs,hakimiyet | E
+s12 | S | Nefis ilk gün dağ gibi görünür; her küçük “hayır”, o dağdan bir taş eksiltir. |  | nefs,hakimiyet | E
+
+// ——— Tövbe ve ümit
+a10 | A | “De ki: Ey kendi aleyhine haddi aşan kullarım! Allah'ın rahmetinden ümidinizi kesmeyin. Allah bütün günahları bağışlar.” | Zümer 53 | umit,tevbe |
+a11 | A | “Allah tövbe edenleri sever, temizlenenleri sever.” | Bakara 222 | tevbe |
+a12 | A | “Tövbe edip iman eden ve salih amel işleyenlerin kötülüklerini Allah iyiliklere çevirir.” | Furkân 70 | tevbe,umit |
+a13 | A | “Bir hayâsızlık yaptıklarında ya da kendilerine zulmettiklerinde Allah'ı hatırlayıp günahlarının bağışlanmasını dilerler ve bile bile yaptıklarında ısrar etmezler.” | Âl-i İmrân 135 | tevbe |
+a14 | A | “İyilikler kötülükleri giderir.” | Hûd 114 | tevbe,hizmet |
+a15 | A | “Ey iman edenler! Allah'a içten bir tövbe ile tövbe edin.” | Tahrîm 8 | tevbe,ihlas |
+a16 | A | “Kim bir kötülük yapar ya da nefsine zulmeder de sonra Allah'tan bağışlanma dilerse, Allah'ı bağışlayıcı ve merhametli bulur.” | Nisâ 110 | tevbe,umit |
+a17 | A | “Rahmetim her şeyi kuşatmıştır.” | A'râf 156 | umit |
+a18 | A | “Şüphesiz güçlükle beraber bir kolaylık vardır.” | İnşirâh 5-6 | sabir,umit |
+a19 | A | “Kullarım sana beni sorarlarsa, şüphesiz ben çok yakınım.” | Bakara 186 | umit,zikir |
+a20 | A | “Biz ona şah damarından daha yakınız.” | Kâf 16 | zikir |
+h06 | H | “Âdemoğlu çok hata eder; hata edenlerin en hayırlısı tövbe edenlerdir.” | Tirmizî, Kıyâme 49 | tevbe |
+h07 | H | “Allah, kulunun tövbesine, çölde devesini kaybedip sonra bulan kimsenin sevincinden daha çok sevinir.” | Müslim, Tevbe 1 | tevbe,umit |
+h08 | H | “Kulum Bana bir karış yaklaşırsa, Ben ona bir arşın yaklaşırım. Bana yürüyerek gelene, Ben koşarak gelirim.” | Buhârî, Tevhîd 15 | umit,zikir |
+h09 | H | “Ben kulumun Beni zannı üzereyim.” | Buhârî, Tevhîd 15 | umit,husnuzan |
+h10 | H | “Rahmetim gazabımı geçmiştir.” | Buhârî, Tevhîd 22 | umit |
+h11 | H | “Eğer siz hiç günah işlemeseydiniz, Allah sizi giderir, günah işleyip tövbe eden bir topluluk getirirdi.” | Müslim, Tevbe 9 | tevbe,umit |
+h12 | H | “Günahından tövbe eden, hiç günah işlememiş gibidir.” | İbn Mâce, Zühd 30 | tevbe |
+h13 | H | “Nerede olursan ol Allah'tan kork; kötülüğün ardından bir iyilik yap ki onu silsin; insanlara güzel ahlakla davran.” | Tirmizî, Birr 55 | tevbe,edep |
+h14 | H | “Ben her gün Allah'a yetmiş defadan fazla istiğfar eder, tövbe ederim.” | Buhârî, Daavât 3 | tevbe,tevazu |
+h15 | H | “Ey kalpleri çeviren Allah'ım, kalbimi dinin üzere sabit kıl.” | Tirmizî, Kader 7 | tevbe,zikir |
+s13 | S | “Gel, gel, ne olursan ol yine gel… Bizim dergâhımız ümitsizlik dergâhı değildir; yüz kere tövbeni bozmuş olsan da yine gel.” | Mevlânâ'ya nispet edilir (Ebû Saîd-i Ebu'l-Hayr'a ait olduğu da söylenir) | umit,tevbe |
+s14 | S | “Allah diyen mahrum olmaz.” |  | umit |
+s15 | S | Düşmek insana, kalkmak mümine yakışır. |  | tevbe |
+s16 | S | Düşmeyen değil, her seferinde yeniden kalkan güçlüdür. |  | tevbe,sabir | E
+s17 | S | Kapı, çalan için hep açıktır. |  | umit | E
+s18 | S | “Otuz yıl Allah'ı aradım; bir de baktım ki O beni arıyormuş.” | Bayezid-i Bistâmî'ye nispet edilir | umit,zikir |
+
+// ——— Muhasebe, zaman, ölüm
+a21 | A | “Ey iman edenler! Allah'tan korkun ve herkes yarın için ne hazırladığına baksın.” | Haşr 18 | muhasebe |
+a22 | A | “Allah'ı unutan, bu yüzden Allah'ın da onlara kendilerini unutturduğu kimseler gibi olmayın.” | Haşr 19 | zikir,muhasebe |
+a23 | A | “Kitabını oku! Bugün hesap sorucu olarak sana nefsin yeter.” | İsrâ 14 | muhasebe,sidk |
+a24 | A | “Kim zerre kadar hayır işlerse onu görür; kim zerre kadar şer işlerse onu görür.” | Zilzâl 7-8 | muhasebe,hizmet |
+a25 | A | “Asra yemin olsun ki insan ziyandadır; ancak iman edip salih amel işleyenler, birbirine hakkı ve sabrı tavsiye edenler müstesna.” | Asr 1-3 | sabir,sidk |
+a26 | A | “O, hanginizin daha güzel amel yapacağını sınamak için ölümü ve hayatı yaratandır.” | Mülk 2 | muhasebe,ihlas |
+h16 | H | “İki nimet vardır ki insanların çoğu onlarda aldanmıştır: sağlık ve boş vakit.” | Buhârî, Rikâk 1 | sukur,hakimiyet |
+h17 | H | “Dünyada bir garip ya da yolcu gibi ol.” | Buhârî, Rikâk 3 | kanaat,tevekkul |
+h18 | H | “Lezzetleri yok eden ölümü çokça anın.” | Tirmizî, Zühd 4 | zikir,kanaat |
+h19 | H | “Allah katında amellerin en sevimlisi, az da olsa devamlı olanıdır.” | Buhârî, Rikâk 18 | kanaat,sabir |
+s19 | S | “İnsanlar uykudadır; ölünce uyanırlar.” | Hz. Ali'ye nispet edilir | zikir |
+s20 | S | Vakit, ömrün ta kendisidir; harcanan vakit, harcanan ömürdür. |  | hakimiyet | E
+s21 | S | “Damlaya damlaya göl olur.” | Atasözü | kanaat,sabir | E
+s22 | S | Bugün bir adım; yarın bir adım. Yol, adımlarla kısalır. |  | kanaat,sabir | E
+
+// ——— İhlas ve riyâ
+h20 | H | “Ameller ancak niyetlere göredir.” | Buhârî, Bed'ü'l-vahy 1 | ihlas,niyet |
+h21 | H | “Allah sizin suretlerinize ve mallarınıza bakmaz; kalplerinize ve amellerinize bakar.” | Müslim, Birr 34 | ihlas |
+h22 | H | “Sağ elinin verdiğini sol eli bilmeyecek kadar gizli sadaka veren kişi, Arş'ın gölgesinde gölgelenecektir.” | Buhârî, Ezân 36 | ihlas,comertlik |
+h23 | H | “Sizin için en çok korktuğum şey küçük şirktir: riyâ.” | Ahmed b. Hanbel, Müsned | ihlas |
+a27 | A | “Biz sizi sadece Allah rızası için doyuruyoruz; sizden bir karşılık da teşekkür de beklemiyoruz.” | İnsân 9 | ihlas,comertlik |
+a28 | A | “Sadakalarınızı başa kakarak ve eziyet ederek boşa çıkarmayın.” | Bakara 264 | ihlas,comertlik |
+s23 | S | “Amellerin suretleri dikili kalıplardır; ruhları ise ihlas sırrının onlarda bulunmasıdır.” | İbn Atâullah, el-Hikem | ihlas |
+s24 | S | “İnsanlar için ameli terk etmek riyâdır; insanlar için amel etmek şirktir. İhlas, Allah'ın seni bu ikisinden kurtarmasıdır.” | Fudayl b. İyâz (Kuşeyrî, Risâle) | ihlas |
+s25 | S | “Nefsini yokluk toprağına göm; gömülmeyen tohum tam yetişmez.” | İbn Atâullah, el-Hikem | tevazu,ihlas |
+s26 | S | İyilik, kimse görmediğinde de iyiliktir. |  | ihlas | E
+s27 | S | Görülmek için yapılan iyilik, görüldüğü an biter. |  | ihlas | E
+
+// ——— Tevazu ve kibir
+h24 | H | “Kalbinde zerre kadar kibir bulunan cennete giremez. Allah güzeldir, güzeli sever. Kibir, hakkı kabul etmemek ve insanları küçümsemektir.” | Müslim, Îmân 147 | tevazu |
+h25 | H | “Sadaka malı eksiltmez. Affeden kulun Allah ancak izzetini artırır. Allah için alçak gönüllü olanı Allah yükseltir.” | Müslim, Birr 69 | tevazu,comertlik,hilm |
+a29 | A | “İnsanlardan yüz çevirme ve yeryüzünde böbürlenerek yürüme. Yürüyüşünde ölçülü ol, sesini alçalt.” | Lokmân 18-19 | tevazu,edep |
+a30 | A | “Rahmân'ın kulları yeryüzünde tevazu ile yürürler; cahiller onlara laf attığında ‘selâm’ derler.” | Furkân 63 | tevazu,hilm |
+a31 | A | “Allah katında en değerliniz, takvaca en ileri olanınızdır.” | Hucurât 13 | tevazu,husnuzan |
+a32 | A | “Kendinizi temize çıkarmayın; O, kimin sakındığını daha iyi bilir.” | Necm 32 | tevazu |
+a33 | A | “Elinizden çıkana üzülmeyesiniz, Allah'ın size verdiğiyle de şımarmayasınız diye.” | Hadîd 23 | tevazu,kanaat,sabir |
+s28 | S | “Zillet ve kırıklık getiren bir günah, izzet ve büyüklenme getiren bir ibadetten hayırlıdır.” | İbn Atâullah, el-Hikem | tevazu |
+s29 | S | Başak dolunca başını eğer. | Atasözü | tevazu | E
+s30 | S | “Dövene elsiz gerek, sövene dilsiz gerek; derviş gönülsüz gerek, sen derviş olamazsın.” | Yunus Emre | tevazu,hilm |
+s31 | S | Kendini birinden üstün gördüğün an, aynayı tekrar sil. |  | tevazu,ayna | E
+s32 | S | Herkesi kendinden üstün bil; kimin makbul olduğunu ancak Allah bilir. | Tasavvuf edebinden | tevazu,husnuzan |
+s33 | S | “Ya olduğun gibi görün, ya göründüğün gibi ol.” | Mevlânâ'ya nispet edilir | sidk,ihlas | E
+
+// ——— Dil
+h26 | H | “Müslüman, elinden ve dilinden Müslümanların emin olduğu kimsedir.” | Buhârî, Îmân 4 | dilemniyet |
+h27 | H | “Allah'a ve ahiret gününe inanan ya hayır söylesin ya da sussun.” | Buhârî, Rikâk 23 | dilemniyet |
+h28 | H | “Kim iki çenesi arasındakini ve iki bacağı arasındakini korumaya söz verirse, ben de ona cenneti garanti ederim.” | Buhârî, Rikâk 23 | dilemniyet,iffet |
+h29 | H | “Kişinin, kendisini ilgilendirmeyen şeyi bırakması, Müslümanlığının güzelliğindendir.” | Tirmizî, Zühd 11 | dilemniyet,edep |
+h30 | H | “Doğruluk iyiliğe, iyilik cennete götürür. Yalan kötülüğe, kötülük ateşe götürür.” | Buhârî, Edeb 69 | sidk |
+h31 | H | “Kişiye yalan olarak, her duyduğunu söylemesi yeter.” | Müslim, Mukaddime 5 | sidk,dilemniyet |
+h32 | H | “Münafığın alameti üçtür: konuşunca yalan söyler, söz verince sözünden döner, kendisine bir şey emanet edilince hıyanet eder.” | Buhârî, Îmân 24 | sidk,emanet |
+h33 | H | “Güzel söz sadakadır.” | Buhârî, Cihâd 128 | dilemniyet,comertlik |
+h34 | H | “Mümin; kötü söz söyleyen, lanet eden, çirkin ve hayâsız konuşan biri değildir.” | Tirmizî, Birr 48 | dilemniyet,edep |
+a34 | A | “Ey iman edenler! Zannın çoğundan sakının; çünkü zannın bir kısmı günahtır. Birbirinizin kusurunu araştırmayın, birbirinizin gıybetini yapmayın.” | Hucurât 12 | dilemniyet,husnuzan |
+a35 | A | “Bir topluluk diğer bir toplulukla alay etmesin; belki onlar kendilerinden daha hayırlıdırlar. Birbirinizi kötü lakaplarla çağırmayın.” | Hucurât 11 | tevazu,dilemniyet |
+a36 | A | “Hakkında bilgin olmayan şeyin ardına düşme; kulak, göz ve gönül, bunların hepsi ondan sorumludur.” | İsrâ 36 | sidk,iffet |
+a37 | A | “Müminler kurtuluşa ermiştir: Onlar namazlarında huşû içindedirler ve boş söz ve işlerden yüz çevirirler.” | Mü'minûn 1-3 | zikir,dilemniyet |
+a38 | A | “Boş şeylere rastladıklarında vakarla geçip giderler.” | Furkân 72 | dilemniyet,edep |
+s34 | S | “Tatlı dil yılanı deliğinden çıkarır.” | Atasözü | dilemniyet,hilm | E
+s35 | S | Söz ağızdan çıkana kadar senin esirin; çıktıktan sonra sen onun esirisin. | Hikmet sözü | dilemniyet | E
+s36 | S | Konuşmadan önce üç kapıdan geçir: Doğru mu? Gerekli mi? Güzel mi? |  | dilemniyet,sidk | E
+s37 | S | “Bir kez gönül yıktın ise, bu kıldığın namaz değil.” | Yunus Emre | merhamet,dilemniyet |
+
+// ——— Öfke, yumuşaklık, affetmek
+h35 | H | “Güçlü kişi güreşte yenen değil, öfke anında kendine hâkim olandır.” | Buhârî, Edeb 76 | hilm |
+h36 | H | “Allah yumuşaktır, her işte yumuşaklığı sever.” | Müslim, Birr 77 | hilm,merhamet |
+h37 | H | “Yumuşaklık neye girerse onu güzelleştirir; neden çıkarsa onu çirkinleştirir.” | Müslim, Birr 78 | hilm |
+h38 | H | “Biriniz ayaktayken öfkelenirse otursun; öfkesi giderse ne âlâ, gitmezse uzansın.” | Ebû Dâvûd, Edeb 4 | hilm |
+a39 | A | “Onlar öfkelerini yutarlar ve insanları affederler. Allah iyilik yapanları sever.” | Âl-i İmrân 134 | hilm,selim |
+a40 | A | “Allah'tan bir rahmet sebebiyle onlara yumuşak davrandın. Eğer kaba ve katı kalpli olsaydın, etrafından dağılıp giderlerdi.” | Âl-i İmrân 159 | hilm,merhamet |
+a41 | A | “Affetsinler, hoş görsünler. Allah'ın sizi bağışlamasını istemez misiniz?” | Nûr 22 | selim,hilm |
+a42 | A | “İyilikle kötülük bir olmaz. Sen kötülüğü en güzel şekilde sav; o zaman aranızda düşmanlık bulunan kimse sanki sıcak bir dost oluverir.” | Fussilet 34 | hilm,selim |
+a43 | A | “Affı tut, iyiliği emret, cahillerden yüz çevir.” | A'râf 199 | hilm |
+a44 | A | “Kötülüğün karşılığı, ona denk bir kötülüktür. Ama kim affeder ve barışı sağlarsa, onun mükâfatı Allah'a aittir.” | Şûrâ 40 | hilm,selim |
+s38 | S | “Ey oğul! Öfke bize, uysallık sana; gücenmek bize, gönül almak sana.” | Şeyh Edebali'ye nispet edilir | hilm,tevazu |
+s39 | S | Öfkeyle kalkan, zararla oturur. | Atasözü | hilm | E
+s40 | S | Affetmek, kendi kalbindeki zinciri çözmektir. |  | selim,hilm | E
+
+// ——— Kalp: haset, kin, hüsnüzan
+h39 | H | “Birbirinize haset etmeyin, buğzetmeyin, sırt çevirmeyin. Ey Allah'ın kulları, kardeş olun.” | Müslim, Birr 23 | selim |
+h40 | H | “Sizden biriniz kendisi için istediğini kardeşi için de istemedikçe gerçekten iman etmiş olmaz.” | Buhârî, Îmân 7 | selim,merhamet |
+h41 | H | “Zandan sakının; çünkü zan sözlerin en yalanıdır.” | Buhârî, Edeb 57 | husnuzan |
+h42 | H | “İyilik güzel ahlaktır. Günah ise kalbini tırmalayan ve insanların bilmesinden hoşlanmadığın şeydir.” | Müslim, Birr 14 | edep,muhasebe |
+s41 | S | Kardeşin için yetmiş mazeret ara; bulamazsan “benim bilmediğim bir mazereti vardır” de. | Selef sözü | husnuzan |
+s42 | S | Haset, başkasının değil kendi kalbinin ateşidir. |  | selim | E
+s43 | S | Kıyas nefsin çarkıdır: bir yerde kibir, bir yerde haset döndürür. |  | selim,tevazu | E
+s44 | S | Başkasının kusuruna bakarken bir parmağın ona, üç parmağın sana döner. |  | husnuzan,tevazu | E
+
+// ——— Kanaat, şükür, tevekkül
+h43 | H | “Zenginlik mal çokluğu değil, gönül zenginliğidir.” | Buhârî, Rikâk 15 | kanaat |
+h44 | H | “Dünya hususunda sizden aşağıdakilere bakın, sizden yukarıdakilere bakmayın; bu, Allah'ın size verdiği nimeti küçük görmemeniz için daha uygundur.” | Müslim, Zühd 9 | kanaat,sukur |
+h45 | H | “Âdemoğlunun iki vadi dolusu altını olsa, üçüncüsünü ister. Onun gözünü ancak toprak doyurur.” | Buhârî, Rikâk 10 | kanaat |
+h46 | H | “Müminin durumu ne hoştur! Her hali hayırdır. Sevindiğinde şükreder, bu ona hayır olur; başına bir sıkıntı gelince sabreder, bu da ona hayır olur.” | Müslim, Zühd 64 | sukur,sabir |
+h47 | H | “Siz Allah'a hakkıyla tevekkül etseydiniz, kuşları rızıklandırdığı gibi sizi de rızıklandırırdı: sabah aç çıkar, akşam tok dönerler.” | Tirmizî, Zühd 33 | tevekkul |
+h48 | H | “İnsanlara teşekkür etmeyen, Allah'a da şükretmez.” | Ebû Dâvûd, Edeb 11 | sukur |
+h49 | H | “Allah'ım! Senden hidayet, takva, iffet ve gönül zenginliği isterim.” | Müslim, Zikir 72 | kanaat,iffet |
+h50 | H | “İnsan, midesinden daha kötü bir kap doldurmamıştır. Midenin üçte biri yemeğe, üçte biri suya, üçte biri nefese.” | Tirmizî, Zühd 47 | kanaat,hakimiyet |
+a45 | A | “Şükrederseniz elbette size nimetimi artırırım.” | İbrâhîm 7 | sukur |
+a46 | A | “Allah'ın nimetlerini saymaya kalksanız sayamazsınız.” | İbrâhîm 34 | sukur |
+a47 | A | “Beni anın ki Ben de sizi anayım; Bana şükredin, nankörlük etmeyin.” | Bakara 152 | zikir,sukur |
+a48 | A | “Kim Allah'a tevekkül ederse, O ona yeter.” | Talâk 3 | tevekkul |
+a49 | A | “Kim Allah'tan sakınırsa, Allah ona bir çıkış yolu açar ve onu ummadığı yerden rızıklandırır.” | Talâk 2-3 | tevekkul,iffet |
+a50 | A | “Bir işe azmettiğin zaman Allah'a tevekkül et.” | Âl-i İmrân 159 | tevekkul |
+a51 | A | “Gözlerini, onlardan bazılarına verdiğimiz dünya hayatının süsüne dikme.” | Tâhâ 131 | kanaat,iffet |
+a52 | A | “Yiyin, için fakat israf etmeyin. Allah israf edenleri sevmez.” | A'râf 31 | kanaat |
+s45 | S | “Mal da yalan, mülk de yalan; var biraz da sen oyalan.” | Yunus Emre | kanaat |
+s46 | S | Kanaat, tükenmeyen bir hazinedir. | Selef sözü | kanaat | E
+s47 | S | Elindekine şükretmeyen, eline geçecekle de doymaz. |  | sukur,kanaat | E
+s48 | S | Elinden geleni yap, gerisini bırak. |  | tevekkul | E
+s49 | S | “Sabrın sonu selamettir.” | Atasözü | sabir | E
+
+// ——— Sabır ve imtihan
+a53 | A | “Sabır ve namazla yardım isteyin. Şüphesiz Allah sabredenlerle beraberdir.” | Bakara 153 | sabir |
+a54 | A | “Sizi biraz korku, açlık, mallardan, canlardan ve ürünlerden eksiltmekle imtihan edeceğiz. Sabredenleri müjdele; onlar bir musibete uğradıklarında ‘Biz Allah'ınız ve O'na döneceğiz’ derler.” | Bakara 155-156 | sabir,tevekkul |
+a55 | A | “Allah bir kimseye gücünün yetmeyeceği bir yük yüklemez.” | Bakara 286 | sabir,umit |
+a56 | A | “İnsanlar ‘İman ettik’ demekle, imtihan edilmeden bırakılacaklarını mı sandılar?” | Ankebût 2 | sabir |
+h51 | H | “Sabır, musibetin ilk sarsıntısı anında olandır.” | Buhârî, Cenâiz 32 | sabir |
+h52 | H | “Mükâfatın büyüklüğü belanın büyüklüğüne göredir. Allah bir topluluğu sevdiğinde onları imtihan eder; kim razı olursa rıza onundur.” | Tirmizî, Zühd 57 | sabir,umit |
+h53 | H | “Kuvvetli mümin, zayıf müminden daha hayırlıdır. Sana fayda verecek şeye sarıl, Allah'tan yardım iste ve acizlik gösterme.” | Müslim, Kader 34 | hakimiyet,tevekkul |
+s50 | S | Fırtınada ayakta kalmak da bir yolculuktur. |  | sabir | E
+
+// ——— İffet ve hayâ
+a57 | A | “Mümin erkeklere söyle: Gözlerini haramdan sakınsınlar, iffetlerini korusunlar. Bu onlar için daha temizdir.” | Nûr 30 | iffet |
+a58 | A | “Zinaya yaklaşmayın; çünkü o bir hayâsızlıktır ve çok kötü bir yoldur.” | İsrâ 32 | iffet |
+h54 | H | “Hayâ imandandır.” | Buhârî, Îmân 16 | iffet |
+h55 | H | “Utanmıyorsan dilediğini yap.” | Buhârî, Enbiyâ 54 | iffet,edep |
+h56 | H | “Ey gençler! Gücü yeten evlensin… Gücü yetmeyen oruç tutsun; çünkü oruç onun için bir kalkandır.” | Buhârî, Savm 10 | iffet,hakimiyet |
+h57 | H | “Helal de bellidir, haram da bellidir; ikisi arasında şüpheli şeyler vardır. Şüphelilerden sakınan dinini ve ırzını korumuş olur.” | Buhârî, Îmân 39 | iffet,emanet |
+h58 | H | “Sana şüphe veren şeyi bırak, şüphe vermeyene yönel.” | Tirmizî, Kıyâme 60 | iffet,emanet |
+s51 | S | İlk bakış senin değildir; ikincisi senindir. | Hz. Ali'ye yönelik hadisten (Ebû Dâvûd, Nikâh 43) | iffet |
+s52 | S | Hayâ, insanın kendine taktığı en güzel süstür. |  | iffet | E
+s53 | S | Yalnızlık, nefsin gerçek imtihan salonudur. |  | iffet,hakimiyet | E
+
+// ——— Kul hakkı, emanet, adalet
+a59 | A | “Allah size, emanetleri ehline vermenizi ve insanlar arasında hükmettiğinizde adaletle hükmetmenizi emreder.” | Nisâ 58 | emanet |
+a60 | A | “Ey iman edenler! Kendiniz, anne babanız ve yakınlarınız aleyhine de olsa, adaleti ayakta tutan şahitler olun.” | Nisâ 135 | emanet,sidk |
+a61 | A | “Eksik ölçüp tartanların vay haline! Onlar insanlardan alırken tam alır, onlara verirken eksik verirler.” | Mutaffifîn 1-3 | emanet |
+h59 | H | “Müflis kimdir biliyor musunuz? Ümmetimden müflis; namaz, oruç ve zekâtla gelen, fakat şuna sövmüş, buna iftira etmiş, şunun malını yemiş… kimsedir. Onun iyilikleri hak sahiplerine verilir.” | Müslim, Birr 59 | emanet,dilemniyet |
+h60 | H | “Kimin üzerinde kardeşinin bir hakkı varsa, dinar ve dirhemin olmadığı gün gelmeden bugün helalleşsin.” | Buhârî, Mezâlim 10 | emanet |
+h61 | H | “Zulüm, kıyamet gününde karanlıklardır.” | Buhârî, Mezâlim 8 | emanet,merhamet |
+h62 | H | “Mazlumun bedduasından sakın; çünkü onunla Allah arasında perde yoktur.” | Buhârî, Zekât 63 | merhamet,emanet |
+h63 | H | “İşçiye ücretini, teri kurumadan verin.” | İbn Mâce, Ruhûn 4 | emanet |
+h64 | H | “Bizi aldatan bizden değildir.” | Müslim, Îmân 164 | emanet,sidk |
+h65 | H | “İş ehline verilmediği zaman kıyameti bekle.” | Buhârî, İlim 2 | emanet |
+h66 | H | “Hepiniz çobansınız ve hepiniz sürünüzden sorumlusunuz.” | Buhârî, Cum'a 11 | emanet |
+h67 | H | “Kim bir Müslümanın ayıbını örterse, Allah da kıyamet günü onun ayıbını örter.” | Buhârî, Mezâlim 3 | emanet,merhamet |
+s54 | S | Kul hakkı, tövbeyle değil helallikle kapanan tek kapıdır. |  | emanet |
+s55 | S | Emanet, sahibinin gözüyle korunur. |  | emanet | E
+
+// ——— Merhamet, cömertlik, hizmet
+a62 | A | “Sevdiğiniz şeylerden harcamadıkça iyiliğe asla eremezsiniz.” | Âl-i İmrân 92 | comertlik,hizmet |
+a63 | A | “Kendileri ihtiyaç içinde olsalar bile onları kendilerine tercih ederler. Kim nefsinin cimriliğinden korunursa, işte onlar kurtuluşa erenlerdir.” | Haşr 9 | hizmet,comertlik |
+a64 | A | “Yemeği, kendi canları çektiği halde yoksula, yetime ve esire yedirirler.” | İnsân 8 | comertlik,hizmet |
+a65 | A | “Anne babana iyilik et. Onlardan biri ya da ikisi yanında yaşlanırsa, onlara ‘öf’ bile deme… Onlara merhamet kanadını indir.” | İsrâ 23-24 | merhamet,edep |
+h68 | H | “Merhamet etmeyene merhamet olunmaz.” | Buhârî, Edeb 18 | merhamet |
+h69 | H | “Kul, kardeşinin yardımında olduğu sürece Allah da onun yardımındadır.” | Müslim, Zikir 38 | hizmet |
+h70 | H | “Kardeşini güler yüzle karşılamak da olsa, iyilikten hiçbir şeyi küçük görme.” | Müslim, Birr 144 | comertlik,merhamet |
+h71 | H | “Kardeşine tebessüm etmen sadakadır.” | Tirmizî, Birr 36 | comertlik |
+h72 | H | “Susamış bir köpeğe su veren adamı Allah bağışladı.” | Buhârî, Müsâkât 9 | merhamet |
+h73 | H | “Kolaylaştırın, zorlaştırmayın; müjdeleyin, nefret ettirmeyin.” | Buhârî, İlim 11 | merhamet,hilm |
+h74 | H | “Hediyeleşin ki birbirinizi sevesiniz.” | Buhârî, el-Edebü'l-müfred 594 | comertlik,selim |
+h75 | H | “Küçüklerimize merhamet etmeyen, büyüklerimize saygı göstermeyen bizden değildir.” | Tirmizî, Birr 15 | merhamet,edep |
+h76 | H | “Rızkının genişlemesini ve ömrünün uzamasını isteyen akrabasını gözetsin.” | Buhârî, Edeb 12 | merhamet |
+h77 | H | “Selamı aranızda yayın.” | Müslim, Îmân 93 | merhamet |
+h78 | H | “Allah'ın rızası anne babanın rızasındadır.” | Tirmizî, Birr 3 | merhamet,edep |
+h79 | H | “Sizin en hayırlınız, ailesine en hayırlı olanınızdır.” | Tirmizî, Menâkıb 63 | merhamet |
+h80 | H | “Resûlullah evinde ailesinin hizmetinde bulunurdu.” | Buhârî, Ezân 44 | hizmet,tevazu |
+s56 | S | “Kâfir de olsa gönül incitme; gönlü katı olan Hakk'a hoş gelmez.” | Ahmed Yesevî, Divân-ı Hikmet (anlam) | merhamet |
+s57 | S | “Gönül Çalab'ın tahtı; Çalab gönle baktı. İki cihan bedbahtı, kim gönül yıkar ise.” | Yunus Emre | merhamet,selim |
+s58 | S | “Gelin tanış olalım, işi kolay kılalım; sevelim sevilelim, dünya kimseye kalmaz.” | Yunus Emre | merhamet,selim | E
+s59 | S | “Ben gelmedim dava için, benim işim sevi için; dostun evi gönüllerdir, gönüller yapmaya geldim.” | Yunus Emre | merhamet,hizmet |
+s60 | S | “Az veren candan, çok veren maldan.” | Atasözü | comertlik | E
+s61 | S | Hizmet eden efendi olur. | Tasavvuf edebinden | hizmet,tevazu | E
+
+// ——— Zikir, aşk, edep
+h81 | H | “Kul, Rabbine en yakın secde halindeyken olur. Secdede çokça dua edin.” | Müslim, Salât 215 | zikir,tevazu |
+h82 | H | “Zikrin en faziletlisi ‘Lâ ilâhe illallah’tır.” | Tirmizî, Daavât 9 | zikir |
+h83 | H | “Dua, ibadetin ta kendisidir.” | Ebû Dâvûd, Vitr 23 | zikir,tevekkul |
+h84 | H | “Kişi sevdiğiyle beraberdir.” | Buhârî, Edeb 96 | ask |
+h85 | H | “Ben güzel ahlakı tamamlamak için gönderildim.” | Muvatta, Hüsnü'l-huluk 8 | edep |
+h86 | H | “Kıyamet günü müminin mizanında güzel ahlaktan daha ağır bir şey yoktur.” | Tirmizî, Birr 62 | edep |
+h87 | H | “Amellerin Allah'a en sevimlisi, vaktinde kılınan namazdır.” | Buhârî, Mevâkît 5 | edep,zikir |
+a66 | A | “Onlar ayakta dururken, otururken, yanları üzerine yatarken Allah'ı anarlar; göklerin ve yerin yaratılışı hakkında düşünürler.” | Âl-i İmrân 191 | zikir,tefekkur |
+s62 | S | “Aşkın aldı benden beni, bana seni gerek seni.” | Yunus Emre | ask,zikir |
+s63 | S | “Dinle neyden, nasıl şikâyet ediyor; ayrılıklardan nasıl şikâyet ediyor.” | Mevlânâ, Mesnevî I/1 | ask,zikir |
+s64 | S | “Hamdım, piştim, yandım.” | Mevlânâ'ya nispet edilir | ask,sabir |
+s65 | S | Aşkla koşan yorulmaz. | Derviş sözü | ask |
+s66 | S | “Tasavvuf baştan sona edeptir.” | Ebû Hafs el-Haddâd'a nispet edilir | edep |
+s67 | S | Mecnun Leylâ'yı ararken yolun uzunluğunu sormadı. |  | ask,sabir |
+s68 | S | Edep, bir tâc imiş nûr-ı Hudâ'dan; giy ol tâcı, emin ol her belâdan. | Yunus Emre'ye nispet edilir | edep |
+s69 | S | Şimdi buradasın. Bu an, sana verilmiş tek andır. |  | zikir | E
+s70 | S | Sessizlik, kalbin konuşmaya başladığı yerdir. |  | zikir | E
+
+// ——— Rehber, yol, ahir zaman uyarısı
+s71 | S | “Ahir zaman şeyhleri başına sarık sarar, kendine mürid arar; ilmi yok, neye yarar.” | Ahmed Yesevî, Divân-ı Hikmet | tevazu,ihlas |
+s72 | S | Bu ayna bir mürşid değildir. Gerçek rehber, kemâle ermiş bir gönüldür; ayna sadece yolu gösterir. |  | tevazu |
+s73 | S | Hızır'ı arayan, önce Mûsâ'nın sabrını kuşanmalı. | Kehf 60-82'den | sabir,tevazu |
+s74 | S | Okulda öğretmen, yolda rehber; her işin bir ustası vardır. Ustan yoksa, en azından aynan olsun. |  | tevazu | E

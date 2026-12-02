@@ -1,0 +1,112 @@
+// SÜNNET VE EDEPLER. Onay: taslak.
+// id | giriş (oran=10 küplük oran, kup=0-5, evet=evet/hayır) | etiket | akşam sorusu | etki | kaynak | evrensel soru ("-" = evrensel modda gizle)
+
+# kategori: yeme
+s_suOturarak | oran | Suyu oturarak içmek | Bugün içtiğin suların kaçta kaçı oturarak? | edep:2,hakimiyet:1 | Müslim, Eşribe 112 | Bugün içtiğin suların kaçta kaçı oturarak, acele etmeden?
+s_suYudum | oran | Suyu üç yudumda içmek | Bugün suyu kaçta kaçında üç nefeste, yudum yudum içtin? | edep:1,kanaat:1 | Müslim, Eşribe 123 | Bugün suyu kaçta kaçında yavaşça, yudum yudum içtin?
+s_besmele | oran | Yemeğe besmeleyle başlamak | Bugün yemeklerinin kaçta kaçına besmeleyle başladın? | zikir:2,sukur:1 | Buhârî, Et'ime 2 | Bugün yemeklerinin kaçta kaçına bir anlık minnetle başladın?
+s_sagEl | oran | Sağ elle yiyip içmek | Bugün yiyip içtiklerinin kaçta kaçı sağ elle? | edep:2 | Müslim, Eşribe 105 | -
+s_hamd | oran | Yemekten sonra hamd etmek | Bugün yemeklerinin kaçta kaçından sonra “Elhamdülillah” dedin? | sukur:2,zikir:1 | Müslim, Zikir 89 | Bugün yemeklerin kaçta kaçından sonra içinden teşekkür ettin?
+s_olcu | kup | Midenin üçte birini boş bırakmak | Bugün öğünlerinde ne kadar ölçülü yedin? | kanaat:2,hakimiyet:1 | Tirmizî, Zühd 47 |
+s_ayiplamamak | evet | Yemeği ayıplamamak | Bugün hiçbir yemeği ayıplamadın mı? | sukur:1,edep:1 | Buhârî, Et'ime 21 |
+s_ikram | evet | Yemeğinden ikram etmek | Bugün yemeğinden birine ikram ettin mi? | comertlik:2,hizmet:1 | Buhârî, Et'ime 11 |
+s_tabak | oran | Tabağı israf etmeden bitirmek | Bugün tabaklarının kaçta kaçını israf etmeden bitirdin? | sukur:1,kanaat:1 | Müslim, Eşribe 136 |
+s_sakinYemek | oran | Oturarak, sakin yemek | Bugün yemeklerinin kaçta kaçını oturarak ve acele etmeden yedin? | edep:1,hakimiyet:1 |  |
+s_oruc | evet | Nafile oruç | Bugün nafile oruç tuttun mu? | hakimiyet:3,sabir:2,ihlas:1 | Tirmizî, Savm 44 | -
+
+# kategori: temizlik
+s_misvak | evet | Misvak / diş temizliği | Bugün dişlerini en az iki kez temizledin mi? | edep:1 | Buhârî, Cum'a 8 |
+s_abdestli | kup | Gün boyu abdestli bulunmak | Bugün gününün ne kadarını abdestli geçirdin? | zikir:1,edep:2 |  | -
+s_koku | evet | Temiz ve güzel kokulu olmak | Bugün temiz ve güzel kokulu muydun? | edep:1,merhamet:1 | Nesâî, İşretü'n-nisâ 1 |
+s_kiyafet | evet | Temiz ve düzgün giyinmek | Bugün temiz ve düzgün giyindin mi? | edep:1 | Müslim, Îmân 147 |
+s_fitrat | evet | Beden bakımı (tırnak, saç) | Bu hafta tırnak ve beden bakımını yaptın mı? | edep:1 | Buhârî, Libâs 63 |
+s_oda | evet | Yaşadığın yeri temiz tutmak | Bugün odanı ya da evini toparladın mı? | edep:1,hakimiyet:1 | Müslim, Tahâret 1 |
+s_sag | oran | İşlere sağdan başlamak | Bugün giyinirken, bir yere girerken kaçında sağdan başladın? | edep:1 | Buhârî, Vudû 31 | -
+
+# kategori: uyku
+s_erkenYat | evet | Yatsıdan sonra erken yatmak | Dün gece erken yattın mı? | hakimiyet:2,edep:1 | Buhârî, Mevâkît 23 | Dün gece erken yattın mı?
+s_sagYan | evet | Sağ yana yatmak | Dün gece sağ yanına dönerek uyudun mu? | edep:1 | Buhârî, Daavât 6 | -
+s_uykuDua | evet | Uyumadan önce dua ve Âyetü'l-Kürsî | Dün gece uyumadan önce dua ettin ya da Âyetü'l-Kürsî okudun mu? | zikir:2 | Buhârî, Vekâle 10 | Dün gece uyumadan önce günü sakince kapattın mı?
+s_abdestUyku | evet | Abdestli uyumak | Dün gece abdestli uyudun mu? | zikir:1,edep:1 | Buhârî, Vudû 75 | -
+s_teheccud | evet | Gece kalkmak (teheccüd) | Bu gece birkaç rekât için kalktın mı? | zikir:3,sabir:1,ihlas:1 | Müzzemmil 1-4 | -
+s_telefonsuz | evet | Yatağa telefonsuz girmek | Dün gece yatağa telefonsuz girdin mi? | hakimiyet:2,zikir:1 |  |
+s_erkenKalk | evet | Sabah erken uyanmak | Bugün güneş doğmadan uyandın mı? | hakimiyet:1,edep:1 | Tirmizî, Büyû 6 |
+
+# kategori: ibadet
+s_vaktinde | oran | Namazları vaktinde kılmak | Bugün namazlarının kaçta kaçını vaktinde kıldın? | edep:2,zikir:2 | Buhârî, Mevâkît 5 | -
+s_tadil | oran | Ta'dil-i erkân | Bugün namazlarının kaçta kaçında rükû ve secdeyi tam, sakin yaptın? | edep:3,zikir:1 | Buhârî, Ezân 95 | -
+s_cemaat | oran | Cemaatle namaz | Bugün namazlarının kaçta kaçını cemaatle kıldın? | edep:1,tevazu:1,zikir:1 | Buhârî, Ezân 30 | -
+s_sunnetNamaz | oran | Sünnet namazları | Bugün sünnet namazlarının kaçta kaçını kıldın? | zikir:1,edep:1 | Müslim, Müsâfirîn 103 | -
+s_kuran | kup | Kur'an okumak | Bugün ne kadar Kur'an okudun? | zikir:2 |  | -
+s_meal | evet | Bir ayet üzerinde düşünmek | Bugün bir ayetin mealini okuyup üzerinde düşündün mü? | zikir:1,tevazu:1 | Sâd 29 | Bugün seni düşündüren iyi bir metin okudun mu?
+s_duha | evet | Kuşluk namazı | Bugün kuşluk namazı kıldın mı? | zikir:1 | Müslim, Müsâfirîn 84 | -
+s_pazartesi | evet | Pazartesi-perşembe orucu | Bugün (pazartesi ya da perşembe) oruç tuttun mu? | hakimiyet:2,sabir:2 | Tirmizî, Savm 44 | -
+s_cuma | evet | Cuma adabı | Bu Cuma gusül alıp namaza erken gittin mi? | edep:2 | Buhârî, Cum'a 2 | -
+s_secde | kup | Secdede uzun kalmak | Bugün secdede ne kadar uzun kaldın? | tevazu:2,zikir:1 | Müslim, Salât 215 | -
+s_tesbihat | oran | Namaz sonrası tesbihat | Bugün namazlarının kaçta kaçından sonra tesbihat yaptın? | zikir:2 | Müslim, Mesâcid 146 | -
+s_mescid | evet | Mescide uğramak | Bugün bir mescide uğradın mı? | zikir:1,edep:1 |  | -
+s_ilim | kup | Dinini öğrenmek | Bugün dinini öğrenmeye ne kadar vakit ayırdın? | zikir:1,tevazu:1 | İbn Mâce, Mukaddime 17 | Bugün kendini geliştirmek için ne kadar öğrendin?
+
+# kategori: dil
+s_selam | oran | Selamı yaymak | Bugün karşılaştığın insanların kaçta kaçına selam verdin? | merhamet:1,tevazu:1,dilemniyet:1 | Müslim, Îmân 93 | Bugün karşılaştığın insanların kaçta kaçını içtenlikle selamladın?
+s_tebessum | oran | Tebessüm etmek | Bugün karşılaştığın insanların kaçına gülümsedin? | merhamet:1,comertlik:1 | Tirmizî, Birr 36 |
+s_guzelSoz | kup | Güzel söz söylemek | Bugün ne kadar güzel, iyi söz söyledin? | dilemniyet:2,merhamet:1 | Buhârî, Cihâd 128 |
+s_susmak | kup | Hayır söylemeyince susmak | Bugün söyleyecek hayırlı bir sözün yokken ne kadar sustun? | dilemniyet:2,hakimiyet:1 | Buhârî, Rikâk 23 |
+s_tesekkur | oran | Teşekkür etmek | Bugün sana iyilik edenlerin kaçına teşekkür ettin? | sukur:2,tevazu:1 | Ebû Dâvûd, Edeb 11 |
+s_ozur | evet | Özür dilemek | Bugün hatalı olduğun bir yerde özür diledin mi? | tevazu:3,sidk:1 |  |
+s_hitap | oran | Güzel hitap etmek | Bugün insanlara kaçta kaçında güzel bir hitapla seslendin? | edep:1,merhamet:1 | Hucurât 11 |
+s_insallah | oran | “İnşallah” demek | Bugün gelecekle ilgili sözlerinin kaçında “inşallah” dedin? | tevekkul:2,tevazu:1 | Kehf 23-24 | -
+s_dogru | evet | İşine gelmese de doğruyu söylemek | Bugün işine gelmese de doğruyu söylediğin bir an oldu mu? | sidk:3 | Tevbe 119 |
+s_gizliDua | evet | Başkası için gıyabında dua | Bugün birine, o bilmeden dua ettin mi? | selim:2,ihlas:1,merhamet:1 | Müslim, Zikir 86 | Bugün birine, o bilmeden iyi dileklerde bulundun mu?
+s_yumusak | kup | Yumuşak ve alçak sesle konuşmak | Bugün sesini ne kadar yumuşak ve alçak tuttun? | hilm:2,edep:1 | Lokmân 19 |
+
+# kategori: insan
+s_hediye | evet | Hediye vermek | Bugün birine küçük de olsa bir hediye verdin mi? | comertlik:2,selim:1 | Buhârî, el-Edebü'l-müfred 594 |
+s_sadaka | evet | Sadaka vermek | Bugün sadaka verdin mi (ne kadar küçük olursa olsun)? | comertlik:2,ihlas:1 | Müslim, Birr 69 | Bugün ihtiyaç sahibine bir şey verdin mi?
+s_gizliSadaka | evet | Gizli sadaka | Bugün kimsenin bilmediği bir yardım yaptın mı? | comertlik:2,ihlas:3 | Buhârî, Ezân 36 |
+s_yol | evet | Yoldan eziyet vereni kaldırmak | Bugün yoldan ya da ortamdan eziyet veren bir şeyi kaldırdın mı? | hizmet:1,emanet:1 | Müslim, Îmân 58 |
+s_ziyaret | evet | Hasta ya da yaşlı ziyareti | Bugün bir hastayı ya da yaşlıyı ziyaret ettin ya da aradın mı? | merhamet:2,hizmet:1 | Buhârî, Cenâiz 2 |
+s_yetim | evet | Yetimi ve muhtacı gözetmek | Bugün bir yetimi ya da muhtacı gözettin mi? | merhamet:3,comertlik:1 | Buhârî, Talâk 25 |
+s_affetmek | evet | Affetmek | Bugün sana kötülük edeni içinden affettin mi? | hilm:2,selim:2 | Nûr 22 |
+s_yardim | kup | İhtiyaç anında yardım | Bugün başkalarına ne kadar yardım ettin? | hizmet:2,merhamet:1 | Müslim, Zikir 38 |
+s_hayvan | evet | Bir hayvana iyilik | Bugün bir hayvana su, yem verdin ya da iyilik ettin mi? | merhamet:2 | Buhârî, Müsâkât 9 |
+s_komsu | evet | Komşuyu gözetmek | Bugün komşuna bir iyilik ya da ikram yaptın mı? | merhamet:1,comertlik:1 | Müslim, Birr 142 |
+s_misafir | evet | Misafire ikram | Bugün bir misafiri güzelce ağırladın mı? | comertlik:2,edep:1 | Buhârî, Edeb 31 |
+s_hosgoru | kup | Hoşgörü | Bugün insanların kusurlarına ne kadar hoşgörüyle baktın? | husnuzan:2,hilm:1 |  |
+s_mazeret | evet | Kardeşine mazeret aramak | Bugün kızdığın birinin davranışına bir mazeret bulabildin mi? | husnuzan:3 |  |
+s_iyiYan | evet | Birinin iyi yanını görüp söylemek | Bugün birinin güzel bir yanını görüp ona söyledin mi? | selim:2,husnuzan:1 |  |
+s_dinlemek | evet | Birini gerçekten dinlemek | Bugün birini sözünü kesmeden, gerçekten dinledin mi? | merhamet:1,tevazu:1,edep:1 |  |
+s_kucuk | evet | Küçüklere şefkat | Bugün bir çocuğa şefkat gösterdin mi? | merhamet:2 | Tirmizî, Birr 15 |
+s_buyuk | evet | Büyüklere saygı | Bugün bir büyüğüne saygıyla hizmet ettin mi? | edep:2,tevazu:1 | Tirmizî, Birr 15 |
+s_helallesmek | evet | Helalleşmek | Bugün biriyle helalleştin ya da gönlünü aldın mı? | tevazu:2,emanet:1,selim:1 | Buhârî, Mezâlim 10 |
+
+# kategori: aile
+s_anne | evet | Anne babanın gönlünü almak | Bugün anne babanı aradın ya da gönüllerini aldın mı? | merhamet:2,edep:1,hizmet:1 | İsrâ 23-24 |
+s_evIsi | evet | Ev işlerine yardım | Bugün evde bir işe yardım ettin mi? | hizmet:2,tevazu:1 | Buhârî, Ezân 44 |
+s_es | evet | Eşine güzel söz | Bugün eşine güzel bir söz söyledin mi? | merhamet:1,dilemniyet:1 | Tirmizî, Menâkıb 63 |
+s_cocuk | kup | Çocuklara ya da kardeşlere vakit | Bugün çocuklarına ya da kardeşlerine ne kadar gönülden vakit ayırdın? | merhamet:2 |  |
+s_akraba | evet | Akrabayı aramak | Bugün bir akrabanı aradın mı? | merhamet:1,hizmet:1 | Buhârî, Edeb 12 |
+s_sofra | evet | Ailece telefonsuz sofra | Bugün ailenle telefonsuz bir sofraya oturdun mu? | merhamet:1,hakimiyet:1 |  |
+
+# kategori: zikir
+s_sabahZikir | evet | Sabah zikirleri | Bugün sabah zikirlerini ve dualarını yaptın mı? | zikir:2,tevekkul:1 |  | Bugün güne birkaç dakikalık sessiz bir başlangıç yaptın mı?
+s_aksamZikir | evet | Akşam zikirleri | Bugün akşam zikirlerini ve dualarını yaptın mı? | zikir:2 |  | -
+s_salavat | kup | Salavat getirmek | Bugün ne kadar salavat getirdin? | zikir:2,edep:1 | Müslim, Salât 70 | -
+s_istigfar | kup | İstiğfar | Bugün ne kadar istiğfar ettin? | tevbe:2,tevazu:1 | Buhârî, Daavât 3 | -
+s_tefekkur | evet | Beş dakika tefekkür | Bugün beş dakika sessizce düşündün mü? | zikir:2,tevazu:1 | Âl-i İmrân 191 | Bugün beş dakika sessizce kendinle kaldın mı?
+s_olum | evet | Ölümü hatırlamak | Bugün ölümü hatırlayıp hayatına baktın mı? | zikir:1,kanaat:1,tevazu:1 | Tirmizî, Zühd 4 | Bugün hayatın kısalığını düşünüp önceliklerine baktın mı?
+s_tevhid | kup | Kelime-i tevhid | Bugün ne kadar “Lâ ilâhe illallah” dedin? | zikir:3,ihlas:1 | Tirmizî, Daavât 9 | -
+s_tesbih | kup | Tesbih ve hamd | Bugün ne kadar “Sübhânallah, Elhamdülillah” dedin? | zikir:2,sukur:1 | Müslim, Tahâret 1 | -
+s_dua | kup | İçten dua | Bugün ne kadar içten dua ettin? | zikir:1,tevekkul:2,tevazu:1 |  | Bugün ne kadar içten iyi dileklerde bulundun?
+
+# kategori: gunluk
+s_erkenIs | evet | İşe erken başlamak | Bugün işine sabah erken başladın mı? | edep:1,hakimiyet:1 | Tirmizî, Büyû 6 |
+s_vakit | kup | Vakti faydalı kullanmak | Bugün vaktini ne kadar faydalı kullandın? | hakimiyet:1,zikir:1 | Buhârî, Rikâk 1 |
+s_spor | evet | Bedeni güçlendirmek | Bugün bedenin için hareket ya da spor yaptın mı? | hakimiyet:1,edep:1 | Müslim, Kader 34 |
+s_okumak | kup | Faydalı okuma | Bugün faydalı bir şey okumaya ne kadar vakit ayırdın? | zikir:1,tevazu:1 |  |
+s_doga | evet | Yaratılışı seyretmek | Bugün gökyüzüne, bir ağaca bakıp tefekkür ettin mi? | zikir:1,sukur:1 | Âl-i İmrân 190 | Bugün gökyüzüne, bir ağaca bakıp bir an durdun mu?
+s_bugunDegil | evet | Bir isteğe “bugün değil” demek | Bugün canının çektiği bir şeye bilerek “bugün değil” dedin mi? | kanaat:2,hakimiyet:2 |  |
+s_ekransiz | kup | Ekransız vakit | Bugün ekransız ne kadar vakit geçirdin? | hakimiyet:2,zikir:1 |  |
+s_plan | evet | Günü planlamak | Bugün güne küçük bir planla başladın mı? | edep:1,hakimiyet:1 |  |
+s_sade | evet | Sadeleşmek | Bugün bir şeyi sadeleştirdin ya da ihtiyaç sahibine verdin mi? | kanaat:2,comertlik:1 |  |
+s_ucNimet | evet | Üç nimeti saymak | Bugün üç nimeti tek tek düşündün mü? | sukur:3 | İbrâhîm 34 |
