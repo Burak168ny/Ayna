@@ -1,13 +1,13 @@
 <!-- HİKÂYELER / MENKIBELER. Onay: taslak. Menkıbeler kısaltılmış ve sadeleştirilmiştir; rivayet farkları olabilir. -->
 <!-- ## id | Başlık | Kaynak | etiketler | E (evrensel modda gösterilebilir) -->
 
-## k001 | Bayezid'in Reçetesi | Bayezid-i Bistâmî'ye nispet edilen menkıbe | tevhid,kanaat,muhasebe,ask
+## k001 | Günah Hastalığının İlacı | Bayezid-i Bistâmî'ye nispet edilen menkıbe (bazı rivayetlerde başka zatlara nispet edilir) | tevhid,kanaat,muhasebe,ask
 
-Bir gün bir adam Bayezid-i Bistâmî'ye gelip “Nefsimin hastalığına bir ilaç ver” dedi. Bayezid şöyle cevap verdi:
+Gönüller sultanı Bayezid-i Bistâmî bir gün müridleriyle yürürken bir şifahaneye uğradı. Hekimler bedenin bütün hastalıklarını ve ilaçlarını saydılar. Bayezid sordu: “Hepsini saydınız; peki günah hastalığının ilacı nedir?” Hekimler sustu.
 
-“Fakr yaprağını al, sabır kökünü kat, tevazu ekşisini ekle. Bunları insaf eleğinden geçir, tevhid kazanına koy. Altını aşk ateşiyle yak ve terbiye kevgiriyle karıştır. Sonra bunu tevfik kabına boşalt, şükür yelpazesiyle soğut. Ve sabah akşam kanaat kaşığıyla azar azar iç.”
+Oradaki “deli” denilen biri izin istedi ve şöyle dedi: “Tövbe kökünü istiğfar yaprağıyla karıştır, gönül havanına koy, tevhid tokmağıyla döv. İnsaf eleğinden ele, gözyaşıyla hamur et, aşk ateşinde pişir. Muhabbet balından kat; sabah akşam kanaat kaşığıyla azar azar ye.”
 
-Adam bir süre sustu. Sonra “Bu ilacı nerede bulurum?” diye sordu. Bayezid gülümsedi: “Hepsi sende var; sadece karıştırmayı bilmiyorsun.”
+Sonra “Hey gidi dünya, seni de deli diye buraya kapatmışlar” dedi ve ağlayarak oradan ayrıldı.
 
 > Bu uygulamanın yolu bu reçetedir. Hiçbir malzeme tek başına yetmez; hiçbiri de bir günde pişmez.
 

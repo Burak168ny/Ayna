@@ -214,3 +214,5 @@ Her faz **yeni bir sohbette** yapılır. Hazır promptlar `FAZLAR.md` dosyasınd
 ## 12. İlerleme Günlüğü
 
 - 2026-12-02 — Plan v0.2 yazıldı (oyun katmanı, 1 dakikalık akış, reçete düzeltmeleri, faz promptları).
+- 2026-12-02 — Faz 1–4: Vite + React 19 + TS iskeleti, tasarım sistemi (açık/koyu), küp/çubuk/ayna bileşenleri, WebAudio sesler, şifreli IndexedDB (PIN → PBKDF2 → AES-GCM), motor (`src/engine`), ilk giriş, sabah, akşam, dönüş akışları, Nefis/Yol/Defter sekmeleri. Sapmalar: Dexie yerine küçük el yazımı IndexedDB sarmalayıcı; sözlükler JSON yerine TS.
+- 2026-12-02 — Faz 5 içerik (hepsi `onay: taslak`): 20 haslet, 150 yük (plan ~200), 92 sünnet/edep (plan ~150), 194 görev (plan ~300), 227 söz, 150 tefekkür, 137 metin, 70 hikâye (plan ~120). Sayılar plandan az; kalite ve kaynak doğruluğu öncelendi. Zod içerik testleri + motor testleri (22 test). Playwright ile uçtan uca duman testi; akış geçişi saf CSS'e alındı. Tek dosya sürüm Artifact olarak yayımlandı (inceleme).
