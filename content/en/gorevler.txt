@@ -1,0 +1,66 @@
+// TASKS (translation, text fields only). id | title | description
+b1_01 | Give up your favourite food for a week | For one week, don’t eat your favourite food. When you crave it, say “not now”; let the self see it can live without what it thought it couldn’t.
+b1_02 | Give your chocolate away | Give the chocolate or treat you were about to eat to someone else. Notice how the giving feels.
+b1_03 | Rise before you are full | For three days, stop eating while you could still eat a little more.
+b1_04 | No snacks between meals | For three days, eat only at meals. When a craving comes, drink water and wait.
+b1_05 | Cut down on sugar | For a week, halve the sugar in your drinks and skip one sweet a day.
+b1_06 | Share a meal | Share one of your meals with someone today.
+b1_07 | Speak less | For a day, speak only when needed. Notice what the silence teaches you.
+b1_08 | Sleep early | For three nights, be in bed an hour earlier than usual.
+b1_09 | Wake early | For three days, wake before the sun and give the first minutes to quiet.
+b1_10 | Phone-free morning | For three days, don’t touch your phone for the first hour after waking.
+b1_16 | Give away something you love | Give a belonging you are attached to (but don’t need) to someone who would use it.
+b1_19 | Screen-free table | For a week, keep every screen away from the table.
+b1_20 | Bed without the phone | For a week, leave your phone outside the bedroom.
+b1_21 | “Not today” to one desire | Every day this week, say “not today” to one small desire.
+b1_29 | Tidy your room | Tidy and clean the place you live in, slowly and with care.
+b2_03 | Social media: 30 minutes | For a week, limit social media to 30 minutes a day.
+b2_04 | Turn off notifications | Turn off all non-essential notifications for a week.
+b2_06 | Social media fast | Stay off social media completely for three days.
+b2_07 | Halve your gaming | For a week, play games for half the time you usually do.
+b2_10 | Phone in another room | For an evening, leave your phone in another room.
+b2_11 | See your screen time | Look at your screen-time report. Don’t judge; just see it.
+b2_16 | Find the trigger | Notice the moment just before the habit starts. Write down what triggered it.
+b2_17 | Replace it with something | When the urge comes, do a short walk, a glass of water or a few breaths instead.
+b2_19 | No screens before sleep | For a week, no screens in the last half hour before sleep.
+b2_22 | Clean your feeds | Unfollow accounts that leave you feeling worse.
+b2_24 | Break procrastination | Do the one task you have been postponing, for just ten minutes.
+b3_01 | Backbiting fast | For a week, don’t speak about anyone who isn’t present unless it’s good.
+b3_02 | Three sieves | Before speaking, ask: Is it true? Is it needed? Is it kind?
+b3_05 | Praise someone behind their back | Mention someone’s good quality when they are not there.
+b3_06 | A week without complaining | For a week, catch each complaint and swap it for a thank you.
+b3_07 | Lower your voice | For three days, speak more softly, especially when upset.
+b3_08 | Let it go even when right | In a disagreement, let it go even if you are right.
+b3_11 | Mend a heart | Do something to make up with someone you hurt.
+b3_13 | Verify, then share | For a week, share nothing you haven’t checked.
+b3_14 | Be silent and listen | In your next conversation, listen more than you speak.
+b3_20 | One apology | Apologise to someone, even for something small.
+b3_22 | Say “I don’t know” | When you don’t know, say so, without pretending.
+b3_23 | A round of thanks | Thank three people today for something specific.
+b4_01 | No second look | For a week, when your gaze falls somewhere it shouldn’t, look away at once.
+b4_02 | No explore page | For a week, don’t open explore or recommendation feeds.
+b4_08 | Unfollow | Unfollow accounts that pull your gaze where you don’t want it.
+b4_17 | Plan the hard moment | Write down when and where you are weakest, and plan what you will do then.
+b5_02 | Wish good for the one you envy | Silently wish good for someone you envy.
+b5_03 | Seventy excuses | When someone upsets you, look for three excuses for them before judging.
+b5_04 | Hidden kindness week | Do one kindness a day this week that no one will know about.
+b5_06 | Stop comparing | For a week, when you catch yourself comparing, say “everyone has their own path”.
+b5_07 | Sit down in anger | When anger rises, sit down, breathe and wait before answering.
+b5_08 | Gratitude journal | For a week, write three things you are grateful for each night.
+b5_15 | Celebrate your friend | Congratulate a friend sincerely on something good that happened to them.
+b5_17 | Listen to someone’s trouble | Call someone and listen to them without giving advice.
+b5_18 | Remember death | Spend five minutes thinking about death and what you would leave behind.
+b5_27 | Say “you’re right” | Say “you’re right” to someone when they are.
+b6_01 | Amends list | Write down the people whose rights you may have violated. Start with one.
+b6_02 | Pay off a debt | Pay back a debt or return something you borrowed.
+b6_11 | Punctuality | For a week, be on time for everything.
+b6_13 | Family time | Spend an hour with your family without screens.
+b7_01 | Help an elderly person | Do an errand or a task for an elderly person.
+b7_02 | Secret charity | Give something in secret, so that no one knows.
+b7_05 | Visit the sick | Visit or call someone who is ill.
+b7_06 | Call someone lonely | Call someone who may be lonely.
+b7_08 | Water for animals | Put out water for birds or street animals.
+b7_15 | Listen without advice | Listen to someone fully, without giving any advice.
+b7_18 | Make a child happy | Do something that makes a child happy.
+b7_23 | Plant a sapling | Plant a tree or a plant and look after it.
+b7_32 | Give your chocolate to a child | Give your chocolate or treat to a child.

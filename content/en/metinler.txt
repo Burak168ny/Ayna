@@ -1,0 +1,124 @@
+// SHORT TEXTS (translation). id | text | source | E
+
+# kosul: niyet
+n01 | Today, to guard my tongue, for the sake of God. | |
+n02 | Today, to guard my eyes, for the sake of God. | |
+n03 | Today, to make someone happy, for the sake of God. | |
+n17 | Today, to tell the truth, even when it doesn’t suit me. | | E
+n18 | Today, to live without hurting anyone. | | E
+n19 | Today, to truly listen to someone. | | E
+n20 | Today, to be master of myself, not of my screen. | | E
+n21 | Today, to choose silence over anger at least once. | | E
+n22 | Today, to be content with what I have. | | E
+n23 | Today, to lighten someone’s load. | | E
+n24 | Today, to be honest with myself and others. | | E
+n25 | Today, to say “not today” to a small habit. | | E
+n26 | Today, to do every task with care. | | E
+n27 | Today, to look for an excuse before judging anyone. | | E
+
+# kosul: sukur
+k01 | My health | | E
+k02 | My family | | E
+k03 | A piece of bread | | E
+k04 | A friend | | E
+k05 | A peaceful moment | | E
+k06 | My faith | |
+k07 | Being able to breathe | | E
+k08 | My eyes | | E
+k09 | A roof over my head | | E
+k12 | Clean water | | E
+k13 | Something I learned | | E
+k14 | Someone smiled at me | | E
+k15 | A hardship passing | | E
+k16 | That I still want to change | | E
+k17 | My mother, my father | | E
+k19 | My work, my provision | | E
+k20 | A quiet night | | E
+
+# kosul: kapanis
+c01 | Enough for today. Contentment is walking little by little. | |
+c02 | You have taken account; leave the rest to His mercy. | |
+c05 | The mirror showed you today. It will show you tomorrow too. | | E
+c06 | Not perfect, but sincere. That is enough. | | E
+c07 | You looked honestly. That is half of change. | | E
+c09 | Another day ended; you are still on the path. | | E
+c13 | Small steps walk long roads. | | E
+c14 | Today you looked at yourself fairly. Look again tomorrow. | | E
+
+# kosul: puansiz
+p01 | The bars are hidden today. Today, the deed is only for love. | |
+p04 | The bars are resting today. Do good because it is good, not for a reward. | | E
+p05 | No numbers today. Just you and what you do. | | E
+
+# kosul: azim
+z01 | I intend never to do it again; help is from God. | |
+z03 | Tomorrow I will not go near that door. | | E
+z04 | I will change the place and time where that moment happens. | | E
+z05 | I forgive myself, but I won’t turn a blind eye to myself. | | E
+z08 | Next time I will stop, breathe, and then decide. | | E
+z10 | When I am alone, I will leave my phone in another room. | | E
+
+# kosul: donus
+r01 | “Say: O My servants who have wronged themselves, do not despair of God’s mercy. God forgives all sins.” | al-Zumar 53 |
+r02 | “God loves those who turn to Him in repentance and loves those who purify themselves.” | al-Baqara 222 |
+r10 | You stopped and noticed. That itself is change. | | E
+r11 | Strong is not the one who never falls, but the one who rises every time. | | E
+r12 | This moment is a new beginning. Yesterday does not define you. | | E
+
+# kosul: hosgeldin
+w01 | Welcome back. The mirror is misted, not broken. One breath wipes it clear. | |
+w02 | However long the absence, returning is a single step. Welcome back. | | E
+w03 | “If My servant draws near to Me a hand’s span, I draw near to him an arm’s length.” Welcome back. | Bukhari, Tawhid 15 |
+w04 | Begin not from where you left off, but from where you are. | | E
+
+# kosul: tevazu
+t01 | The bars are rising. Know that every good is His grace; take no credit. | |
+t03 | You’re doing well. Now think of a beauty in someone you see as “below” you. | | E
+t04 | This week, apologise to someone to soften their heart, even if you weren’t at fault. | | E
+t05 | The higher you rise, the lower you bow. A full ear of wheat bends its head. | | E
+t07 | The moment you start seeing yourself above someone, look in the mirror again. | | E
+
+# kosul: ihlas
+x01 | Did you do this good deed to fill a bar, or because He sees? | |
+x02 | Some deeds don’t show here. The unseen may be the most precious. | |
+x04 | Good deeds don’t always show here. Would you do them even unseen? | | E
+x05 | There is something that can’t be measured: sincerity. Only you know it. | | E
+
+# kosul: az_veri
+a01 | The mirror was rarely looked at this period. That’s fine; the mirror waits for you. | | E
+a03 | A few more days of reflection and the mirror will show you more clearly. | | E
+
+# kosul: zor
+o01 | The load was heavy this period. Holding on under a heavy load is worth more than running on light days. | |
+o04 | It was a hard period. The numbers may be small, but your effort is great. | | E
+o06 | Staying on your feet in a storm is also a journey. | | E
+
+# kosul: iyi
+i01 | The mirror is clearer. This is His grace, not yours; be grateful and bow. | |
+i04 | A better week. Compare yourself with your yesterday, not with others. | | E
+i05 | Good progress. Now keep this goodness going without telling anyone. | | E
+
+# kosul: denge
+e01 | The mirror is balanced. Deeds that are small but constant are most beloved to God. | Bukhari, Riqaq 18 |
+e02 | A period with neither great falls nor great rises. Steadiness is a victory too. | | E
+e03 | What looks like standing still is sometimes putting down roots. | | E
+
+# kosul: dusus
+u01 | You slipped back a little this period. It is part of the path; the heart is that which turns. | |
+u02 | There was a fall, but you are still looking in the mirror. Whoever keeps looking does not lose. | | E
+u04 | Falling back doesn’t end the road. Starting again is the oldest beginning. | | E
+
+# kosul: kanaat
+q01 | Contentment is not weighing progress by numbers. If this month was harder, standing in place is progress too. | |
+q02 | Little by little. A self that wants to change all at once tires quickly. | | E
+q03 | Morning and evening, with the spoon of contentment: be satisfied with small steps. | |
+q04 | Whatever you did a little of this week, do a bit more tomorrow. That’s all. | | E
+
+# kosul: umit
+m01 | “My mercy encompasses all things.” | al-A‘raf 156 |
+m03 | Hope is keeping the window open even in the darkest hour. | | E
+m05 | If a door has closed, it is possible to enter through the same door again. | | E
+
+# kosul: donus_rapor
+d01 | You had returns this period. Each one was knocking on the door again. | |
+d02 | We counted your returns, not your falls. | | E

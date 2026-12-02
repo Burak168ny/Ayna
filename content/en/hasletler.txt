@@ -1,0 +1,21 @@
+// VIRTUES (translation). id | name | universal name | definition | opposite | universal definition
+kanaat | Contentment | Contentment | Being satisfied with what you have; saying “enough” to the hunger of the stomach and the eye. | Greed, gluttony | Being satisfied with what you have; being able to say “enough”.
+iffet | Chastity and Modesty | Modesty | Guarding the eyes, hands and body from the forbidden; feeling shy before God. “Modesty is part of faith.” | Following lust, shamelessness | Guarding your body and gaze; self-respect.
+hakimiyet | Mastery of the Self | Self-Control | Being the master of your habits, not their slave; able to let go when you choose. | Slavery to habit | Being the master of your habits.
+sidk | Truthfulness | Honesty | Word, heart and deed being one. | Lying, two-facedness | Word, inner self and action in harmony.
+dilemniyet | Safety of the Tongue | Clean Speech | People being safe from your tongue: no backbiting, no foul words, no idle talk. | Backbiting, cursing, idle talk | People feeling safe from your words.
+tevazu | Humility | Humility | Seeing yourself above no one; knowing every success is from Him. | Arrogance, self-admiration | Seeing yourself above no one.
+selim | Sound Heart | Clean Heart | A heart cleansed of envy, grudge and resentment; able to rejoice in another’s good. | Envy, grudge, resentment | Being able to rejoice in another’s good.
+husnuzan | Good Opinion | Good Faith | Thinking well of people; seeking seventy excuses before judging. | Suspicion, judging | Seeking an excuse before judging.
+hilm | Forbearance | Gentleness | Mastering yourself in anger; acting gently. | Rage | Staying calm in anger.
+sabir | Patience | Patience | Bearing hardship, worship and staying away from sin, without complaint. | Complaint, haste | Bearing difficulty and waiting.
+sukur | Gratitude | Gratitude | Seeing the blessing, remembering the Giver and using it rightly. | Ingratitude | Noticing what you have and feeling grateful.
+tevekkul | Trust in God | Inner Peace | Doing your best and leaving the outcome to God. | Worldly worry, anxiety | Doing your best and letting go of the outcome.
+comertlik | Generosity | Generosity | Not withholding your wealth, your time, your smile. | Stinginess | Not withholding your wealth and time.
+merhamet | Mercy | Compassion | Tenderness to the young, the weak, animals, every living thing. “Whoever shows no mercy is shown no mercy.” | Harshness, cruelty | Tenderness toward every living thing.
+emanet | Trust and Justice | Integrity and Fairness | Guarding the rights of others; entrusting work to the qualified, no cheating, no favouritism. | Violating rights, cheating, favouritism | Guarding the rights of others.
+hizmet | Service and Selflessness | Helpfulness | Preferring others to yourself; serving without expecting return. | Selfishness | Being able to put others before yourself.
+zikir | Presence and Remembrance | Awareness | The heart remembering God; waking from heedlessness. “Hearts find rest only in the remembrance of God.” | Heedlessness | Noticing the moment, living awake.
+edep | Courtesy | Courtesy | Courtesy in worship and in life: calm in prayer, keeping times, being present. | Rushing, discourtesy | Respect and care for what you do.
+tevbe | Repentance | Starting Again | Returning after every fall. God loves those who repent. | Despair, persistence | Starting again after every fall.
+ihlas | Sincerity | Sincerity | Doing the deed for God alone. Only He knows this bar. | Showing off | Doing good because it is good, not to be seen.

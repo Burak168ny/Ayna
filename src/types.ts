@@ -2,9 +2,9 @@ export type Grup = 'beden' | 'dil' | 'kalp' | 'kul' | 'hak'
 export type Etki = Record<string, number>
 
 export interface Haslet { id: string; ad: string; evrenselAd: string; grup: Grup; renk: string; tanim: string; karsi: string; evrenselTanim?: string; gizli?: boolean }
-export interface Yuk { id: string; uzuv: string; agirlik: 'buyuk' | 'israr' | 'kucuk'; etiket: string; soru: string; etki: Etki; neden: string; kaynak?: string; evrensel?: string; bayrak: string[]; onay: string }
-export interface Sunnet { id: string; kategori: string; giris: 'oran10' | 'evet' | 'kup5'; etiket: string; soru: string; etki: Etki; kaynak?: string; evrensel?: string; onay: string }
-export interface Gorev { id: string; basamak: number; sure: number; baslik: string; aciklama: string; etki: Etki; hitap: string[]; evrensel: boolean; onay: string }
+export interface Yuk { id: string; uzuv: string; agirlik: 'buyuk' | 'israr' | 'kucuk'; etiket: string; soru: string; etki: Etki; neden: string; kaynak?: string; evrensel?: string; bayrak: string[]; onay: string; eksik?: boolean }
+export interface Sunnet { id: string; kategori: string; giris: 'oran10' | 'evet' | 'kup5'; etiket: string; soru: string; etki: Etki; kaynak?: string; evrensel?: string; onay: string; eksik?: boolean }
+export interface Gorev { id: string; basamak: number; sure: number; baslik: string; aciklama: string; etki: Etki; hitap: string[]; evrensel: boolean; onay: string; eksik?: boolean }
 export interface Soz { id: string; tur: 'ayet' | 'hadis' | 'soz'; metin: string; kaynak?: string; etiket: string[]; evrensel: boolean; onay: string }
 export interface Tefekkur { id: string; soru: string; etiket: string[]; evrensel: boolean; onay: string }
 export interface Metin { id: string; kosul: string; metin: string; kaynak?: string; evrensel: boolean; onay: string }

@@ -16,3 +16,6 @@ export function t(key: Key | string, vars?: Record<string, string | number>): st
   if (vars) for (const [k, v] of Object.entries(vars)) s = s.replaceAll(`{${k}}`, String(v))
   return s
 }
+/** Tarih biçimi için yerel ayar. */
+export const loc = () => (lang === 'en' ? 'en-GB' : 'tr-TR')
+export const getEvrensel = () => evrensel

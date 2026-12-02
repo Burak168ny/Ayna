@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { useC, useEvrensel, useSonuc, useStore } from '../lib/store'
-import { t } from '../lib/i18n'
+import { loc, t } from '../lib/i18n'
 import { Seg, toast } from '../components/ui'
 import { Columns, Ring } from '../components/Charts'
 import { rapor, raporMetinleri } from '../engine/report'
@@ -23,7 +23,7 @@ export default function Defter() {
   )
 }
 
-const fmt = (k: string, o: Intl.DateTimeFormatOptions = { day: 'numeric', month: 'short' }) => parseDay(k).toLocaleDateString('tr-TR', o)
+const fmt = (k: string, o: Intl.DateTimeFormatOptions = { day: 'numeric', month: 'short' }) => parseDay(k).toLocaleDateString(loc(), o)
 
 function Rapor() {
   const d = useStore((s) => s.d)
@@ -113,7 +113,7 @@ function Munacat() {
       </div>
       {d.munacat.map((x) => (
         <div key={x.id} className="card col" style={{ gap: 6 }}>
-          <div className="row between"><span className="tiny faint">{new Date(x.ts).toLocaleString('tr-TR', { dateStyle: 'medium', timeStyle: 'short' })}</span>
+          <div className="row between"><span className="tiny faint">{new Date(x.ts).toLocaleString(loc(), { dateStyle: 'medium', timeStyle: 'short' })}</span>
             <button className="tiny faint" onClick={() => { if (confirm(t('sil') + '?')) up((y) => { y.munacat = y.munacat.filter((z) => z.id !== x.id) }) }}>{t('sil')}</button></div>
           <p style={{ whiteSpace: 'pre-wrap' }}>{x.metin}</p>
         </div>
@@ -153,7 +153,7 @@ function Donusler() {
         <div key={x.ts} className="row small" style={{ padding: '6px 4px', borderBottom: '1px solid var(--line)' }}>
           <span className="gold">↺</span>
           <span className="grow">{x.yuk ? c.yukler.find((y) => y.id === x.yuk)?.etiket : t('donusler.genel')}</span>
-          <span className="faint tiny">{new Date(x.ts).toLocaleString('tr-TR', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}</span>
+          <span className="faint tiny">{new Date(x.ts).toLocaleString(loc(), { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}</span>
         </div>
       ))}
     </div>

@@ -112,8 +112,8 @@ textarea.input { min-height: 110px; resize: none; line-height: 1.5; }
 .cube-val { font-family: var(--serif); font-size: 26px; text-align: center; min-height: 34px; }
 
 /* Haslet çubukları */
-.stat { display: grid; grid-template-columns: 116px 1fr; align-items: center; gap: 12px; padding: 7px 0; width: 100%; text-align: left; }
-.stat-name { font-size: 14px; font-weight: 650; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.stat { display: grid; grid-template-columns: minmax(116px, 46%) 1fr; align-items: center; gap: 12px; padding: 7px 0; width: 100%; text-align: left; }
+.stat-name { font-size: 14px; font-weight: 650; line-height: 1.2; overflow-wrap: anywhere; }
 .bar { height: 12px; border-radius: 99px; background: var(--surface2); overflow: hidden; position: relative; }
 .bar > i { position: absolute; inset: 0 auto 0 0; border-radius: 99px; transition: width 1.2s cubic-bezier(.2, .8, .2, 1); }
 .bar > i::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 60%, rgba(255, 255, 255, .45)); border-radius: inherit; }

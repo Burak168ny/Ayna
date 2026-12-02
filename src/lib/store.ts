@@ -2,6 +2,7 @@ import { create } from 'zustand'
 import { useMemo } from 'react'
 import type { Durum, Gun } from '../types'
 import { decrypt, deriveKey, encrypt, isEncrypted, newSalt, saltOf, storage } from './db'
+import { getEvrensel, getLang } from './i18n'
 import { getContent } from './content'
 import { hesapla } from '../engine/stats'
 import { dayKey } from '../engine/util'
@@ -97,8 +98,9 @@ export const useStore = create<Store>((set, get) => ({
   },
 }))
 
-export const useC = () => getContent(useStore((s) => s.d.profil?.dil ?? 'tr'))
-export const useEvrensel = () => useStore((s) => s.d.profil?.mod === 'evrensel')
+export const useC = () => getContent(useStore((s) => s.d.profil?.dil) ?? getLang())
+// Profil yokken (ilk giriş) seçilen üslup i18n'de tutulur
+export const useEvrensel = () => useStore((s) => (s.d.profil ? s.d.profil.mod === 'evrensel' : null)) ?? getEvrensel()
 export function useSonuc() {
   const d = useStore((s) => s.d)
   const c = useC()

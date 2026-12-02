@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { useC, useEvrensel } from '../lib/store'
-import { t } from '../lib/i18n'
+import { getLang, t } from '../lib/i18n'
 import { Icon } from './ui'
 import { sfx } from '../lib/audio'
 import { UZUVLAR } from '../lib/helpers'
@@ -20,8 +20,8 @@ export function YukPicker({ value, onChange, max = 5 }: { value: string[]; onCha
   const [acik, setAcik] = useState<string | null>(null)
   const toggle = useToggle(value, onChange, max)
   const gruplar = useMemo(() => {
-    const s = q.trim().toLocaleLowerCase('tr')
-    return UZUVLAR.map((u) => [u, c.yukler.filter((y) => y.uzuv === u && !(ev && y.bayrak.includes('inanc')) && (!s || y.etiket.toLocaleLowerCase('tr').includes(s)))] as const).filter(([, a]) => a.length)
+    const s = q.trim().toLocaleLowerCase(getLang())
+    return UZUVLAR.map((u) => [u, c.yukler.filter((y) => y.uzuv === u && !y.eksik && !(ev && y.bayrak.includes('inanc')) && (!s || y.etiket.toLocaleLowerCase(getLang()).includes(s)))] as const).filter(([, a]) => a.length)
   }, [c, q, ev])
   return (
     <div className="col" style={{ gap: 14 }}>
@@ -65,7 +65,7 @@ export function SunnetPicker({ value, onChange, max = 5 }: { value: string[]; on
   return (
     <div className="col" style={{ gap: 12 }}>
       {kats.map((k) => {
-        const list = c.sunnetler.filter((s) => s.kategori === k && !(ev && s.evrensel === '-'))
+        const list = c.sunnetler.filter((s) => s.kategori === k && !s.eksik && !(ev && s.evrensel === '-'))
         if (!list.length) return null
         const open = acik === k || list.some((s) => value.includes(s.id)) || kats.indexOf(k) === 0
         return (

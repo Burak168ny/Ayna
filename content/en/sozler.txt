@@ -1,0 +1,49 @@
+// VERSES, HADITH AND SAYINGS (translation). Meanings are summarised; draft.
+a01 | A | “By the soul and the One who proportioned it, and inspired it with its wickedness and its piety: successful is the one who purifies it, and lost is the one who buries it.” | al-Shams 7-10 | nefs,hakimiyet,zikir |
+a02 | A | “I do not absolve myself; the self commands evil, except where my Lord has mercy.” | Yusuf 53 | nefs,tevazu |
+a07 | A | “Truly, in the remembrance of God do hearts find rest.” | al-Ra‘d 28 | zikir |
+a08 | A | “God does not change the condition of a people until they change what is within themselves.” | al-Ra‘d 11 | tevbe,hakimiyet |
+a10 | A | “Say: O My servants who have wronged themselves, do not despair of God’s mercy. God forgives all sins.” | al-Zumar 53 | umit,tevbe |
+a11 | A | “God loves those who repent and loves those who purify themselves.” | al-Baqara 222 | tevbe |
+a12 | A | “God will change the evil deeds of those who repent, believe and do good into good deeds.” | al-Furqan 70 | tevbe,umit |
+a18 | A | “Truly, with hardship comes ease.” | al-Sharh 5-6 | sabir,umit |
+a20 | A | “We are closer to him than his jugular vein.” | Qaf 16 | zikir |
+a24 | A | “Whoever does an atom’s weight of good will see it, and whoever does an atom’s weight of evil will see it.” | al-Zalzala 7-8 | muhasebe,hizmet |
+a30 | A | “The servants of the Merciful walk humbly on the earth, and when the ignorant address them, they say: Peace.” | al-Furqan 63 | tevazu,hilm |
+a39 | A | “Those who restrain their anger and pardon people; God loves those who do good.” | Al ‘Imran 134 | hilm,selim |
+a45 | A | “If you are grateful, I will surely increase you.” | Ibrahim 7 | sukur |
+a55 | A | “God does not burden a soul beyond what it can bear.” | al-Baqara 286 | sabir,umit |
+h01 | H | “The true striver is the one who strives against his own self.” | Tirmidhi, Fada’il al-jihad 2 | nefs,hakimiyet |
+h05 | H | “In the body there is a piece of flesh; if it is sound, the whole body is sound, and if it is corrupt, the whole body is corrupt. It is the heart.” | Bukhari, Iman 39 | zikir,selim |
+h06 | H | “Every son of Adam errs, and the best of those who err are those who repent.” | Tirmidhi, Qiyama 49 | tevbe |
+h07 | H | “God is more pleased with His servant’s repentance than a man who lost his camel in the desert and then found it.” | Muslim, Tawba 1 | tevbe,umit |
+h19 | H | “The most beloved deeds to God are those done consistently, even if small.” | Bukhari, Riqaq 18 | kanaat,sabir |
+h20 | H | “Actions are only by intentions.” | Bukhari, Bad’ al-wahy 1 | ihlas,niyet |
+h27 | H | “Whoever believes in God and the Last Day, let him speak good or remain silent.” | Bukhari, Riqaq 23 | dilemniyet |
+h35 | H | “The strong one is not the one who wrestles others down, but the one who controls himself in anger.” | Bukhari, Adab 76 | hilm |
+h43 | H | “Richness is not having many possessions; richness is the richness of the soul.” | Bukhari, Riqaq 15 | kanaat |
+h68 | H | “Whoever shows no mercy is shown no mercy.” | Bukhari, Adab 18 | merhamet |
+h71 | H | “Your smile to your brother is charity.” | Tirmidhi, Birr 36 | comertlik |
+s05 | S | “Knowledge is knowing knowledge; knowledge is knowing yourself. If you do not know yourself, what is all this reading?” | Yunus Emre | ayna,tevazu | E
+s08 | S | “A person’s mirror is their work, not their words.” | Ziya Pasha | ayna,sidk | E
+s11 | S | The self is like a horse: trained, it carries you to your destination; left loose, to the cliff. | after Ghazali’s image | nefs,hakimiyet | E
+s12 | S | The self looks like a mountain on the first day; every small “no” takes a stone from it. | | nefs,hakimiyet | E
+s16 | S | Strong is not the one who never falls, but the one who rises every time. | | tevbe,sabir | E
+s17 | S | The door is always open to the one who knocks. | | umit | E
+s20 | S | Time is life itself; time wasted is life wasted. | | hakimiyet | E
+s22 | S | One step today, one step tomorrow. The road shortens with steps. | | kanaat,sabir | E
+s26 | S | Goodness is still goodness when no one sees it. | | ihlas | E
+s27 | S | Good done to be seen ends the moment it is seen. | | ihlas | E
+s29 | S | When the ear of wheat is full, it bows its head. | Proverb | tevazu | E
+s31 | S | The moment you see yourself above someone, wipe the mirror again. | | tevazu,ayna | E
+s33 | S | “Either appear as you are, or be as you appear.” | attributed to Rumi | sidk,ihlas | E
+s36 | S | Before speaking, pass it through three gates: Is it true? Is it needed? Is it kind? | | dilemniyet,sidk | E
+s40 | S | Forgiving is unlocking the chain in your own heart. | | selim,hilm | E
+s42 | S | Envy is a fire in your own heart, not in anyone else’s. | | selim | E
+s46 | S | Contentment is a treasure that never runs out. | early saying | kanaat | E
+s47 | S | Whoever isn’t grateful for what is in hand won’t be satisfied with what comes next. | | sukur,kanaat | E
+s48 | S | Do your best, and let go of the rest. | | tevekkul | E
+s50 | S | Staying on your feet in a storm is also a journey. | | sabir | E
+s58 | S | “Come, let us be friends; let us make things easy. Let us love and be loved; this world is left to no one.” | Yunus Emre | merhamet,selim | E
+s69 | S | You are here now. This moment is the only one given to you. | | zikir | E
+s70 | S | Silence is where the heart begins to speak. | | zikir | E

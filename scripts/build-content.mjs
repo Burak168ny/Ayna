@@ -43,13 +43,14 @@ function build(lang) {
   if (!fs.existsSync(dir)) return
   const p = (n) => path.join(dir, n)
   const data = {}
+  const asil = lang === 'tr' // çeviri dillerinde aşağıdaki dört tür ayrı biçimde okunur
 
-  data.hasletler = lines(p('hasletler.txt'), (f) => ({
+  if (asil) data.hasletler = lines(p('hasletler.txt'), (f) => ({
     id: f[0], ad: f[1], evrenselAd: f[2], grup: f[3], renk: f[4], tanim: f[5], karsi: f[6],
     evrenselTanim: opt(f[7]), gizli: f[0] === 'ihlas' || undefined,
   }))
 
-  data.yukler = lines(p('yukler.txt'), (f, c) => {
+  if (asil) data.yukler = lines(p('yukler.txt'), (f, c) => {
     if (!AGIRLIK[f[1]]) throw new Error('ağırlık B/I/K olmalı: ' + f[1])
     return {
       id: f[0], uzuv: c.uzuv, agirlik: AGIRLIK[f[1]], etiket: f[2], soru: f[3], etki: parseEtki(f[4]),
@@ -57,7 +58,7 @@ function build(lang) {
     }
   })
 
-  data.sunnetler = lines(p('sunnetler.txt'), (f, c) => {
+  if (asil) data.sunnetler = lines(p('sunnetler.txt'), (f, c) => {
     if (!GIRIS[f[1]]) throw new Error('giriş oran/evet/kup olmalı: ' + f[1])
     return {
       id: f[0], kategori: c.kategori, giris: GIRIS[f[1]], etiket: f[2], soru: f[3], etki: parseEtki(f[4]),
@@ -65,10 +66,19 @@ function build(lang) {
     }
   })
 
-  data.gorevler = lines(p('gorevler.txt'), (f, c) => ({
+  if (asil) data.gorevler = lines(p('gorevler.txt'), (f, c) => ({
     id: f[0], basamak: Number(c.basamak), sure: Number(f[1]), baslik: f[2], aciklama: f[3], etki: parseEtki(f[4]),
     hitap: list(f[5]), evrensel: f[6] === 'E' ? true : f[6] === 'H' ? false : true, onay: 'taslak',
   }))
+
+  // Çeviri dillerinde motorun kayıtları (haslet, yük, sünnet, görev) sadece metin alanlarıyla yazılır;
+  // sayısal alanlar ve etkiler Türkçe asıldan gelir. Ayrıntı: docs/icerik-bicimi.md
+  if (lang !== 'tr') {
+    data.hasletler = lines(p('hasletler.txt'), (f) => ({ id: f[0], ad: f[1], evrenselAd: f[2], tanim: f[3], karsi: f[4], evrenselTanim: opt(f[5]) }))
+    data.yukler = lines(p('yukler.txt'), (f) => ({ id: f[0], etiket: f[1], soru: f[2], evrensel: opt(f[3]) }))
+    data.sunnetler = lines(p('sunnetler.txt'), (f) => ({ id: f[0], etiket: f[1], soru: f[2], evrensel: opt(f[3]) }))
+    data.gorevler = lines(p('gorevler.txt'), (f) => ({ id: f[0], baslik: f[1], aciklama: f[2] }))
+  }
 
   data.sozler = lines(p('sozler.txt'), (f) => {
     if (!TUR[f[1]]) throw new Error('tür A/H/S olmalı: ' + f[1])

@@ -1,10 +1,10 @@
 import { useState } from 'react'
 import { Flow, type Step } from '../components/Flow'
-import { Mirror, Seal } from '../components/ui'
+import { Mirror, Seal, Seg } from '../components/ui'
 import { ALISKANLIKLAR, Stepper, SunnetPicker, YukPicker } from '../components/Pickers'
 import { PinSetup } from './Lock'
 import { useStore } from '../lib/store'
-import { setEvrensel, t } from '../lib/i18n'
+import { setEvrensel, setLang, t } from '../lib/i18n'
 import { dayKey } from '../engine/util'
 import type { Mod } from '../types'
 import { sfx } from '../lib/audio'
@@ -13,6 +13,7 @@ export default function Onboarding() {
   const { up, setPin } = useStore()
   const [i, setI] = useState(0)
   const [ad, setAd] = useState('')
+  const [dil, setDil] = useState<'tr' | 'en'>(() => (navigator.language?.toLowerCase().startsWith('tr') ? 'tr' : 'en'))
   const [mod, setMod] = useState<Mod>('inanc')
   const [yukler, setYukler] = useState<string[]>([])
   const [sunnetler, setSunnetler] = useState<string[]>([])
@@ -20,13 +21,14 @@ export default function Onboarding() {
   const [alSayi, setAlSayi] = useState(10)
   const [pin, setPinV] = useState<string | null>(null)
   setEvrensel(mod === 'evrensel')
+  setLang(dil)
 
   const bitir = async () => {
     if (pin) await setPin(pin)
     up((d) => {
       const alBirim = ALISKANLIKLAR.find(([a]) => a === al)?.[1]
       d.profil = {
-        ad: ad.trim() || t('ob.varsayilanAd'), mod, yukler, sunnetler, olusturma: dayKey(), dil: 'tr',
+        ad: ad.trim() || t('ob.varsayilanAd'), mod, yukler, sunnetler, olusturma: dayKey(), dil,
         aliskanlik: al ? { ad: al, baslangic: alSayi, birim: alBirim ?? 'adet' } : undefined,
       }
     })
@@ -41,6 +43,7 @@ export default function Onboarding() {
         <p className="quote" style={{ fontSize: 21 }}>{t('ob.hadis')}</p>
         <p className="quote-src" style={{ marginTop: -12 }}>{t('ob.hadisKaynak')}</p>
         <p className="muted">{t('ob.giris')}</p>
+        <div style={{ width: 220 }}><Seg value={dil} onChange={(l) => { setDil(l); sfx.tap() }} options={[['tr', 'Türkçe'], ['en', 'English']]} /></div>
       </div>,
     },
     {

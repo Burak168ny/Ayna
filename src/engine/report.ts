@@ -114,7 +114,7 @@ export function gorevOner(d: Durum, c: Content, s: Sonuc | undefined, n = 3, see
     return x
   }
   return c.gorevler
-    .filter((g) => g.basamak <= maxB && !yakin.has(g.id) && (!evrensel || g.evrensel))
+    .filter((g) => !g.eksik && g.basamak <= maxB && !yakin.has(g.id) && (!evrensel || g.evrensel))
     .sort((a, b) => puan(b) - puan(a))
     .slice(0, n)
 }

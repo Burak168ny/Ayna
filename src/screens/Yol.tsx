@@ -29,7 +29,7 @@ function YolAna({ setAlt }: { setAlt: (a: 'recete' | 'hikaye') => void }) {
   const oneriler = useMemo(() => gorevOner(d, c, s, 3, dayKey() + 'yol'), [d, c, s])
   const k = dayKey()
   const bugunIyilik = d.gunler[k]?.iyilik ?? []
-  const hizmetler = useMemo(() => c.gorevler.filter((g) => g.sure === 1 && (g.etki.hizmet || g.etki.comertlik || g.etki.merhamet) && (!ev || g.evrensel)), [c, ev])
+  const hizmetler = useMemo(() => c.gorevler.filter((g) => !g.eksik && g.sure === 1 && (g.etki.hizmet || g.etki.comertlik || g.etki.merhamet) && (!ev || g.evrensel)), [c, ev])
 
   const sec = (g: Gorev) => {
     up((x) => { x.gorevler.forEach((y) => { y.bitti = true }); x.gorevler.push({ id: g.id, baslangic: k }) })
@@ -94,7 +94,7 @@ function YolAna({ setAlt }: { setAlt: (a: 'recete' | 'hikaye') => void }) {
       <Sheet open={basamak != null} onClose={() => setBasamak(null)}>
         {basamak != null && <div className="col" style={{ gap: 10 }}>
           <h2>{t('basamak.' + basamak)}</h2>
-          {c.gorevler.filter((g) => g.basamak === basamak && (!ev || g.evrensel)).map((g) => (
+          {c.gorevler.filter((g) => !g.eksik && g.basamak === basamak && (!ev || g.evrensel)).map((g) => (
             <button key={g.id} className="list-item col" style={{ alignItems: 'flex-start', gap: 2 }} onClick={() => sec(g)}>
               <div className="row between" style={{ width: '100%' }}><b>{g.baslik}</b><span className="badge">{t('sabah.sure', { n: g.sure })}</span></div>
               <span className="small muted">{g.aciklama}</span>

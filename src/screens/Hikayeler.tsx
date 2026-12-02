@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { useC, useEvrensel, useStore } from '../lib/store'
-import { t } from '../lib/i18n'
+import { getLang, t } from '../lib/i18n'
 import { Icon } from '../components/ui'
 import type { Hikaye } from '../types'
 
@@ -11,7 +11,7 @@ export default function Hikayeler({ onBack }: { onBack: () => void }) {
   const [etiket, setEtiket] = useState<string | null>(null)
   const [acik, setAcik] = useState<Hikaye | null>(null)
   const liste = useMemo(() => c.hikayeler.filter((h) => (!ev || h.evrensel) && (!etiket || h.etiket.includes(etiket)) &&
-    (!q || (h.baslik + h.metin).toLocaleLowerCase('tr').includes(q.toLocaleLowerCase('tr')))), [c, ev, q, etiket])
+    (!q || (h.baslik + h.metin).toLocaleLowerCase(getLang()).includes(q.toLocaleLowerCase(getLang())))), [c, ev, q, etiket])
   const etiketler = useMemo(() => {
     const say: Record<string, number> = {}
     c.hikayeler.forEach((h) => h.etiket.forEach((e) => { say[e] = (say[e] ?? 0) + 1 }))

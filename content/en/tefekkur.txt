@@ -1,0 +1,45 @@
+// REFLECTION QUESTIONS (translation). id | question | tags | H = faith mode only
+t001 | What pulled you most today? Why? | nefs |
+t002 | When did you say “I” today? | tevazu |
+t003 | Whom did you envy today, and what did you really want? | selim |
+t004 | Who was kind to you today? | sukur |
+t005 | Whose heart might you have hurt today? | merhamet |
+t006 | What did you think you couldn’t live without today? Is that true? | kanaat |
+t007 | Which decisions did your self make today, and which did you? | hakimiyet |
+t008 | What was one of the idols in your heart today? | zikir | H
+t009 | When were you most at peace today? | zikir |
+t010 | Who saw the kindness you did today? Would you have done it unseen? | ihlas |
+t011 | Whom did you judge today? What if you were in their place? | husnuzan |
+t012 | When you were angry today, what fear was beneath the anger? | hilm |
+t013 | What did you postpone today, and why? | hakimiyet |
+t014 | Did you notice a blessing today? Which one? | sukur |
+t015 | Was there a moment you were glad you stayed silent? | dilemniyet |
+t016 | Was your tongue faster than your heart today? | dilemniyet |
+t017 | Whose right stayed with you today? | emanet |
+t019 | When did you remember God most today? | zikir | H
+t021 | What did you try to control today, and what could you have let go? | tevekkul |
+t023 | When did you compare yourself with someone today? | tevazu,selim |
+t024 | Did you make a mistake today? What did you learn from it? | tevbe |
+t026 | Which small “no” made you grow today? | hakimiyet |
+t027 | How much were you in the “now” today? | zikir |
+t031 | Could you say “you’re right” even once today? | tevazu |
+t036 | When was it hard to be honest today? | sidk |
+t038 | Were you kind to any living creature today? | merhamet |
+t041 | Was it hard to give something you have? Why? | comertlik |
+t042 | In what disguise did your pride come today? | tevazu |
+t046 | What excuse did your self offer you today? | nefs |
+t047 | What did you do “just this once” today? | nefs,hakimiyet |
+t049 | How many times did you open your phone needlessly today? What were you looking for? | hakimiyet,zikir |
+t052 | When did you want to be liked today? | ihlas |
+t055 | Did you forgive anyone today? What did it lighten? | selim |
+t058 | Could you let go of an outcome today? | tevekkul |
+t063 | Was what you spent most time on today the most valuable thing? | hakimiyet |
+t064 | Was there a moment you said “enough” today? | kanaat |
+t070 | When did you truly listen today? | merhamet |
+t072 | Did you show yourself kindness today? | merhamet |
+t073 | When you fell today, what did you think: “it’s over” or “again”? | tevbe |
+t078 | Who was a mirror to you today? Which of their traits do you also have? | ayna |
+t099 | When were you truly happy today? Thanks to whom? | sukur |
+t111 | Between the voice of your self and your conscience, who won today? | nefs |
+t128 | Is there a “I wish” in you today? How will you turn it into “I’m glad” tomorrow? | tevbe |
+t150 | Have you decided what you will do first tomorrow morning? | hakimiyet |

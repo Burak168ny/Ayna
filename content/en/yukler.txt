@@ -1,0 +1,67 @@
+// BURDENS (translation, text fields only). id | label | question | universal question
+g_namahrem | Looking at the opposite sex with desire | Did your eyes linger where they shouldn’t today? | Did your eyes linger on someone in a way you regret?
+g_mustehcen | Looking at explicit content | Did you look at explicit content today? |
+g_sosyal | Browsing inappropriate accounts | Did you browse inappropriate accounts on social media today? |
+g_gozdikmek | Coveting what others have | Did you covet something someone else has today? |
+g_kusur | Watching for people’s faults | Did you go looking for people’s faults today? |
+g_hor | Looking down on people | Did you look down on anyone today? |
+g_bos | Killing time with empty images | Did you lose time to empty videos and images today? |
+g_gosteris | Envying showy lives | Did you watch showy lives and feel eaten up inside today? |
+d_giybet | Backbiting | Did you speak about someone behind their back today? |
+d_yalan | Lying | Did you lie today? |
+d_sakaYalan | “Harmless” or joking lies | Did you tell a “harmless” or joking lie today? |
+d_kufur | Rude and foul language | Did you use rude or foul language today? |
+d_nemime | Carrying tales | Did you carry words from one person to another today? |
+d_alay | Mocking, name-calling | Did you mock someone or call them names today? |
+d_bosLaf | Idle, useless talk | Did you talk a lot about nothing useful today? |
+d_bagirmak | Shouting in anger | Did you shout at someone in anger today? |
+d_sikayet | Constant complaining | Did you complain a lot today? |
+d_ovunme | Boasting about your good deeds | Did you boast or tell others about your good deeds today? |
+d_soz | Not keeping your word | Did you break a promise today? |
+d_tartisma | Arguing to win | Did you argue just to be right today? |
+d_kirici | Hurtful words | Did you say something hurtful today? |
+d_ebeveyn | Speaking harshly to parents | Did you speak harshly to your parents today? |
+d_abarti | Exaggerating | Did you exaggerate or embellish a story today? |
+k_giybet | Listening to backbiting | Did you listen to someone being talked about today? |
+k_ovgu | Enjoying praise | Did you crave or bask in praise today? |
+e_israf | Wasting | Did you waste something today? |
+e_kopya | Cheating, claiming others’ work | Did you cheat or take credit for someone else’s work today? |
+e_yorum | Writing hurtful comments online | Did you write a hurtful comment online today? |
+e_haber | Spreading unverified news | Did you share news without checking it today? |
+e_cimri | Withholding help | Could you help someone today but held back? |
+e_borc | Delaying a debt you can pay | Did you delay paying a debt you could pay? |
+m_oburluk | Overeating | Did you eat until stuffed today? |
+m_atistirma | Snacking on every craving | Did you snack every time a craving came today? |
+m_israf | Throwing food away | Did you throw food away today? |
+i_yalniz | Losing self-control when alone | Did you lose control of yourself when alone today? |
+i_yazisma | Messages that cross lines | Did you send or read messages that crossed a line today? |
+q_kibir | Arrogance | Did you feel above someone today? |
+q_ucb | Self-admiration | Did you admire yourself today? |
+q_haset | Envy | Did you envy someone today? |
+q_kiyas | Constantly comparing yourself | Did you keep comparing yourself with others today? |
+q_bugz | Holding grudges | Did you hold on to a grudge today? |
+q_riya | Showing off | Did you do something so that others would see today? |
+q_suizan | Suspicion | Did you think badly of someone without proof today? |
+q_yargi | Judging people | Did you judge someone today? |
+q_hirs | Greed for the world | Were you driven by greed for more today? |
+q_kaygi | Worry about provision and future | Were you consumed by worry about the future today? |
+q_umitsizlik | Despair | Did you lose hope today? |
+q_ofke | Giving in to anger | Did you give in to anger today? |
+q_tembellik | Laziness and procrastination | Did you procrastinate today? |
+q_sabirsizlik | Impatience | Were you impatient today? |
+h_hak | Violating others’ rights | Did you take what was someone else’s right today? |
+h_mesai | Neglecting your work | Did you neglect your work or duties today? |
+h_helallik | Delaying making amends | Did you put off making amends with someone you hurt? |
+h_vakit | Wasting others’ time | Did you waste someone else’s time today? |
+n_namaz | Missing prayer | Did you miss a prayer today? | Did you skip something you are responsible for today?
+n_husu | A wandering mind in prayer | Was your mind elsewhere during prayer today? |
+n_sabah | Sleeping through the dawn prayer | Did you sleep through the dawn prayer today? |
+n_duzen | A scattered day | Did your day pass without any order? |
+l_sigara | Smoking | Did you smoke today? |
+l_ekran | Getting lost in screens | Did you get lost in a screen without purpose today? |
+l_sosyal | Endless scrolling | Did you scroll social media endlessly today? |
+l_oyun | Losing hours to games | Did you lose hours to games today? |
+l_gece | Staying up for no reason | Did you stay up late for no reason? |
+l_seker | Can’t resist sweets | Did you give in to sweets today? |
+l_alisveris | Needless shopping | Did you buy something you didn’t need today? |
+l_telefon | Can’t put the phone down | Could you not put your phone down today? |

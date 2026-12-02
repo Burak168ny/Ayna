@@ -1,0 +1,49 @@
+// SUNNAHS AND COURTESIES (translation, text fields only). id | label | question | universal question ("-" = hide in Universal)
+s_suOturarak | Drinking water sitting down | How many of your drinks did you take sitting down? |
+s_besmele | Starting meals with Bismillah | How many of your meals did you start with Bismillah? | How many meals did you start with a moment of thanks?
+s_sagEl | Eating with the right hand | How much did you eat and drink with your right hand? | -
+s_hamd | Praising God after meals | After how many meals did you say Alhamdulillah? | After how many meals did you pause to be thankful?
+s_olcu | Leaving a third of the stomach empty | How many meals did you stop before getting full? |
+s_tabak | Finishing your plate without waste | How many plates did you finish without waste? |
+s_sakinYemek | Eating calmly, seated | How many meals did you eat calmly, sitting down? |
+s_misvak | Siwak / cleaning teeth | Did you take care of your teeth today? |
+s_koku | Being clean and smelling good | Were you clean and fresh today? |
+s_oda | Keeping your space clean | Did you tidy the place you live in today? |
+s_erkenYat | Sleeping early after night prayer | Did you go to bed early last night? |
+s_uykuDua | A prayer and Ayat al-Kursi before sleep | Did you pray before sleeping? | Did you end the day with a quiet moment before sleep?
+s_telefonsuz | Going to bed without the phone | Did you go to bed without your phone? |
+s_erkenKalk | Waking early | Did you wake early today? |
+s_vaktinde | Praying on time | How many prayers did you pray on time? | -
+s_kuran | Reading the Qur’an | Did you read some Qur’an today? | -
+s_meal | Reflecting on one verse | Did you reflect on a verse today? | -
+s_selam | Spreading greetings of peace | Did you greet people warmly today? |
+s_tebessum | Smiling | Did you smile at people today? |
+s_guzelSoz | Speaking kindly | Did you speak kindly today? |
+s_susmak | Silence when not speaking good | Did you stay silent instead of saying something unkind? |
+s_tesekkur | Thanking | Did you thank people today? |
+s_ozur | Apologising | Did you apologise where you should have? |
+s_dogru | Telling the truth even when it costs | Did you tell the truth even when it didn’t suit you? |
+s_gizliDua | Praying for someone in their absence | Did you pray for someone who didn’t know? | Did you wish someone well silently today?
+s_hediye | Giving a gift | Did you give a gift today? |
+s_sadaka | Giving charity | Did you give charity today? | Did you give something to someone in need today?
+s_yol | Removing harm from the road | Did you remove something harmful from a path today? |
+s_affetmek | Forgiving | Did you forgive someone today? |
+s_hayvan | Kindness to an animal | Were you kind to an animal today? |
+s_mazeret | Seeking excuses for your brother | Did you look for an excuse for someone instead of judging? |
+s_dinlemek | Truly listening | Did you truly listen to someone today? |
+s_anne | Pleasing your parents | Did you please your parents today? |
+s_evIsi | Helping with housework | Did you help with housework today? |
+s_akraba | Calling a relative | Did you call a relative today? |
+s_sofra | Phone-free family meal | Did you have a phone-free meal with family? |
+s_sabahZikir | Morning remembrance | Did you do your morning remembrance? | Did you begin the day with a quiet moment?
+s_istigfar | Seeking forgiveness | Did you seek forgiveness today? | -
+s_tefekkur | Five minutes of reflection | Did you reflect for five minutes today? |
+s_olum | Remembering death | Did you remember death today? |
+s_dua | Heartfelt prayer | Did you pray from the heart today? | -
+s_vakit | Using time well | Did you use your time well today? |
+s_spor | Strengthening the body | Did you move your body today? |
+s_okumak | Useful reading | Did you read something useful today? |
+s_doga | Contemplating creation | Did you take a moment to look at nature today? |
+s_bugunDegil | Saying “not today” to a craving | Did you say “not today” to a craving? |
+s_ekransiz | Screen-free time | Did you have screen-free time today? |
+s_ucNimet | Counting three blessings | Did you count three blessings today? |
