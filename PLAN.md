@@ -206,6 +206,8 @@ Her faz **yeni bir sohbette** yapılır. Hazır promptlar `FAZLAR.md` dosyasınd
 | 7 | Gizlilik + PWA + cila | Şifreleme, PIN, yedek, çevrimdışı, performans, erişilebilirlik, mikro animasyon cilası → **ikinci test yayını** |
 | 8 | Evrensel mod + İngilizce | |
 | 9 | Çocuk modu | Günah takibi yok; haslet kazandırma; ebeveynle birlikte; hikâyeler |
+
+> Kapsam kararı (2026-12-02): Faz 1–9 yapılır. Faz 10 (Play Store) ve 11 (oyun) şimdilik kapsam dışı. Kullanıcı Faz 5 sonunda cilalı sürümü inceleyecek.
 | 10 | Play Store | TWA/Capacitor, gizlilik beyanı, Families politikası |
 | 11 | Mesnevî tarzı oyun | Ayrı proje |
 

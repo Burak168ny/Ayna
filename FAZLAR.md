@@ -1,6 +1,6 @@
 # Faz Promptları
 
-Her fazda **yeni bir sohbet** açın ve ilgili promptu aynen yapıştırın. `<REPO>` yerine GitHub repo adresini yazın (ör. `kullaniciadi/ayna`).
+Her fazda **yeni bir sohbet** açın ve ilgili promptu aynen yapıştırın. `Burak168ny/ayna` yerine GitHub repo adresini yazın (ör. `kullaniciadi/ayna`).
 Yeni sohbet önceki sohbetleri görmez; her şeyi repodaki `PLAN.md` dosyasından öğrenir. Bu yüzden her faz sonunda PLAN.md güncellenir.
 
 ---
@@ -8,7 +8,7 @@ Yeni sohbet önceki sohbetleri görmez; her şeyi repodaki `PLAN.md` dosyasında
 ## Ortak giriş (her promptun başında var)
 
 ```
-<REPO> reposunu klonla. Önce PLAN.md ve CLAUDE.md'yi baştan sona oku; anayasaya (Bölüm 2) kesinlikle uy.
+Burak168ny/ayna reposunu klonla. Önce PLAN.md ve CLAUDE.md'yi baştan sona oku; anayasaya (Bölüm 2) kesinlikle uy.
 Sadece aşağıdaki fazı yap, sonraki fazlara geçme. Bitince: testleri çalıştır, PLAN.md "İlerleme Günlüğü"ne
 ne yaptığını ve açık kalanları 3-6 satırla yaz, main dalına commit + push et. Bana Türkçe kısa özet ver.
 ```
@@ -123,6 +123,6 @@ locales/en.json ve content/en/ çevirisi (anlamı koru, misyonerlik dili yok). D
 ### Ara düzeltme promptu (istediğin zaman)
 
 ```
-<REPO> reposunu klonla, PLAN.md ve CLAUDE.md'yi oku. Şu değişiklikleri yap: <maddeler>.
+Burak168ny/ayna reposunu klonla, PLAN.md ve CLAUDE.md'yi oku. Şu değişiklikleri yap: <maddeler>.
 Plan kararını değiştiriyorsa önce PLAN.md'yi güncelle. Test et, günlüğe yaz, commit + push, gerekirse Artifact'ı güncelle.
 ```
