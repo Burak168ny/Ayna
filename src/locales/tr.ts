@@ -19,7 +19,7 @@ const tr = {
   'ob.ilke3': 'Sadece kendinle kıyaslanırsın.', 'ob.ilke3d': 'Sıralama yok, gösteriş yok. Kesin sayı da istenmez; yaklaşık yeter.',
   'ob.ilke4': 'Son seviye yok.', 'ob.ilke4d': 'Çubuklar asla dolmaz. Kemâl yolu bir rehberle yürünür; burası sadece bir ayna.',
   'ob.adK': 'Takma ad', 'ob.adH': 'Sana nasıl seslenelim?', 'ob.adD': 'Gerçek adın gerekmez.', 'ob.adPh': 'ör. Garip Yolcu', 'ob.varsayilanAd': 'Yolcu',
-  'ob.modK': 'Dil', 'ob.modH': 'Ayna seninle hangi dilde konuşsun?',
+  'ob.modK': 'Üslup', 'ob.modH': 'Ayna seninle hangi dilde konuşsun?',
   'mod.inanc': 'İnanç', 'mod.inancD': 'Tasavvufî dil: nefis, tövbe, zikir, ayet ve hadislerle.',
   'mod.evrensel': 'Evrensel', 'mod.evrenselD': 'Dinî terim olmadan: öz-disiplin, iyi karakter ve farkındalık dili.',
   'ob.yukK': 'Aynaya ne getiriyorsun?', 'ob.yukH': 'Kendinde gördüğün yükleri seç.', 'ob.yukH~e': 'Değiştirmek istediğin alışkanlıkları seç.',

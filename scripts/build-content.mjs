@@ -75,7 +75,7 @@ function build(lang) {
     return { id: f[0], tur: TUR[f[1]], metin: f[2], kaynak: opt(f[3]), etiket: list(f[4]), evrensel: f[5] === 'E', onay: 'taslak' }
   })
 
-  data.tefekkur = lines(p('tefekkur.txt'), (f) => ({ id: f[0], soru: f[1], etiket: list(f[2]), evrensel: f[3] !== 'H' }))
+  data.tefekkur = lines(p('tefekkur.txt'), (f) => ({ id: f[0], soru: f[1], etiket: list(f[2]), evrensel: f[3] !== 'H', onay: 'taslak' }))
 
   data.metinler = lines(p('metinler.txt'), (f, c) => ({ id: f[0], kosul: c.kosul, metin: f[1], kaynak: opt(f[2]), evrensel: f[3] === 'E', onay: 'taslak' }))
 

@@ -54,7 +54,7 @@ export function CubeStrip({ count, value, onChange, kind = 'iyi', color, labels,
   }
   useEffect(() => { last.current = value }, [value])
   return (
-    <div>
+    <div style={{ width: '100%' }}>
       <div
         ref={ref} className="cubes" role="slider" aria-valuemin={0} aria-valuemax={count} aria-valuenow={value} tabIndex={0}
         onKeyDown={(e) => { if (e.key === 'ArrowRight') set(Math.min(count, value + 1)); if (e.key === 'ArrowLeft') set(Math.max(0, value - 1)) }}

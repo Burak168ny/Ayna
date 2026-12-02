@@ -1,5 +1,4 @@
 import { useState, type ReactNode } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
 import { Icon } from './ui'
 import { sfx } from '../lib/audio'
 import { t } from '../lib/i18n'
@@ -32,13 +31,8 @@ export function Flow({ steps, i, setI, onClose, onDone }: { steps: Step[]; i: nu
         <div style={{ width: 42 }} />
       </div>
       <div className="flow-body">
-        <AnimatePresence mode="wait" custom={dir}>
-          <motion.div key={s.key} className="flow-card" custom={dir}
-            initial={{ opacity: 0, x: dir * 40 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: dir * -40 }}
-            transition={{ duration: 0.22, ease: 'easeOut' }}>
-            {s.body}
-          </motion.div>
-        </AnimatePresence>
+        {/* Çıkış animasyonu yok: geçiş hiçbir koşulda takılmasın. */}
+        <div key={s.key} className={'flow-card ' + (dir > 0 ? 'in-r' : 'in-l')}>{s.body}</div>
       </div>
       {!s.hideFoot && (
         <div className="flow-foot">
