@@ -1,0 +1,46 @@
+// CHILD MODE KINDNESSES (translation). id | virtue | text | H
+c01 | merhamet | I gave someone a hug |
+c02 | merhamet | I comforted a sad friend |
+c03 | merhamet | I gave water or food to an animal |
+c04 | merhamet | I helped my little sibling or a younger child |
+c05 | merhamet | I watered a plant |
+c06 | comertlik | I shared my toy |
+c07 | comertlik | I offered some of my food |
+c08 | comertlik | I gave someone a small gift |
+c09 | comertlik | I let my friend go first |
+c10 | sidk | I told the truth, even though it was hard |
+c11 | sidk | I owned up to my mistake |
+c12 | sidk | I kept my promise |
+c13 | sabir | I waited for my turn |
+c14 | sabir | I waited calmly when I didn’t get what I wanted |
+c15 | sabir | I finished hard homework without giving up |
+c16 | sukur | I said thank you after a meal |
+c17 | sukur | I thanked my mum or dad |
+c18 | sukur | I thanked my teacher |
+c19 | sukur | I said “Alhamdulillah” for something nice today | H
+c20 | edep | I said “please” and “thank you” |
+c21 | edep | I greeted my elders |
+c22 | edep | I put my shoes away neatly |
+c23 | edep | I started my meal with Bismillah | H
+c24 | edep | I listened without interrupting |
+c25 | hizmet | I helped set or clear the table |
+c26 | hizmet | I tidied my room |
+c27 | hizmet | I helped a friend with homework |
+c28 | hizmet | I put litter in the bin |
+c29 | hizmet | I helped an adult with a job |
+c30 | tevazu | I congratulated my friend when I lost |
+c31 | tevazu | I asked about something I didn’t know |
+c32 | tevazu | I didn’t make fun of anyone, and said “stop” to someone who did |
+c33 | tevazu | I invited someone who was alone to play |
+c34 | hilm | I took a deep breath when I was angry |
+c35 | hilm | I talked instead of fighting |
+c36 | hilm | I forgave someone who hurt me |
+c37 | hilm | I spoke slowly and calmly |
+c38 | dilemniyet | I said something kind to someone |
+c39 | dilemniyet | I didn’t say bad things about anyone behind their back |
+c40 | dilemniyet | I stayed quiet instead of saying something hurtful |
+c41 | dilemniyet | I said sorry |
+c42 | sukur | Before sleeping, I thought of a happy moment from today |
+c43 | merhamet | I asked after someone who was ill |
+c44 | comertlik | I gave a book or something of mine to someone who needed it |
+c45 | edep | I waited quietly while someone was praying | H

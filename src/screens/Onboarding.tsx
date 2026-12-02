@@ -15,6 +15,7 @@ export default function Onboarding() {
   const [ad, setAd] = useState('')
   const [dil, setDil] = useState<'tr' | 'en'>(() => (navigator.language?.toLowerCase().startsWith('tr') ? 'tr' : 'en'))
   const [mod, setMod] = useState<Mod>('inanc')
+  const [cocuk, setCocuk] = useState(false)
   const [yukler, setYukler] = useState<string[]>([])
   const [sunnetler, setSunnetler] = useState<string[]>([])
   const [al, setAl] = useState<string | null>(null)
@@ -28,7 +29,7 @@ export default function Onboarding() {
     up((d) => {
       const alBirim = ALISKANLIKLAR.find(([a]) => a === al)?.[1]
       d.profil = {
-        ad: ad.trim() || t('ob.varsayilanAd'), mod, yukler, sunnetler, olusturma: dayKey(), dil,
+        ad: ad.trim() || t('ob.varsayilanAd'), mod, yukler, sunnetler, olusturma: dayKey(), dil, cocuk: cocuk || undefined,
         aliskanlik: al ? { ad: al, baslangic: alSayi, birim: alBirim ?? 'adet' } : undefined,
       }
     })
@@ -44,6 +45,19 @@ export default function Onboarding() {
         <p className="quote-src" style={{ marginTop: -12 }}>{t('ob.hadisKaynak')}</p>
         <p className="muted">{t('ob.giris')}</p>
         <div style={{ width: 220 }}><Seg value={dil} onChange={(l) => { setDil(l); sfx.tap() }} options={[['tr', 'Türkçe'], ['en', 'English']]} /></div>
+      </div>,
+    },
+    {
+      key: 'kim', auto: true,
+      body: <div className="col" style={{ gap: 14 }}>
+        <span className="kicker">{t('ob.kimK')}</span>
+        <h2>{t('ob.kimH')}</h2>
+        {([false, true] as const).map((ch) => (
+          <button key={String(ch)} className="card tap" style={{ borderColor: cocuk === ch ? 'var(--gold)' : undefined }}
+            onClick={() => { setCocuk(ch); sfx.blop(ch ? 5 : 2); setTimeout(() => setI(i + 1), 220) }}>
+            <h3>{t(ch ? 'kim.cocuk' : 'kim.ben')}</h3><p className="muted small" style={{ marginTop: 6 }}>{t(ch ? 'kim.cocukD' : 'kim.benD')}</p>
+          </button>
+        ))}
       </div>,
     },
     {
@@ -63,9 +77,9 @@ export default function Onboarding() {
       key: 'ad', canNext: true,
       body: <div className="col" style={{ gap: 16 }}>
         <span className="kicker">{t('ob.adK')}</span>
-        <h2>{t('ob.adH')}</h2>
+        <h2>{t(cocuk ? 'ob.cocukAdH' : 'ob.adH')}</h2>
         <p className="muted">{t('ob.adD')}</p>
-        <input className="input" autoFocus maxLength={24} placeholder={t('ob.adPh')} value={ad} onChange={(e) => setAd(e.target.value)} />
+        <input className="input" autoFocus maxLength={24} placeholder={t(cocuk ? 'ob.cocukAdPh' : 'ob.adPh')} value={ad} onChange={(e) => setAd(e.target.value)} />
       </div>,
     },
     {
@@ -118,6 +132,17 @@ export default function Onboarding() {
       </div>,
     },
     {
+      key: 'ebeveyn', next: t('ob.anladim'),
+      body: <div className="col" style={{ gap: 16 }}>
+        <span className="kicker">{t('ob.ebeveynK')}</span>
+        <h2>{t('ob.ebeveynH')}</h2>
+        {[1, 2, 3].map((n) => <div key={n} className="row" style={{ gap: 14, alignItems: 'flex-start' }}>
+          <span className="serif gold" style={{ fontSize: 22, lineHeight: 1 }}>{n}</span>
+          <div><b>{t('ob.ebeveyn' + n)}</b><p className="small muted">{t('ob.ebeveyn' + n + 'd')}</p></div>
+        </div>)}
+      </div>,
+    },
+    {
       key: 'pin', hideFoot: true,
       body: <PinSetup onDone={(p) => { setPinV(p); setI(i + 1) }} onSkip={() => setI(i + 1)} />,
     },
@@ -131,5 +156,7 @@ export default function Onboarding() {
       </div>,
     },
   ]
-  return <Flow steps={steps} i={i} setI={setI} onClose={() => setI(0)} onDone={bitir} />
+  const yetiskin = ['ilke', 'yuk', 'sunnet', 'al']
+  const gorunen = steps.filter((s) => (cocuk ? !yetiskin.includes(s.key) : s.key !== 'ebeveyn'))
+  return <Flow steps={gorunen} i={i} setI={setI} onClose={() => setI(0)} onDone={bitir} />
 }

@@ -33,10 +33,14 @@ export default function Settings({ onClose }: { onClose: () => void }) {
         </section>
 
         <section className="card" style={{ padding: '4px 16px' }}>
+          <Toggle label={t('ayar.cocukMod')} on={!!p.cocuk} onChange={(v) => up((x) => { x.profil!.cocuk = v || undefined })} />
+        </section>
+
+        {!p.cocuk && <section className="card" style={{ padding: '4px 16px' }}>
           <button className="list-item" onClick={() => { setYuk(p.yukler); setSheet('yuk') }}><span className="grow">{t('ayar.yukler')}</span><span className="muted">{p.yukler.length}</span><Icon n="ileri" s={16} /></button>
           <button className="list-item" onClick={() => { setSun(p.sunnetler); setSheet('sunnet') }}><span className="grow">{t('ayar.sunnetler')}</span><span className="muted">{p.sunnetler.length}</span><Icon n="ileri" s={16} /></button>
           <button className="list-item" onClick={() => setSheet('al')}><span className="grow">{t('ayar.aliskanlik')}</span><span className="muted">{p.aliskanlik ? t('al.' + p.aliskanlik.ad) : '—'}</span><Icon n="ileri" s={16} /></button>
-        </section>
+        </section>}
 
         <section className="card" style={{ padding: '4px 16px' }}>
           <div className="list-item col" style={{ alignItems: 'stretch', gap: 8 }}><span>{t('ayar.tema')}</span>

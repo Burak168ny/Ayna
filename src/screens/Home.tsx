@@ -10,6 +10,7 @@ import { dayKey, diffDays, parseDay } from '../engine/util'
 
 export default function Home() {
   const d = useStore((s) => s.d)
+  const pinli = useStore((s) => s.pinli), lock = useStore((s) => s.lock)
   const c = useC(), ev = useEvrensel(), nav = useNav(), s = useSonuc()
   const k = dayKey()
   const g = d.gunler[k] ?? {}
@@ -38,7 +39,10 @@ export default function Home() {
           <div className="tiny faint" style={{ textTransform: 'capitalize' }}>{tarih}</div>
           <div style={{ fontWeight: 700, fontSize: 17 }}>{t('selam.' + selam(), { ad: p.ad })}</div>
         </div>
-        <button className="iconbtn" aria-label={t('ayarlar')} onClick={nav.ayar}><Icon n="ayar" /></button>
+        <div className="row" style={{ gap: 4 }}>
+          {pinli && <button className="iconbtn" aria-label={t('ayar.simdiKilitle')} onClick={lock}><Icon n="kilit" /></button>}
+          <button className="iconbtn" aria-label={t('ayarlar')} onClick={nav.ayar}><Icon n="ayar" /></button>
+        </div>
       </div>
 
       <Mirror fog={fog} glow={g.aksam ? 1 : 0.5} size={170}>

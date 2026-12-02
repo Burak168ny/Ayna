@@ -1,0 +1,49 @@
+// ÇOCUK MODU İYİLİKLERİ. Onay: taslak. Günah takibi yok; sadece güzel şeyler.
+// id | haslet | metin (çocuğun diliyle) | H = sadece inanç modunda
+// Bahçedeki hasletler: merhamet, comertlik, sidk, sabir, sukur, edep, hizmet, tevazu, hilm, dilemniyet
+
+c01 | merhamet | Birine sarıldım |
+c02 | merhamet | Üzgün bir arkadaşımı teselli ettim |
+c03 | merhamet | Bir hayvana su ya da yem verdim |
+c04 | merhamet | Küçük kardeşime ya da bir küçüğe yardım ettim |
+c05 | merhamet | Bir bitkiyi suladım |
+c06 | comertlik | Oyuncağımı paylaştım |
+c07 | comertlik | Yiyeceğimden ikram ettim |
+c08 | comertlik | Birine küçük bir hediye verdim |
+c09 | comertlik | Sırayı arkadaşıma verdim |
+c10 | sidk | Doğruyu söyledim, zor olsa da |
+c11 | sidk | Hatamı kendim söyledim |
+c12 | sidk | Verdiğim sözü tuttum |
+c13 | sabir | Sıramı bekledim |
+c14 | sabir | İstediğim olmayınca ağlamadan bekledim |
+c15 | sabir | Zor bir ödevi bırakmadan bitirdim |
+c16 | sukur | Yemekten sonra teşekkür ettim |
+c17 | sukur | Anneme ya da babama teşekkür ettim |
+c18 | sukur | Öğretmenime teşekkür ettim |
+c19 | sukur | Bugün güzel bir şey için “Elhamdülillah” dedim | H
+c20 | edep | “Lütfen” ve “teşekkür ederim” dedim |
+c21 | edep | Büyüklerimi selamladım |
+c22 | edep | Ayakkabılarımı düzgünce koydum |
+c23 | edep | Yemeğe besmeleyle başladım | H
+c24 | edep | Konuşan birini sözünü kesmeden dinledim |
+c25 | hizmet | Sofrayı kurmaya ya da toplamaya yardım ettim |
+c26 | hizmet | Odamı topladım |
+c27 | hizmet | Bir arkadaşıma ödevinde yardım ettim |
+c28 | hizmet | Yerdeki bir çöpü çöp kutusuna attım |
+c29 | hizmet | Büyüklerime bir işte yardım ettim |
+c30 | tevazu | Kaybettiğimde arkadaşımı tebrik ettim |
+c31 | tevazu | Bilmediğim bir şeyi sordum |
+c32 | tevazu | Kimseyle alay etmedim, edene “yapma” dedim |
+c33 | tevazu | Oyuna yalnız kalan birini çağırdım |
+c34 | hilm | Kızdığımda derin nefes aldım |
+c35 | hilm | Kavga etmek yerine konuştum |
+c36 | hilm | Beni kıran birini affettim |
+c37 | hilm | Yavaş ve sakin konuştum |
+c38 | dilemniyet | Birine güzel bir söz söyledim |
+c39 | dilemniyet | Kimsenin arkasından kötü konuşmadım |
+c40 | dilemniyet | Kırıcı bir söz söyleyecekken sustum |
+c41 | dilemniyet | Özür diledim |
+c42 | sukur | Uyumadan önce bugünün güzel bir anını düşündüm |
+c43 | merhamet | Hasta birini sordum ya da aradım |
+c44 | comertlik | Bir kitabımı ya da eşyamı ihtiyacı olana verdim |
+c45 | edep | Namaz kılan birini rahatsız etmeden bekledim | H

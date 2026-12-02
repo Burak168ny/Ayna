@@ -3,6 +3,7 @@ import { useStore } from './lib/store'
 import { setEvrensel, setLang, t } from './lib/i18n'
 import { Icon, ToastHost } from './components/ui'
 import Onboarding from './screens/Onboarding'
+import Cocuk from './screens/Cocuk'
 import Home from './screens/Home'
 import Nefis from './screens/Nefis'
 import Yol from './screens/Yol'
@@ -48,6 +49,13 @@ export default function App() {
   if (kilitli) return <div className="app"><Lock /></div>
   if (lab) return <div className="app"><Lab /></div>
   if (!d.profil) return <div className="app"><Onboarding /><ToastHost /></div>
+  if (d.profil.cocuk) return (
+    <div className="app">
+      <main className="fade-in"><Cocuk onAyar={() => setAyar(true)} /></main>
+      {ayar && <Settings onClose={() => setAyar(false)} />}
+      <ToastHost />
+    </div>
+  )
 
   const tabs: [Tab, string, string][] = [['ayna', 'ayna', t('tab.ayna')], ['nefis', 'nefis', t('tab.nefis')], ['yol', 'yol', t('tab.yol')], ['defter', 'defter', t('tab.defter')]]
   return (
